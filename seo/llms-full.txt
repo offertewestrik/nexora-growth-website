@@ -423,6 +423,102 @@ Antwoord: Begin met de pagina's die klanten nodig hebben om te beslissen: dienst
 
 ---
 
+## Hoe beveilig je je zakelijke website tegen hacks?
+URL: https://nextgrowthdigital.nl/kennisbank-website-beveiligen-hacks
+Categorie: Websites
+Bijgewerkt: 2026-12-01
+
+Vraag: Hoe beveilig je je zakelijke website tegen hacks?
+
+Kort antwoord: Je beveiligt een zakelijke website vooral met basismaatregelen: voer updates van het CMS en de plug-ins direct door, gebruik https met een geldig certificaat, maak automatische back-ups op een andere plek, gebruik unieke wachtwoorden met tweestapsverificatie en verwijder plug-ins die je niet gebruikt. Laat de beveiliging periodiek controleren en weet vooraf wat je doet als het toch misgaat.
+
+Kernpunten:
+- Verouderde software en plug-ins zijn volgens het NCSC vaak een makkelijke ingang voor aanvallers.
+- Controleer gratis via internet.nl of je website en e-mail moderne internetstandaarden gebruiken.
+- Back-ups horen op een andere plek te staan dan de website zelf, en je moet ze kunnen terugzetten.
+- Geef iedere gebruiker een eigen account met een uniek wachtwoord en tweestapsverificatie.
+- Na een hack: aangifte doen, gegevens veiligstellen en bij gelekte persoonsgegevens de AVG-regels volgen.
+
+### Waarom zou iemand juist jouw website hacken?
+
+Veel ondernemers denken dat hun website te klein is om interessant te zijn. Maar aanvallers zoeken meestal niet naar een bepaald bedrijf; ze zoeken automatisch naar bekende kwetsbaarheden in veelgebruikte software. Staat een verouderde plug-in op jouw site, dan ben je een doelwit, ongeacht je omvang.
+
+De gevolgen zijn concreet. KVK beschrijft dat een gehackte site ineens offline kan zijn, dat prijzen of bankgegevens worden aangepast of dat er nare teksten op verschijnen. Ondernemersplein noemt daarnaast DDoS-aanvallen die je website traag of onbereikbaar maken, en formjacking: criminelen die invoervelden misbruiken om gegevens van klanten te stelen. Voor een bedrijf dat aanvragen via de website krijgt, betekent een hack ook gemiste opdrachten en schade aan je reputatie.
+
+### De basismaatregelen op een rij
+| Maatregel | Wat je doet | Waarom het helpt |
+|---|---|---|
+| Updates | CMS, thema en plug-ins direct bijwerken of automatisch laten bijwerken | Updates dichten bekende lekken waar aanvallers naar zoeken |
+| Https en certificaat | Een geldig SSL/TLS-certificaat en alle verkeer via https | Gegevens tussen bezoeker en website worden versleuteld |
+| Back-ups | Automatisch, regelmatig en op een andere plek dan de website | Na een hack of fout zet je een schone versie terug |
+| Wachtwoorden en 2FA | Persoonlijke accounts, unieke wachtwoorden, tweestapsverificatie | Een gelekt wachtwoord alleen is dan niet genoeg om in te loggen |
+| Plug-ins beperken | Alleen plug-ins die je nodig hebt, van betrouwbare makers | Minder code betekent minder kwetsbaarheden |
+| Formulieren beveiligen | Captcha of andere spamfilter op contact- en offerteformulieren | Minder spam en phishing via je eigen formulier |
+| Externe controle | Periodiek een beveiligingstest door een onafhankelijke partij | Je vindt zwakke plekken voordat een aanvaller dat doet |
+
+### Updates en plug-ins: de grootste open deur
+
+Het Nationaal Cyber Security Centrum (NCSC) schrijft dat beveiligingsupdates zeer regelmatig verschijnen, voor de website zelf, maar ook voor het contentbeheersysteem (CMS) en de plug-ins. Die updates moeten ook echt worden doorgevoerd. Het NCSC raadt aan je leverancier te vragen wanneer de laatste beveiligingsupdates zijn uitgevoerd en of er verouderde plug-ins op je site staan, omdat die voor aanvallers vaak een makkelijke ingang zijn. KVK noemt het vergeten van updates als een veelvoorkomende fout: via een lek in verouderde software komen criminelen binnen.
+
+Praktisch: hoe minder losse onderdelen je website heeft, hoe minder je hoeft bij te houden. Een WordPress-site met dertig plug-ins vraagt meer onderhoud dan een site met vijf. Verwijder plug-ins die uitgeschakeld zijn, want ook die kunnen kwetsbaar zijn. Spreek met je webbouwer af wie de updates doet en hoe vaak.
+
+### Https, certificaten en internet.nl
+
+Een beveiligde verbinding herken je aan https in de adresbalk en het slotje in je browser. Het NCSC legt uit dat een beveiligingscertificaat ervoor zorgt dat de communicatie tussen browser en server versleuteld is. Zo'n certificaat hoeft niet altijd geld te kosten: gratis varianten zoals Let's Encrypt bestaan, al zijn die kort geldig en moeten ze vaak worden vernieuwd. Een goede hostingpartij regelt dat automatisch.
+
+Wil je zonder technische kennis een eerste indruk? Het NCSC verwijst naar internet.nl, waar je gratis controleert of je website en e-mailadres voldoen aan de laatste internetstandaarden. Dat is geen volledige beveiligingstest, maar de uitslag is een goed startpunt voor een gesprek met je webbouwer of hostingpartij.
+
+### Wachtwoorden, accounts en toegang tot het beheer
+
+Veel hacks beginnen niet met een technisch lek, maar met een gestolen of geraden wachtwoord. KVK adviseert medewerkers persoonlijke gebruikersaccounts met unieke wachtwoorden te geven, zodat de kans op misbruik kleiner wordt. Het NCSC raadt aan je leverancier te vragen hoe de toegang tot het CMS is geregeld en welke maatregelen er zijn om het beheer te beschermen.
+
+Concreet betekent dat: geen gedeeld account met de naam admin, tweestapsverificatie op het beheer, een wachtwoordmanager en het direct intrekken van accounts van mensen die niet meer voor je werken, zoals een oud-medewerker of een vorige webbouwer.
+
+### Hoe vaak laat je je website controleren?
+
+Het NCSC adviseert een website die al jaren online staat periodiek, minimaal één keer per jaar, te laten onderzoeken door een onafhankelijke externe partij. Een bekende vorm is een penetratietest, waarbij een specialist echt probeert binnen te komen. Voor een eenvoudige informatieve website is dat niet altijd in verhouding; voor een webshop, een klantportaal of een site met koppelingen naar je CRM wel. Vergeet bij zo'n test ook de koppelingen en API's niet.
+
+### Wat doe je als je website gehackt is?
+
+Handel snel en in deze volgorde. Ondernemersplein en KVK noemen de officiële stappen; de technische stappen voer je samen met je webbouwer of hostingpartij uit.
+
+- Haal de website offline of zet hem in onderhoudsmodus, zodat bezoekers geen schade oplopen.
+- Wijzig alle wachtwoorden van het beheer, de hosting, de database en de e-mail, en zet tweestapsverificatie aan.
+- Laat uitzoeken hoe de aanvaller binnenkwam en zet een schone back-up terug van vóór de hack.
+- Doe online aangifte of bel 0900-8844, en meld fraude bij de Fraudehelpdesk Zakelijk.
+- Zijn er persoonsgegevens gelekt? Informeer de betrokkenen en bepaal of je het datalek moet melden bij de Autoriteit Persoonsgegevens.
+- Vertel je medewerkers en, als zij geraakt zijn, je klanten wat er is gebeurd.
+- Voer daarna alle updates uit en verwijder overbodige plug-ins, zodat hetzelfde lek niet opnieuw wordt gebruikt.
+
+### Hoe Next Growth hiermee omgaat
+
+Next Growth bouwt zakelijke websites vanaf € 1.500 voor een vaste prijs en een zakelijke website staat binnen twee weken live. Neem de vragen uit dit artikel gerust mee in het eerste gesprek, bij ons of bij elke andere webbouwer. Domein, code en accounts staan op jouw naam, zodat je altijd zelf de toegang beheert en kunt zien wie er bij je website kan. Wil je weten hoe jouw huidige site ervoor staat? Vraag een terugbelverzoek aan; we bellen dezelfde werkdag terug.
+
+### Veelgestelde vragen
+Vraag: Is een SSL-certificaat genoeg om mijn website te beveiligen?
+Antwoord: Nee. Een certificaat versleutelt het verkeer tussen bezoeker en website, maar beschermt niet tegen verouderde software, zwakke wachtwoorden of kwetsbare plug-ins.
+
+Vraag: Hoe vaak moet ik een back-up van mijn website maken?
+Antwoord: Zo vaak als je website verandert, en minstens automatisch op vaste momenten. Bewaar back-ups op een andere plek dan de website zelf en test af en toe of terugzetten werkt.
+
+Vraag: Is WordPress onveilig?
+Antwoord: Niet op zichzelf. Het risico zit vooral in achterstallige updates en veel losse plug-ins. Een goed onderhouden WordPress-site met weinig plug-ins kan prima veilig zijn.
+
+Vraag: Hoe weet ik of mijn website gehackt is?
+Antwoord: Signalen zijn onbekende pagina's of links, doorverwijzingen naar vreemde sites, een waarschuwing in de browser of zoekresultaten, onverklaarbare beheerdersaccounts of een plotselinge stroom spam via je formulier.
+
+Vraag: Moet ik een hack van mijn website melden?
+Antwoord: Doe aangifte bij de politie. Zijn er persoonsgegevens gelekt, dan informeer je de betrokkenen en moet je het datalek soms melden bij de Autoriteit Persoonsgegevens.
+
+
+### Bronnen
+- [NCSC: Is mijn website veilig?](https://www.ncsc.nl/webapplicaties/mijn-website-veilig)
+- [KVK: Laat je niet hacken, 7 tips voor een veilige webshop](https://www.kvk.nl/veilig-zakendoen/laat-je-niet-hacken-7-tips-voor-een-veilige-webshop/)
+- [Ondernemersplein: Slachtoffer van cybercrime](https://ondernemersplein.overheid.nl/bedrijfsvoering/veiligheid-en-fraude/slachtoffer-van-cybercrime/)
+- [Ondernemersplein: Zakelijke website maken](https://ondernemersplein.overheid.nl/zakelijke-website/)
+
+---
+
 ## Hoe kies je een webdesignbureau? Vragen die je moet stellen
 URL: https://nextgrowthdigital.nl/kennisbank-webdesignbureau-kiezen
 Categorie: Websites
@@ -980,6 +1076,93 @@ Antwoord: De eerste oplevering is een mijlpaal. Spreek ook af hoe nazorg, monito
 
 ---
 
+## Kun je je website met AI laten maken, of heb je nog een webbouwer nodig?
+URL: https://nextgrowthdigital.nl/kennisbank-website-maken-met-ai
+Categorie: Websites
+Bijgewerkt: 2026-12-01
+
+Vraag: Kun je je website met AI laten maken, of heb je nog een webbouwer nodig?
+
+Kort antwoord: Ja, met een AI-sitebouwer of ChatGPT staat binnen een uur een werkende website online. Voor een hobby, test of tijdelijke pagina is dat prima. Voor een zakelijke website die moet opvallen, gevonden worden en aanvragen opleveren mis je vaak eigen inhoud, onderscheid, technische controle en eigendom. Dan blijft een webbouwer, of AI met een vakman erachter, de verstandigere keuze.
+
+Kernpunten:
+- AI-sitebouwers maken snel een eerste opzet, maar de inhoud is generiek en lijkt op die van concurrenten.
+- Google straft AI-inhoud niet af omdat het AI is, maar beloont ook alleen inhoud die nuttig en origineel is.
+- Op tekst of beeld dat je met AI maakt, heb je volgens KVK niet automatisch auteursrecht.
+- Bij veel AI-sitebouwers zit je vast aan het platform; je kunt de site niet zomaar meenemen.
+- AI is een goed hulpmiddel voor een vakman, geen vervanging van strategie, eigen foto's en controle.
+
+### Wat doet een AI-sitebouwer eigenlijk?
+
+Websitebouwers zoals Wix, Framer en Hostinger bieden een AI-functie: je beantwoordt een paar vragen over je bedrijf en de tool stelt een complete website samen met pagina's, teksten, kleuren en afbeeldingen. Daarnaast vragen steeds meer ondernemers ChatGPT of een vergelijkbare tool om HTML en CSS te schrijven, die ze vervolgens zelf online zetten.
+
+Het resultaat ziet er op het eerste gezicht verzorgd uit. Dat is ook precies de kracht: binnen een uur heb je iets dat online staat. De beperking zit in wat er onder de oppervlakte gebeurt. Een AI-tool kent je klanten, je werkgebied, je prijzen en je beste projecten niet. Hij vult de gaten met wat het meest voorkomt. KVK beschrijft het zo: een AI-tool maakt geen nieuwe tekst of beeld, maar voegt bestaande tekst of beeld samen op basis van grote hoeveelheden data.
+
+### Wat levert AI wel en niet op?
+| Onderdeel | Wat AI goed doet | Waar het tekortschiet |
+|---|---|---|
+| Opzet en structuur | In minuten een logische indeling met homepage, diensten en contact | Standaardindeling die niet is afgestemd op hoe jouw klanten beslissen |
+| Teksten | Snel een eerste versie en hulp bij formuleren | Generieke zinnen, soms onjuiste feiten, geen eigen ervaring of bewijs |
+| Beeld | Sfeerbeelden en illustraties op aanvraag | Geen echte projecten, medewerkers of resultaten; bezoekers herkennen het |
+| Ontwerp | Nette, moderne templates | Lijkt op duizenden andere sites, weinig merkonderscheid |
+| Techniek en SEO | Basisinstellingen van het platform | Geen controle op snelheid, structuur, metingen en koppelingen met je CRM |
+| Eigendom | Snel live zonder technische kennis | Vaak vast aan het platform en het abonnement |
+
+### Straft Google een website af die met AI is gemaakt?
+
+Nee, niet omdat hij met AI is gemaakt. Google schrijft op Search Central dat het zich richt op de kwaliteit van inhoud en niet op hoe die is gemaakt. Tegelijk zegt Google dat het gebruik van AI geen enkel voordeel oplevert: het is gewoon inhoud. Wie automatisering of AI vooral inzet om posities in de zoekresultaten te manipuleren, overtreedt het spambeleid.
+
+In de richtlijnen voor nuttige inhoud stelt Google vragen als: biedt de pagina originele informatie, onderzoek of analyse, en voegt hij meer toe dan wat al in andere resultaten staat? Google noemt het massaal produceren van tekst met generatieve AI zonder menselijke controle uitdrukkelijk een voorbeeld van weinig tot geen moeite. Daar zit het probleem van een volledig door AI gemaakte site: de teksten zijn niet fout, maar ze zeggen hetzelfde als die van je concurrenten. Er is weinig reden om juist jouw pagina te tonen of te citeren, ook niet voor AI-zoekmachines zoals ChatGPT en Google AI Overviews.
+
+### Van wie is een website die AI heeft gemaakt?
+
+Eigendom is een onderschat punt. Er spelen twee vragen: van wie is de inhoud, en kun je de website meenemen?
+
+Over de inhoud schrijft KVK dat er niet automatisch auteursrecht geldt op tekst of beeld dat je met een AI-tool maakt, ook niet als je het nabewerkt. Voor auteursrecht moet je een originele keuze hebben gemaakt en invloed hebben gehad op het hele maakproces. Een concurrent die dezelfde vraag stelt, kan een vergelijkbare tekst krijgen, en daar kun je weinig tegen doen. KVK wijst ook op het omgekeerde risico: omdat AI met bestaande data werkt, kan een resultaat zijn opgebouwd uit beschermd werk van anderen.
+
+Over het meenemen: bij de meeste sitebouwers draait je website op hun platform. Stop je met het abonnement, dan stopt in de praktijk ook je website. Overstappen betekent meestal opnieuw bouwen. Bij een site die met ChatGPT-code is gemaakt, heb je de bestanden wel zelf, maar ben je ook zelf verantwoordelijk voor hosting, beveiliging en updates.
+
+### Wanneer is een AI-sitebouwer prima?
+- Je test een idee en wilt weten of er vraag naar is voordat je investeert.
+- Je hebt een tijdelijke pagina nodig voor een evenement of actie.
+- Je bent net gestart, hebt nog geen projecten om te laten zien en wilt vooral bereikbaar zijn.
+- Je website is een visitekaartje en hoeft geen aanvragen op te leveren.
+- Je hebt zelf tijd en zin om teksten te herschrijven, eigen foto's te plaatsen en de site bij te houden.
+
+### Wanneer heb je toch een webbouwer nodig?
+
+Zodra je website een verkoopkanaal is, verschuift de vraag van snel online naar goed presteren. Denk aan een installateur, aannemer of dienstverlener die via de site offerteaanvragen wil ontvangen. Dan tellen dingen die een AI-tool niet voor je beslist: welke diensten je vooraan zet, welke vragen klanten stellen voordat ze bellen, welke projecten bewijzen dat je het kunt, en waar een aanvraag terechtkomt.
+
+Een goede webbouwer gebruikt zelf ook AI, bijvoorbeeld voor een eerste tekstversie of om sneller te bouwen. Het verschil is dat er iemand tussen zit die kiest, controleert en schrapt. Let bij de keuze vooral op eigendom: staan domein, code en accounts op jouw naam, en kun je vertrekken zonder opnieuw te beginnen?
+
+### Hoe Next Growth AI en vakwerk combineert
+
+Next Growth bouwt zakelijke websites vanaf € 1.500 voor een vaste prijs, en een zakelijke website staat binnen twee weken live. We gebruiken moderne tools om snel te werken, maar de teksten schrijven we op basis van een intakegesprek over jouw klanten en projecten, met je eigen beeld waar dat kan. Domein, code en accounts staan op jouw naam, dus je zit nergens aan vast. Twijfel je tussen zelf met AI aan de slag gaan of het laten doen? Vraag een terugbelverzoek aan; we bellen dezelfde werkdag terug.
+
+### Veelgestelde vragen
+Vraag: Kan ChatGPT een complete website voor me maken?
+Antwoord: ChatGPT kan code en teksten schrijven voor een eenvoudige website. Je moet de site daarna zelf online zetten, beveiligen en bijhouden, en de inhoud blijft algemeen tot je er eigen informatie aan toevoegt.
+
+Vraag: Komt een AI-website lager in Google?
+Antwoord: Niet omdat hij met AI is gemaakt. Google beoordeelt de kwaliteit en nuttigheid van inhoud. Generieke teksten zonder eigen informatie scoren wel slechter dan pagina's met echte kennis en voorbeelden.
+
+Vraag: Mag ik AI-teksten en AI-beelden op mijn bedrijfswebsite gebruiken?
+Antwoord: Dat mag, maar volgens KVK heb je er niet automatisch auteursrecht op en kan AI-output gebaseerd zijn op beschermd werk van anderen. Controleer de voorwaarden van de tool en de juistheid van de inhoud.
+
+Vraag: Kan ik mijn AI-website later laten verbeteren door een webbouwer?
+Antwoord: Bij een sitebouwer met eigen platform kan een webbouwer meestal alleen binnen dat platform werken. Wil je overstappen, dan wordt de site vaak opnieuw gebouwd. Teksten en foto's kun je wel hergebruiken.
+
+Vraag: Is een AI-sitebouwer goedkoper dan een webbouwer?
+Antwoord: Bij de start meestal wel, omdat je alleen een abonnement betaalt. Reken ook je eigen tijd mee, en de kosten van een site die geen aanvragen oplevert of later opnieuw moet.
+
+
+### Bronnen
+- [Google Search Central Blog: Google Search's guidance about AI-generated content](https://developers.google.com/search/blog/2023/02/google-search-and-ai-content)
+- [Google Search Central: Nuttige, betrouwbare content maken waarbij mensen voorop staan](https://developers.google.com/search/docs/fundamentals/creating-helpful-content)
+- [KVK: De risico's van het gebruik van AI-tools](https://www.kvk.nl/runnen-en-groeien/de-risicos-van-het-gebruik-van-ai-tools/)
+
+---
+
 ## One-pager of een website met meerdere pagina's?
 URL: https://nextgrowthdigital.nl/kennisbank-onepager-of-meerdere-paginas
 Categorie: Websites
@@ -1061,6 +1244,101 @@ Antwoord: Ja, voor een campagne met één duidelijk aanbod kan een gerichte pagi
 
 ### Bronnen
 - [Google Search Central: SEO Starter Guide](https://developers.google.com/search/docs/fundamentals/seo-starter-guide)
+
+---
+
+## Stockfoto's of eigen foto's op je website: wat werkt beter en wat mag?
+URL: https://nextgrowthdigital.nl/kennisbank-stockfotos-of-eigen-fotos-website
+Categorie: Websites
+Bijgewerkt: 2026-12-01
+
+Vraag: Stockfoto's of eigen foto's op je website: wat werkt beter en wat mag?
+
+Kort antwoord: Eigen foto's van je werk, team en locatie werken op een zakelijke website bijna altijd beter: ze zijn geloofwaardig, onderscheidend en je weet zeker dat je ze mag gebruiken. Stockfoto's zijn bruikbaar voor sfeer, mits je een licentie hebt die zakelijk gebruik toestaat. Een foto van Google overnemen mag niet zonder toestemming en kan volgens KVK al snel honderden euro's per foto kosten.
+
+Kernpunten:
+- Op foto's zit automatisch auteursrecht, ook als ze vrij op internet staan.
+- Een foto bewerken, bijsnijden of een filter erover zetten maakt hem niet vrij te gebruiken.
+- Stockfoto's mag je alleen gebruiken binnen de voorwaarden van de licentie.
+- Voor foto's van medewerkers of klanten heb je te maken met portretrecht en de AVG.
+- Op AI-beelden heb je volgens KVK niet automatisch auteursrecht, en ze tonen nooit je echte werk.
+
+### Waarom eigen foto's meestal beter werken
+
+Een bezoeker op je website wil weten of jij de juiste partij bent. Een foto van een lachende stockmedewerker met headset beantwoordt die vraag niet; een foto van een dak dat jouw team vorige maand heeft gelegd wel. Eigen foto's laten zien wie er komt, hoe het werk eruitziet en dat je bedrijf echt bestaat. Dat is precies het bewijs waarop mensen beslissen.
+
+Stockbeelden hebben bovendien een herkenningsprobleem. Populaire stockfoto's staan op talloze andere websites, soms ook bij je concurrent. Dat maakt je site inwisselbaar.
+
+Ook voor vindbaarheid tellen goede beelden. Google schrijft in de richtlijnen voor afbeeldingen dat scherpe foto's van hoge kwaliteit gebruikers meer aanspreken dan wazige, dat afbeeldingen waar mogelijk bij de relevante tekst horen te staan en dat bestandsnamen kort maar beschrijvend moeten zijn. Alt-tekst noemt Google het belangrijkste kenmerk om extra informatie over een afbeelding te geven. Een foto met de bestandsnaam dakkapel-plaatsen-nijmegen.jpg en een beschrijvende alt-tekst zegt Google meer dan stock-12345.jpg.
+
+### Stock, eigen foto's en AI-beelden vergeleken
+| Soort beeld | Sterk in | Let op |
+|---|---|---|
+| Eigen foto's (zelf of fotograaf) | Geloofwaardig, uniek, laat je echte werk en team zien | Kost tijd of een fotograaf; maak afspraken over gebruiksrechten met de fotograaf |
+| Betaalde stockfoto's | Snel, technisch goede kwaliteit, geschikt voor sfeer en achtergronden | Alleen gebruiken binnen de licentie; dezelfde foto staat ook bij anderen |
+| Gratis beeldbanken en Creative Commons | Geen of lage kosten | Lees de voorwaarden; soms is naamsvermelding verplicht of commercieel gebruik uitgesloten |
+| AI-gegenereerde beelden | Illustraties en concepten die niet bestaan | Geen automatisch auteursrecht, kan lijken op beschermd werk, toont nooit je echte resultaat |
+| Foto's van Google of andermans website | Niets | Zonder toestemming inbreuk op het auteursrecht, met kans op een schadeclaim |
+
+### Mag je een foto van Google gebruiken?
+
+Nee, niet zonder toestemming. KVK is daar duidelijk over: op foto's, afbeeldingen, video's en teksten zit automatisch auteursrecht, en als iets op internet staat moet je ervan uitgaan dat er auteursrecht op rust. Dat recht blijft geldig tot 70 jaar na de dood van de maker. Gebruik je zonder toestemming een foto van internet voor je bedrijfswebsite, dan maak je inbreuk, ook als je de foto bewerkt, bijsnijdt of er een filter overheen legt.
+
+KVK waarschuwt ook dat steeds meer bedrijven met software op internet zoeken naar inbreuken, waardoor de pakkans groter wordt. Een fotograaf kan eisen dat je de foto verwijdert en een schadevergoeding vragen, die volgens KVK al snel oploopt tot honderden euro's per foto. Dat de foto ooit door een vorige webbouwer of een stagiair is geplaatst, maakt voor die claim niet uit: het is jouw website.
+
+### Waar let je op bij stockfoto's?
+
+Een stockfoto kopen betekent niet dat de foto van jou wordt. Je koopt een licentie: toestemming om de foto onder bepaalde voorwaarden te gebruiken. KVK merkt op dat sommige beeldbanken voorwaarden stellen of een vergoeding vragen, en dat de maker bij Creative Commons-beeld zelf aangeeft hoe en onder welke voorwaarden je het mag gebruiken. Controleer daarom altijd:
+
+- Of de licentie commercieel gebruik op een bedrijfswebsite toestaat.
+- Of naamsvermelding van de fotograaf verplicht is, en waar die moet staan.
+- Of je de foto mag bewerken of combineren met je logo.
+- Of er herkenbare personen op staan en of de beeldbank daar toestemming voor heeft geregeld.
+- Of de licentie ook geldt voor advertenties, social media of drukwerk als je de foto daar ook wilt gebruiken.
+- Waar je het bewijs van de licentie bewaart, zodat je het kunt laten zien als er ooit een vraag komt.
+
+### Mag je AI-beelden op je website gebruiken?
+
+Dat mag, maar weet wat je krijgt. KVK schrijft dat er niet automatisch auteursrecht geldt op tekst of beeld dat je met een AI-tool maakt, ook niet als je het nabewerkt. Je kunt dus moeilijk optreden als een ander hetzelfde soort beeld gebruikt. KVK wijst daarnaast op het risico dat een AI-beeld is opgebouwd uit werk waarop auteursrecht rust, omdat de tool met bestaande data werkt.
+
+Belangrijker voor je klanten: een AI-beeld van een badkamer, dakkapel of team is per definitie niet jouw werk. Gebruik het voor illustraties of achtergronden, niet als projectfoto of teamfoto.
+
+### Portretrecht: foto's van medewerkers en klanten
+
+Naast de fotograaf heeft ook de persoon op de foto rechten. Werkgeversvereniging AWVN legt uit dat het plaatsen van een foto van een werknemer geldt als het verwerken van persoonsgegevens onder de AVG, en dat je daarvoor een grondslag nodig hebt: toestemming van de werknemer of het belang van de organisatie. Toestemming moet ondubbelzinnig en vrij zijn, je moet kunnen aantonen dat je hem hebt gekregen en de werknemer kan hem op ieder moment intrekken.
+
+Praktisch: vraag vooraf schriftelijk toestemming aan medewerkers en klanten die herkenbaar in beeld komen, leg vast waarvoor je de foto's gebruikt en verwijder een foto als iemand dat vraagt. Bij foto's van projecten bij klanten thuis let je ook op huisnummers, kentekens en persoonlijke spullen.
+
+### Een boze brief ontvangen over een foto?
+
+KVK adviseert eerst te controleren of je echt inbreuk hebt gemaakt en de foto in dat geval meteen te verwijderen. Ga na of de afzender werkelijk de rechthebbende is. Eist die een schadevergoeding, probeer dan te onderhandelen en een schikking te treffen; bij een hoog bedrag en geen bereidheid tot schikken schakel je een jurist in. Weet je niet wie de maker van een foto is, dan kun je volgens KVK via Pictoright een vergoeding regelen.
+
+### Hoe Next Growth met beeld omgaat
+
+Bij een website van Next Growth werken we zoveel mogelijk met je eigen projectfoto's, omdat die het meest overtuigen. Een zakelijke website kost vanaf € 1.500 voor een vaste prijs en staat binnen twee weken live; verzamel daarom vooraf je beste foto's van recent werk. Ontbreekt er beeld, dan bespreken we wat verstandig is in plaats van de site te vullen met stock. Vraag een terugbelverzoek aan; we bellen dezelfde werkdag terug.
+
+### Veelgestelde vragen
+Vraag: Mag ik een foto gebruiken als ik de bron vermeld?
+Antwoord: Nee, bronvermelding vervangt geen toestemming. Alleen bij citaatrecht mag je zonder toestemming citeren, en KVK waarschuwt dat je voor commercieel gebruik wel toestemming nodig hebt.
+
+Vraag: Hoeveel kost een claim voor een foto van internet?
+Antwoord: Volgens KVK loopt een schadeclaim al snel op tot honderden euro's per foto, en KVK spreekt over claims van honderden tot duizenden euro's.
+
+Vraag: Zijn foto's met een smartphone goed genoeg voor mijn website?
+Antwoord: Vaak wel, als ze scherp, goed belicht en recent zijn. Google geeft aan dat scherpe foto's van hoge kwaliteit gebruikers meer aanspreken dan wazige beelden.
+
+Vraag: Van wie zijn foto's die een fotograaf voor mij maakt?
+Antwoord: Het auteursrecht ligt bij de maker, tenzij je iets anders afspreekt. Leg daarom schriftelijk vast waarvoor en hoe lang je de foto's mag gebruiken.
+
+Vraag: Mag ik foto's van mijn medewerkers op de website zetten?
+Antwoord: Dat kan, maar het valt onder de AVG en het portretrecht. Je hebt een grondslag nodig, zoals aantoonbare toestemming, en een medewerker kan die toestemming later intrekken.
+
+
+### Bronnen
+- [KVK: Tekst en foto's overnemen? Zo voorkom je claims](https://www.kvk.nl/wetten-en-regels/auteursrecht-op-fotos-voor-je-website/)
+- [KVK: De risico's van het gebruik van AI-tools](https://www.kvk.nl/runnen-en-groeien/de-risicos-van-het-gebruik-van-ai-tools/)
+- [AWVN: Mag ik foto's van werknemers op de website van het bedrijf gebruiken?](https://www.awvn.nl/awvn-werkgeverslijn/vraag-van-de-week/vraag-van-de-week-foto-werknemer-website-bedrijf/)
+- [Google Search Central: Best practices voor Google Afbeeldingen](https://developers.google.com/search/docs/appearance/google-images)
 
 ---
 
@@ -2320,6 +2598,95 @@ Antwoord: Ja. Een veelgebruikte aanpak is WordPress voor de inhoud en een losse 
 
 ---
 
+## Hoe kom je met je producten in Google Shopping?
+URL: https://nextgrowthdigital.nl/kennisbank-google-shopping-merchant-center
+Categorie: Webshops en e-commerce
+Bijgewerkt: 2026-12-01
+
+Vraag: Hoe kom ik met mijn producten in Google Shopping?
+
+Kort antwoord: Je maakt een Google Merchant Center-account, voegt je webshop toe en levert je producten aan met een productfeed met verplichte gegevens zoals titel, prijs, afbeelding en beschikbaarheid. Daarmee kom je in aanmerking voor gratis vermeldingen. Wil je ook betaalde Shopping-advertenties, dan koppel je Merchant Center aan Google Ads en start je een campagne.
+
+Kernpunten:
+- Alles begint in Google Merchant Center, waar je je productgegevens aanlevert.
+- Gratis vermeldingen kunnen verschijnen in onder meer Google Zoeken, het Shopping-tabblad, Afbeeldingen, Lens, YouTube en Maps.
+- Shopping-advertenties vragen een gekoppeld Google Ads-account en productdata die minstens elke 30 dagen wordt bijgewerkt.
+- In Nederland zijn verzendinstellingen of verzendkosten verplicht voor gratis vermeldingen.
+- Google garandeert niet dat je producten worden getoond; de kwaliteit van je productdata maakt het verschil.
+
+### Google Shopping in het kort
+
+Google Shopping is geen aparte winkel waar je je aanmeldt, maar de verzamelnaam voor de plekken waar Google producten toont met foto, prijs en winkelnaam. De gegevens komen uit Google Merchant Center: de omgeving waarin je vertelt welke producten je verkoopt, tegen welke prijs en met welke verzend- en retourvoorwaarden. Vanuit Merchant Center kunnen je producten op twee manieren verschijnen: als gratis vermelding of als betaalde Shopping-advertentie.
+
+Beide gebruiken dezelfde productgegevens. Als je feed op orde is, heb je dus de basis voor allebei. Daarom begin je altijd bij de productdata, niet bij de advertenties.
+
+### Gratis vermeldingen of Shopping-advertenties?
+| Punt | Gratis vermeldingen | Shopping-advertenties |
+|---|---|---|
+| Kosten | Geen kosten voor vertoning of klik | Je betaalt via Google Ads |
+| Benodigd | Merchant Center met goedgekeurde producten | Merchant Center gekoppeld aan Google Ads, plus een campagne |
+| Waar zichtbaar | Onder meer Zoeken, Shopping-tabblad, Afbeeldingen, Lens, YouTube, Maps en Gemini | Advertentieposities van Google, naast de gratis resultaten |
+| Sturen op zichtbaarheid | Beperkt, vooral via betere productdata | Via budget, biedingen en campagne-instellingen |
+| Garantie op vertoning | Nee, volgens Google | Nee, afhankelijk van budget en concurrentie |
+| Geschikt voor | Elke webshop als basis | Webshops met marge en budget om te testen |
+
+### Wat zijn gratis vermeldingen precies?
+
+Volgens Google Merchant Center Help zijn gratis vermeldingen productvermeldingen die zonder kosten worden getoond en organisch verkeer opleveren, naast eventuele betaalde campagnes. Ze kunnen verschijnen in Google Zoeken, Google Maps, Gemini, YouTube, het Shopping-tabblad, Google Afbeeldingen, Google Lens en de productmodule in je Bedrijfsprofiel.
+
+Nieuwe Merchant Center-accounts worden volgens Google automatisch aangemeld; bij bestaande accounts controleer je dat bij de marketingmethoden. Google zegt er uitdrukkelijk bij dat het niet kan garanderen dat je producten worden getoond. Aanzetten is dus geen garantie op verkeer, maar voor een webshop is het wel de eenvoudigste stap om zonder advertentiebudget zichtbaarder te worden.
+
+### Stappenplan: zo kom je in Google Shopping
+- Maak een Google Merchant Center-account aan op naam van je eigen bedrijf en voeg je webshop toe.
+- Zorg dat je website je retourbeleid toont en stel verzendinstellingen in; in Nederland zijn verzendgegevens verplicht voor gratis vermeldingen.
+- Lever je producten aan, via een koppeling of app van je webshopplatform of via een productfeed.
+- Controleer op de productpagina in Merchant Center welke producten aandacht nodig hebben en los afkeuringen op.
+- Verbeter titels, beschrijvingen en afbeeldingen, en koppel waar van toepassing je Bedrijfsprofiel.
+- Wil je adverteren, koppel dan Merchant Center aan Google Ads en start een Shopping- of andere productcampagne.
+- Volg de resultaten op de prestatiepagina in Merchant Center, waar je ook op gratis vermeldingen kunt filteren.
+
+### Wat moet er in je productfeed?
+
+De productgegevensspecificatie van Google beschrijft welke kenmerken verplicht zijn. Altijd nodig zijn een unieke id (maximaal 50 tekens, bij voorkeur je SKU), een titel (maximaal 150 tekens), een beschrijving (maximaal 5.000 tekens), de link naar de productpagina, een afbeeldingslink, de beschikbaarheid en de prijs met valutacode. De prijs mag in de regel niet 0 zijn. Titel en beschrijving moeten overeenkomen met wat op je productpagina staat.
+
+Afhankelijk van het product komen er kenmerken bij. Voor nieuwe producten is het merk nodig, behalve bij films, boeken en muziek. Een GTIN (de EAN-code op de verpakking) is soms verplicht en wordt sterk aanbevolen als die er is; zonder GTIN gebruik je de MPN van de fabrikant. Gebruikte of gereviseerde producten moeten de staat vermelden. Voor kleding vraagt Google bij gratis vermeldingen onder meer kleur, maat, leeftijdsgroep, geslacht en een item_group_id voor varianten. Let ook op afbeeldingen: volgens de specificatie moet de hoofdafbeelding vanaf 31 januari 2027 minimaal 500 bij 500 pixels zijn.
+
+### Vereisten voor Shopping-advertenties
+
+Voor betaalde Shopping-advertenties noemt Google drie vereisten. Je hebt een Merchant Center-account en een Google Ads-account nodig die aan elkaar gekoppeld zijn. Je content moet voldoen aan het beleid voor Shopping-advertenties, dat los staat van het algemene Google Ads-beleid. En je moet minstens elke 30 dagen actuele productgegevens kunnen aanleveren die voldoen aan de kwaliteitseisen.
+
+In de praktijk wil je je feed veel vaker bijwerken dan eens per 30 dagen. Een prijs of voorraad die niet klopt met je website kan leiden tot afgekeurde producten. Een automatische koppeling met je webshop voorkomt dat.
+
+### Wanneer heb je dit (nog) niet nodig?
+
+Google Shopping is gemaakt voor fysieke producten met een vaste prijs. Verkoop je maatwerk waarvan de prijs pas na opmeten of configureren bekend is, dan past een productfeed slecht; een configurator of offerteformulier werkt dan beter. Ook met een handvol producten en weinig marge is het verstandig eerst gratis vermeldingen goed in te richten voordat je advertentiebudget inzet.
+
+Next Growth bouwt webshops waarbij productgegevens, structured data en de koppeling met Merchant Center vanaf het begin kloppen, met alle accounts op naam van je eigen bedrijf. Meer lees je op onze pagina over webshops.
+
+### Veelgestelde vragen
+Vraag: Kost Google Merchant Center geld?
+Antwoord: Gratis vermeldingen kosten niets. Je betaalt alleen als je Shopping-advertenties via Google Ads laat lopen.
+
+Vraag: Heb ik een EAN-code nodig voor Google Shopping?
+Antwoord: Een GTIN, zoals de EAN, is soms verplicht en sterk aanbevolen als je product er een heeft. Heeft de fabrikant geen GTIN toegekend, dan gebruik je de MPN met het merk.
+
+Vraag: Waarom worden mijn producten afgekeurd?
+Antwoord: Vaak ontbreken verplichte kenmerken, klopt de prijs of beschikbaarheid niet met je website, of past een product niet binnen het beleid. In Merchant Center zie je per product wat aandacht nodig heeft.
+
+Vraag: Moet ik verzendkosten opgeven?
+Antwoord: Ja. Voor gratis vermeldingen in onder meer Nederland, België en Duitsland zijn verzendinstellingen of het verzendkenmerk in je feed verplicht.
+
+Vraag: Hoe vaak moet mijn productfeed worden bijgewerkt?
+Antwoord: Voor Shopping-advertenties eist Google minstens elke 30 dagen actuele gegevens. Werk je feed bij voorkeur automatisch en dagelijks bij, zodat prijs en voorraad altijd overeenkomen met je webshop.
+
+
+### Bronnen
+- [Google Merchant Center Help: Gratis vermeldingen voor producten](https://support.google.com/merchants/answer/9199328?hl=nl)
+- [Google Merchant Center Help: Specificatie productgegevens](https://support.google.com/merchants/answer/7052112?hl=nl)
+- [Google Ads Help: Vereisten voor Shopping-advertenties](https://support.google.com/google-ads/answer/6275312?hl=nl)
+
+---
+
 ## Hoe schrijf je productbeschrijvingen die verkopen en vindbaar zijn?
 URL: https://nextgrowthdigital.nl/kennisbank-productbeschrijvingen-webshop
 Categorie: Webshops en e-commerce
@@ -2420,6 +2787,97 @@ Antwoord: Begin bij de producten met de meeste omzet of het meeste verkeer, en s
 - [Google Search Central: Merchant listing structured data](https://developers.google.com/search/docs/appearance/structured-data/merchant-listing)
 - [Google Search Central: Creating helpful, reliable, people-first content](https://developers.google.com/search/docs/fundamentals/creating-helpful-content)
 - [Google Search Central: Spam policies for Google web search](https://developers.google.com/search/docs/essentials/spam-policies)
+
+---
+
+## Hoe wordt je webshop gevonden in Google? Categorie- en productpagina's
+URL: https://nextgrowthdigital.nl/kennisbank-webshop-seo-categoriepaginas
+Categorie: Webshops en e-commerce
+Bijgewerkt: 2026-12-01
+
+Vraag: Hoe zorg ik dat mijn webshop gevonden wordt in Google?
+
+Kort antwoord: Een webshop wordt gevonden als Google elke belangrijke categorie- en productpagina kan vinden, begrijpen en als uniek herkent. Zorg voor een duidelijke structuur van menu naar categorie naar product, gewone HTML-links, één vaste URL per pagina, gecontroleerde filters zodat er geen duizenden dubbele URL's ontstaan, en unieke tekst en structured data op je belangrijkste pagina's.
+
+Kernpunten:
+- Categoriepagina's zijn vaak je belangrijkste SEO-pagina's: ze passen bij brede zoekopdrachten zoals 'zwarte sneakers dames'.
+- Google adviseert een heldere route: menu, categorie, subcategorie, product, met gewone <a href>-links.
+- Filters en facetten maken snel duizenden URL's; volgens Google is er vaak geen goede reden om die te laten crawlen.
+- Geef elke variant een eigen URL en verwijs met een canonical naar het hoofdproduct.
+- Hoe meer interne links naar een pagina, hoe belangrijker Google die pagina kan inschatten.
+
+### Waarom categoriepagina's zo belangrijk zijn
+
+Veel webshophouders richten zich op productpagina's, maar de meeste zoekopdrachten zijn breder. Iemand zoekt eerder op 'regenjas heren' dan op de exacte naam van één jas. De pagina die daarbij past, is je categoriepagina. Die verzamelt alle relevante producten, verandert minder vaak dan een losse productpagina en krijgt via je menu de meeste interne links.
+
+Productpagina's zijn belangrijk voor specifieke zoekopdrachten, zoals een merk plus modelnaam, en voor Google Shopping. Ze komen en gaan met je assortiment. Een sterke webshop gebruikt dus beide: categoriepagina's voor de brede vraag, productpagina's voor de concrete aankoop.
+
+### Wat Google zelf adviseert voor webshops
+
+Google Search Central heeft een aparte verzameling richtlijnen voor e-commerce. Daarin staan onder meer: deel je productgegevens met Google, voeg structured data toe, ontwerp je URL's zorgvuldig, bouw een duidelijke sitestructuur met navigatie en interne links, en controleer of paginering en 'meer laden'-knoppen het crawlen niet blokkeren.
+
+Over de sitestructuur is Google concreet. Leg een route aan van het menu naar categoriepagina's, naar subcategorieën en naar producten. Categoriepagina's horen te linken naar elk product dat je geïndexeerd wilt hebben, want volgens Google vindt Googlebot anders mogelijk niet al je producten door alleen te crawlen. Gebruik daarvoor gewone <a href>-links en geen navigatie die alleen via JavaScript werkt. Google noemt ook dat een pagina met meer interne links relatief belangrijker kan worden ingeschat, en raadt aan je best verkochte producten vanaf de homepage te linken.
+
+### Checklist voor een goede categoriepagina
+- Een duidelijke H1 en paginatitel die aansluiten op hoe mensen zoeken, bijvoorbeeld 'Regenjassen voor heren'.
+- Een korte inleidende tekst die helpt kiezen: waar let je op, welke soorten zijn er. Liever 100 nuttige woorden dan 800 woorden vulling.
+- Links naar alle producten in de categorie, met paginering waarvan elke pagina een eigen URL heeft.
+- Links naar subcategorieën en verwante categorieën, zodat bezoekers en Google verder kunnen.
+- Geen lege categorieën: heb je tijdelijk geen producten, verwijs dan door naar een verwante categorie of laat zien wanneer het weer leverbaar is.
+- Snelle laadtijd op mobiel, ook met veel productafbeeldingen.
+
+### Filters en facetten: de grootste valkuil
+
+Filters op kleur, maat, prijs en merk zijn handig voor bezoekers, maar elke combinatie kan een nieuwe URL opleveren. Tien filters met elk een paar opties geven al snel duizenden URL's die bijna dezelfde producten tonen. Google heeft daar een aparte pagina over: het crawlen van gefilterde URL's kost veel serverkracht en kan het ontdekken van nieuwe pagina's vertragen.
+
+Google noemt twee sterke oplossingen. De eerste is gefilterde URL's blokkeren in robots.txt, omdat er volgens Google vaak geen goede reden is om gefilterde items te laten crawlen; houd de productpagina's en een ongefilterde lijstpagina wel bereikbaar. De tweede is filters achter een # in de URL zetten, omdat Google fragmenten over het algemeen niet gebruikt bij crawlen en indexeren. Een canonical naar de ongefilterde pagina of nofollow op filterlinks noemt Google zwakkere signalen die op lange termijn minder effectief zijn.
+
+Wil je juist wel dat sommige filtercombinaties gevonden worden, bijvoorbeeld 'Nike hardloopschoenen', dan adviseert Google: gebruik het standaard scheidingsteken & tussen parameters, houd de volgorde van filters altijd gelijk en geef een 404-status als een filtercombinatie geen resultaten heeft. Vaak is het slimmer om zo'n populaire combinatie een eigen, vaste categoriepagina te geven met eigen tekst.
+
+### Duplicate content en productvarianten
+
+Dubbele content ontstaat in webshops vooral door techniek, niet door kopiëren. Denk aan hetzelfde product dat via drie categorieën bereikbaar is, sorteeropties in de URL, sessie-ID's of trackingcodes. Google adviseert het aantal alternatieve URL's met dezelfde inhoud zo klein mogelijk te houden, op elke indexeerbare pagina een canonical naar zichzelf te zetten en dezelfde URL te gebruiken in interne links, sitemap en canonical. Link niet naar tijdelijke parameters zoals sessie-ID's.
+
+Voor varianten zoals kleur en maat zegt Google: zorg dat elke variant een eigen URL heeft, bijvoorbeeld /t-shirt/groen of /t-shirt?kleur=groen, en zet op alle variantpagina's een canonical naar het hoofdproduct. Varianten die alleen na een # verschillen, ziet Google mogelijk als één pagina. Een tweede bron van dubbele content zijn standaardteksten van de leverancier: die staan bij tientallen webshops. Herschrijf ze in elk geval voor je best verkopende producten.
+
+### Interne links die verkopen en ranken
+| Soort link | Waarvoor | Tip |
+|---|---|---|
+| Hoofdmenu | Laat zien welke categorieën het belangrijkst zijn | Houd het overzichtelijk; niet elke subcategorie hoeft erin |
+| Broodkruimelpad | Toont waar een product in de structuur zit | Link elke stap terug naar de bovenliggende categorie |
+| Categorie naar product | Zorgt dat Google alle producten vindt | Gebruik paginering met eigen URL's per pagina |
+| Product naar product | Verwante artikelen en accessoires | Kies echt passende producten, geen willekeurige lijst |
+| Content naar categorie | Koopgidsen en blogs sturen naar de juiste categorie | Gebruik beschrijvende linkteksten, geen 'klik hier' |
+| Homepage | Benadrukt topcategorieën en bestsellers | Google raadt aan bestsellers vanaf de homepage te linken |
+
+### Wanneer is dit allemaal minder nodig?
+
+Heb je twintig producten en geen filters, dan speelt het filterprobleem niet en volstaat een nette structuur met goede teksten. Verkoop je vooral via Bol of via advertenties, dan levert SEO later rendement op en kun je beter eerst je productdata op orde brengen. En als je platform veel van dit soort instellingen standaard goed regelt, hoef je niet alles zelf te bouwen; controleer wel in Google Search Console welke URL's echt worden geïndexeerd.
+
+Twijfel je of je webshop technisch goed in elkaar zit? Next Growth bouwt webshops met een duidelijke categoriestructuur, nette URL's en structured data vanaf de start, en kijkt bij bestaande shops waar het misgaat. Meer lees je op onze pagina over webshops.
+
+### Veelgestelde vragen
+Vraag: Moet er tekst op een categoriepagina staan?
+Antwoord: Een korte, nuttige tekst helpt Google en bezoekers te begrijpen waar de pagina over gaat. Houd die beknopt en gericht op kiezen; lange lappen tekst onder de producten voegen weinig toe.
+
+Vraag: Moet ik filterpagina's laten indexeren?
+Antwoord: Meestal niet. Google noemt het blokkeren van gefilterde URL's in robots.txt of filters achter een # als de sterkste oplossingen. Geef populaire combinaties liever een eigen vaste categoriepagina.
+
+Vraag: Krijg ik een straf voor dubbele productteksten?
+Antwoord: Dubbele inhoud leidt vooral tot verspilde crawls en een minder duidelijke keuze voor Google welke pagina het toont. Unieke teksten op je belangrijkste producten maken je onderscheidend ten opzichte van andere winkels met dezelfde leverancierstekst.
+
+Vraag: Hoe ga ik om met producten die uitverkocht zijn?
+Antwoord: Komt het product terug, laat de pagina dan staan en toon de beschikbaarheid. Verdwijnt het definitief, verwijs dan door naar een vergelijkbaar product of de bovenliggende categorie.
+
+Vraag: Helpt structured data voor mijn webshop?
+Antwoord: Ja. Google zegt dat structured data helpt de functie van je pagina's te begrijpen. Google noemt structured data voor e-commerce als een van de basisstappen om je producten goed te laten presenteren.
+
+
+### Bronnen
+- [Google Search Central: Ecommerce in Google Search](https://developers.google.com/search/docs/specialty/ecommerce)
+- [Google Search Central: Help Google understand your ecommerce site structure](https://developers.google.com/search/docs/specialty/ecommerce/help-google-understand-your-ecommerce-site-structure)
+- [Google Search Central: Designing a URL structure for ecommerce sites](https://developers.google.com/search/docs/specialty/ecommerce/designing-a-url-structure-for-ecommerce-sites)
+- [Google Search Central: Managing crawling of faceted navigation URLs](https://developers.google.com/search/docs/crawling-indexing/crawling-managing-faceted-navigation)
 
 ---
 
@@ -2590,6 +3048,99 @@ Antwoord: Shopify, omdat het platform zelf wordt beheerd. Bij WooCommerce moet j
 - [WooCommerce: Server requirements](https://woocommerce.com/document/server-requirements/)
 - [WordPress.org: Mollie Payments for WooCommerce](https://wordpress.org/plugins/mollie-payments-for-woocommerce/)
 - [Betaalvereniging Nederland: Thuiswinkel Markt Monitor 2025 (31 maart 2026)](https://www.betaalvereniging.nl/en/news/more-online-product-purchases-less-spending-on-travel-and-events-in-2025/)
+
+---
+
+## Verkopen via Bol of een eigen webshop: wat past bij jou?
+URL: https://nextgrowthdigital.nl/kennisbank-bol-of-eigen-webshop
+Categorie: Webshops en e-commerce
+Bijgewerkt: 2026-12-01
+
+Vraag: Kan ik beter verkopen via Bol of via een eigen webshop?
+
+Kort antwoord: Bol is sterk als je snel bereik wilt: aanbieden is gratis en je betaalt alleen commissie per verkocht artikel. Daar staat tegenover dat je weinig merk opbouwt en klantgegevens alleen voor de bestelling mag gebruiken. Een eigen webshop kost meer opstartwerk, maar de klantrelatie, marge en merkbeleving zijn van jou. Veel merken combineren beide.
+
+Kernpunten:
+- Aanbieden op Bol is gratis; je betaalt per verkoop een vast bedrag plus een percentage van de verkoopprijs.
+- Bol noemt meer dan 13 miljoen actieve klanten in Nederland en België en bijna 50.000 partners.
+- Klantgegevens van Bol-bestellingen mag je niet gebruiken voor marketing of profilering.
+- Een eigen webshop geeft je de klantrelatie, de data en de ruimte om een merk te bouwen.
+- Combineren werkt goed: Bol voor bereik, de eigen webshop voor marge en terugkerende klanten.
+
+### Het korte antwoord: bereik huren of een klantenbestand bouwen
+
+Verkopen via Bol is vooral bereik huren. Je plaatst je producten op een platform waar al veel kopers zoeken en betaalt alleen als je iets verkoopt. Volgens het partnerplatform van Bol heeft het platform meer dan 13 miljoen actieve klanten in Nederland en België en werken er bijna 50.000 partners. Dat bereik is groot, maar je deelt het met veel andere verkopers, vaak met precies hetzelfde product.
+
+Een eigen webshop is een klantenbestand bouwen. Je moet zelf zorgen voor bezoekers, via Google, social media, advertenties of e-mail, maar elke klant die bij jou koopt, is jouw klant. Je kunt ze opnieuw benaderen (binnen de regels van de AVG), je bepaalt hoe je merk eruitziet en je betaalt geen commissie per order. De vraag is dus niet welke van de twee beter is, maar wat je nu nodig hebt: omzet en bereik op korte termijn, of een merk en marge op lange termijn.
+
+### Wat kost verkopen via Bol?
+
+Bol rekent geen abonnement voor het aanbieden van je assortiment. Op de officiële commissiepagina staat dat je pas betaalt als je verkoopt, en dan uit twee delen: een vast bedrag per artikel en een variabel percentage van de verkoopprijs inclusief btw. Beide hangen af van de productgroep en soms van de prijs. Als voorbeeld noemt Bol de productgroep keukenartikelen, met een variabele commissie van 5% tot 12,5% en een vast bedrag van € 0,05 tot € 0,95.
+
+Bol rekent het zelf voor met een pastamachine van € 206,50: bij 12,4% variabele commissie en € 0,95 vast komt de commissie uit op € 26,55, exclusief btw. Nederlandse bedrijven betalen volgens Bol 21% btw over de commissie. De exacte tarieven per productgroep en prijsklasse staan in een overzicht dat Bol op dezelfde pagina beschikbaar stelt. Controleer dat altijd voor jouw categorie, want de verschillen zijn groot.
+
+Daarnaast komen eventuele verzendkosten en logistieke diensten. Met Verzenden via bol koop je verzendlabels; de prijs hangt af van een van zeven volumestaffels, die Bol elk kwartaal opnieuw berekent op basis van de afgelopen 52 weken. Ophalen aan huis werkt als wekelijks abonnement en wordt ook in rekening gebracht als je die dag geen orders hebt.
+
+### Bol en een eigen webshop naast elkaar
+| Punt | Verkopen via Bol | Eigen webshop |
+|---|---|---|
+| Bereik bij de start | Direct, meer dan 13 miljoen actieve klanten volgens Bol | Zelf opbouwen via SEO, advertenties en social |
+| Kosten per verkoop | Commissie: vast bedrag plus percentage | Alleen betaalkosten van je betaalprovider |
+| Vaste kosten | Geen abonnement voor aanbieden | Bouw, hosting, platform en onderhoud |
+| Klantdata | Alleen voor afhandeling, retour, klachten en garantie | Van jou, binnen de AVG |
+| Merkbeleving | Beperkt, binnen de vormgeving van Bol | Volledig zelf te bepalen |
+| Concurrentie op de pagina | Andere verkopers met hetzelfde product | Geen directe concurrent op je eigen site |
+| Herhaalaankopen | Klant komt terug bij Bol, niet per se bij jou | Klant komt terug bij jou |
+
+### Klantdata: het grootste verschil dat vaak wordt onderschat
+
+Bij een bestelling via Bol krijg je de gegevens die nodig zijn om de order te verwerken. Op de AVG-pagina van het partnerplatform staat duidelijk waarvoor je die mag gebruiken: het verwerken en verzenden van de bestelling, de nazorg zoals retouren, klachtafhandeling en garantie, en wettelijke verplichtingen. Gebruik voor andere doelen, zoals marketing, profilering of delen met derden, is uitdrukkelijk verboden. Je mag de gegevens ook niet langer bewaren dan strikt nodig is.
+
+In de praktijk betekent dit: een klant die via Bol bij je koopt, kun je niet zomaar een nieuwsbrief sturen of later een aanbieding doen. Bij een eigen webshop kan dat wel, mits je toestemming en je privacyverklaring goed regelt. Juist herhaalaankopen en een eigen e-maillijst maken een webshop op lange termijn winstgevend.
+
+### Merkopbouw: wie ziet de klant eigenlijk?
+
+Op een marktplaats koopt de klant in de eerste plaats bij Bol. Dat is ook een reden dat de Autoriteit Consument & Markt (ACM) Bol in 2020 heeft aangesproken: consumenten moesten duidelijker kunnen zien wie de verkoper van een product is. Bol heeft de verkopersinformatie daarna aangepast, maar de beleving blijft die van het platform. Je productfoto's en beschrijving zijn zichtbaar, je verhaal, huisstijl en service veel minder.
+
+Verkoop je een eigen merk met een duidelijk verhaal, dan wil je dat klanten jou onthouden. Een eigen webshop geeft daar de ruimte voor: je eigen vormgeving, uitgebreide productinformatie, reviews op je eigen naam en content die in Google gevonden wordt. Verkoop je vooral producten van andere merken met een EAN-code, dan is merkopbouw minder belangrijk en weegt prijs en levertijd zwaarder. Dan is Bol vaak het logischere kanaal.
+
+### Wanneer kies je welke route?
+- Begin met Bol als je een product wilt testen, weinig budget hebt voor marketing of vooral bekende merken verkoopt.
+- Kies voor een eigen webshop als je een eigen merk hebt, herhaalaankopen verwacht of advies en service belangrijk zijn.
+- Combineer beide als je al omzet via Bol maakt en minder afhankelijk wilt worden van één platform.
+- Een eigen webshop is niet nodig als je alleen af en toe een product verkoopt of geen tijd hebt om bezoekers te trekken; dan levert Bol meer op.
+
+### Bol en een eigen webshop combineren
+
+Veel ondernemers gebruiken Bol als etalage en de eigen webshop als thuisbasis. Zorg dan dat je voorraad op één plek wordt bijgehouden, zodat je niet twee keer hetzelfde product verkoopt. Dat regel je met een koppeling tussen je webshop en je verkoopaccount, zodat voorraad en bestellingen automatisch worden bijgewerkt in plaats van met de hand.
+
+Let ook op je prijzen. Als je product op je eigen webshop duurder is dan op Bol, kiest de klant voor Bol. Veel merken houden de prijs gelijk en geven op de eigen webshop extra's die op een marktplaats niet kunnen, zoals een bundel, persoonlijk advies of een klantenaccount met voordelen. Zo bouw je je eigen klantenbestand op, terwijl Bol extra omzet blijft opleveren.
+
+Wil je een eigen webshop naast je marktplaatsverkoop opzetten? Next Growth bouwt webshops en de huisstijl die erbij hoort, met accounts, code en data op naam van je eigen bedrijf. De doorlooptijd is doorgaans enkele weken, afhankelijk van aangeleverde teksten en beeld. Meer lees je op onze pagina over webshops.
+
+### Veelgestelde vragen
+Vraag: Moet ik een abonnement betalen om op Bol te verkopen?
+Antwoord: Nee. Volgens het partnerplatform van Bol is het aanbieden van je assortiment gratis en betaal je alleen commissie over verkochte artikelen.
+
+Vraag: Hoe hoog is de commissie van Bol?
+Antwoord: Dat hangt af van de productgroep en de prijs. Je betaalt een vast bedrag per artikel plus een percentage van de verkoopprijs inclusief btw. Bij keukenartikelen is dat bijvoorbeeld 5% tot 12,5% plus € 0,05 tot € 0,95.
+
+Vraag: Mag ik Bol-klanten een nieuwsbrief sturen?
+Antwoord: Nee. Bol staat gebruik van klantgegevens alleen toe voor de afhandeling van de bestelling, retouren, klachten, garantie en wettelijke verplichtingen. Marketing en profilering zijn uitdrukkelijk verboden.
+
+Vraag: Kan ik dezelfde producten op Bol en op mijn eigen webshop verkopen?
+Antwoord: Ja, dat doen veel verkopers. Koppel wel je voorraad, zodat je niet meer verkoopt dan je hebt, en denk na over je prijzen op beide kanalen.
+
+Vraag: Is een eigen webshop duurder dan Bol?
+Antwoord: Bij de start wel, want je betaalt voor bouw, hosting en marketing. Per verkoop betaal je geen commissie, dus bij meer omzet en herhaalaankopen kan een eigen webshop juist voordeliger zijn.
+
+
+### Bronnen
+- [bol partnerplatform: Commissie (geraadpleegd december 2026)](https://partnerplatform.bol.com/en/idp/commission)
+- [bol partnerplatform: General Data Protection Regulation (GDPR)](https://partnerplatform.bol.com/en/idp/gdpr)
+- [bol partnerplatform: Start selling via bol as a European partner](https://partnerplatform.bol.com/en/selling-on-bol-com-as-an-eu-partner/)
+- [bol partnerplatform: Conditions en rates Shipping via bol](https://partnerplatform.bol.com/en/idp/conditions-and-rates-shipping-via-bol)
+- [ACM: Bol.com to inform consumers clearly who the seller is (14 september 2020)](https://acm.nl/en/node/19883)
 
 ---
 
@@ -3434,6 +3985,207 @@ Antwoord: Laat iemand buiten je vakgebied de tekst lezen en navertellen. Lukt da
 
 ---
 
+## Hoe registreer je je merknaam of logo, en wat kost dat?
+URL: https://nextgrowthdigital.nl/kennisbank-merknaam-logo-registreren
+Categorie: Branding
+Bijgewerkt: 2026-12-01
+
+Vraag: Hoe registreer je je merknaam of logo, en wat kost dat?
+
+Kort antwoord: Je registreert een merknaam of logo bij het Benelux-Bureau voor de Intellectuele Eigendom (BOIP). Een individueel merk kost € 244 voor één klasse, € 27 voor de tweede klasse en € 81 per extra klasse. Dat geldt tien jaar in de hele Benelux. Een Uniemerk voor de hele EU begint volgens BOIP vanaf € 850 voor één klasse.
+
+Kernpunten:
+- Een merk registreer je bij BOIP voor de hele Benelux. Alleen Nederland registreren kan niet.
+- Basistarief bij BOIP: € 244 voor één klasse, € 27 voor de tweede en € 81 voor elke volgende klasse. De tarieven zijn vrijgesteld van btw.
+- Een woordmerk beschermt de naam zelf, een beeldmerk een logo of een woord in een bepaalde vormgeving.
+- Gelijkenis met oudere merken komt via oppositie aan de orde: houders van oudere merken hebben na publicatie twee maanden om bezwaar te maken.
+- Je KVK-inschrijving geeft je geen exclusief recht op je naam. Dat recht krijg je alleen met een merkregistratie.
+
+### Wat is het verschil tussen je handelsnaam bij KVK en een merk?
+
+Veel ondernemers denken dat hun naam beschermd is zodra die in het Handelsregister staat. Dat klopt maar half. Volgens het Ondernemersplein van de Rijksoverheid geef je je handelsnaam op bij KVK als je je inschrijft, maar ontstaat de bescherming van de Handelsnaamwet pas als je de naam ook echt gebruikt. Het Ondernemersplein zegt er letterlijk bij: een handelsnaam is niet hetzelfde als een merk.
+
+BOIP legt het verschil scherp uit. Een handelsnaam beschermt je alleen in de regio waar je bedrijf actief is, en je hebt geen monopolie op de naam. Een bakker in een andere regio mag dus dezelfde naam voeren. Een geregistreerd merk geeft je wel een exclusief recht, en dat geldt direct in alle drie de Benelux-landen. BOIP formuleert het zo: je bezit je naam of logo pas echt als je het merk hebt geregistreerd.
+
+Een logo is een tweede reden om aan een merk te denken. De handelsnaam gaat over de naam waaronder je zaken doet; je logo valt daar niet onder. Wil je voorkomen dat een ander een logo gebruikt dat op het jouwe lijkt, dan is een beeldmerk de route.
+
+|  | Handelsnaam (KVK) | Merk (BOIP) |
+|---|---|---|
+| Hoe ontstaat het recht? | Door de naam actief te gebruiken | Door registratie in het merkenregister |
+| Waar geldt het? | In de regio waar je actief bent | In heel België, Nederland en Luxemburg |
+| Exclusief recht op de naam? | Nee, geen monopolie | Ja, voor de gekozen producten en diensten |
+| Beschermt het je logo? | Nee | Ja, als je een beeldmerk registreert |
+| Kosten | Onderdeel van je KVK-inschrijving | Vanaf € 244 voor één klasse, tien jaar geldig |
+
+### Woordmerk of beeldmerk: wat registreer je?
+
+BOIP onderscheidt in de toelichting op het depotformulier twee hoofdsoorten. Een woordmerk bestaat uit letters, cijfers of een combinatie daarvan. Een beeldmerk kan een zuiver beeld zijn, een beeld met letters of cijfers, of een woord in een bepaalde schrijfwijze. Daarnaast bestaan er bijzondere typen, zoals een vormmerk, kleurmerk of klankmerk, maar die zijn voor de meeste mkb-bedrijven niet relevant.
+
+Een woordmerk beschermt de naam los van de vormgeving. Als je logo over een paar jaar verandert, blijft de bescherming van de naam gewoon staan. Een beeldmerk beschermt juist het logo zoals je het indient. Verander je het ontwerp flink, dan dekt de oude registratie het nieuwe logo mogelijk niet meer. Voor de meeste bedrijven is een woordmerk daarom de eerste stap. Een beeldmerk is zinvol als het beeld zelf herkenbaar is, of als de naam te beschrijvend is om als woordmerk te worden toegelaten.
+
+Let op dat een merk onderscheidend moet zijn. BOIP weigert merken die beschrijvend of niet onderscheidend zijn. Het voorbeeld van het Ondernemersplein: het woord 'fiets' als merk voor fietsen. Bij een weigering krijg je de betaalde kosten niet terug.
+
+### Wat zijn klassen en hoeveel heb je er nodig?
+
+Je registreert een merk nooit in het algemeen, maar altijd voor bepaalde producten en diensten. Die zijn internationaal ingedeeld in 45 klassen, de zogenaamde Nice-classificatie. Volgens BOIP zijn de klassen 1 tot en met 34 voor producten en 35 tot en met 45 voor diensten. In de toelichting van BOIP staat als voorbeeld klasse 35: reclame, beheer van commerciële zaken en zakelijke administratie.
+
+Kies de klassen op basis van wat je nu verkoopt en wat je de komende jaren realistisch gaat doen. Te weinig klassen betekent dat een ander jouw naam voor een aanpalende activiteit kan registreren. Te veel klassen kost geld en heeft weinig zin: BOIP wijst erop dat je het merk binnen vijf jaar moet gebruiken voor de gekozen producten en diensten. Doe je dat niet, dan kan een ander bezwaar maken tegen de registratie voor die producten of diensten.
+
+### Wat kost een merkregistratie bij BOIP en EUIPO?
+
+De tarieven hieronder komen van de officiële tarievenpagina van BOIP en gelden voor een individueel merk. BOIP vermeldt dat de tarieven zijn vrijgesteld van btw. Een merk voor drie klassen kost dus € 244 plus € 27 plus € 81, samen € 352 voor tien jaar bescherming in de Benelux.
+
+Wil je je merk in de hele Europese Unie beschermen, dan vraag je een Uniemerk aan bij het EUIPO, het Bureau voor Intellectuele Eigendom van de Europese Unie. BOIP noemt daarvoor een bedrag vanaf € 850 voor één klasse en verwijst voor de actuele tarieven naar het EUIPO zelf. Voor landen buiten de EU kun je via BOIP een internationale registratie doen onder het Madrid-systeem van WIPO, maar volgens het Ondernemersplein alleen als je al een Benelux-merk hebt.
+
+Reken daarnaast op mogelijke kosten voor een merkengemachtigde als je de aanvraag laat begeleiden, en voor een eventuele oppositieprocedure. BOIP meldt dat een oppositie € 1.045 kost.
+
+| Onderdeel (BOIP, individueel merk) | Tarief |
+|---|---|
+| Registratie eerste klasse, tien jaar geldig | € 244 |
+| Tweede klasse | € 27 |
+| Elke klasse vanaf de derde | € 81 |
+| Toeslag spoedregistratie, eerste klasse | € 196 |
+| Verlenging met tien jaar, eerste klasse | € 263 |
+| Toeslag verlenging binnen zes maanden na vervaldatum | € 135 |
+| Uniemerk bij EUIPO (volgens BOIP) | vanaf € 850 voor één klasse |
+
+### Hoe registreer je een merk in vijf stappen?
+
+BOIP beschrijft het traject als een reeks vaste stappen. Na het indienen controleert BOIP de aanvraag op formele eisen en op de juiste klassen, toetst daarna of het merk aan de wettelijke eisen voldoet en publiceert de aanvraag in het merkenregister. Gemiddeld duurt aanvragen en registreren volgens BOIP drie maanden. Met een spoedregistratie gaat het sneller, maar dan vinden de toetsing en een eventuele oppositie pas na inschrijving plaats, waardoor de registratie later nog kan worden doorgehaald.
+
+- Zoek eerst of je naam of logo al bestaat: in het BOIP-merkenregister, in het Handelsregister en op internet. De Naamchecker zoekt in één keer in het KVK-Handelsregister en het merkenregister van BOIP. Voor merken buiten de Benelux verwijst BOIP naar TMView.
+- Kies of je een woordmerk, een beeldmerk of allebei registreert.
+- Bepaal de klassen en omschrijf je producten en diensten zo concreet mogelijk.
+- Maak een account aan in My BOIP en dien de aanvraag in. Betaal het depot per klasse.
+- Houd na publicatie de oppositietermijn van twee maanden in de gaten en bewaak daarna zelf het register, bijvoorbeeld met een merkbewaking.
+
+### Wanneer is een merkregistratie niet nodig?
+
+Een zzp'er of lokaal vakbedrijf dat onder de eigen naam werkt en vooral in de eigen regio klanten heeft, kan vaak prima zonder merk. De handelsnaam beschermt dan al in het gebied waar je actief bent. Een merk wordt interessanter als je landelijk werkt, producten onder je naam verkoopt via anderen, investeert in een herkenbaar logo en een website, of als je merk later onderdeel wordt van de waarde van je bedrijf bij een verkoop.
+
+Een goed moment om te registreren is voordat je veel geld uitgeeft aan drukwerk, belettering, een huisstijl en een website. Bij Next Growth zien we dat een naam en logo daarna in alles terugkomen: van je domein tot je offertes. Wij maken huisstijlen en websites, een zakelijke website vanaf € 1.500 tegen een vaste prijs, maar we geven geen juridisch merkadvies. Twijfel je over onderscheidend vermogen of de juiste klassen, schakel dan een merkengemachtigde in.
+
+### Veelgestelde vragen
+Vraag: Kan ik mijn merk alleen voor Nederland registreren?
+Antwoord: Nee. Volgens het Ondernemersplein registreer je bij BOIP altijd voor België, Nederland en Luxemburg samen.
+
+Vraag: Hoe lang is een merkregistratie geldig?
+Antwoord: Een Benelux-merk is tien jaar geldig en kan steeds met tien jaar worden verlengd. Verlengen kost bij BOIP € 263 voor de eerste klasse.
+
+Vraag: Moet ik mijn naam en mijn logo apart registreren?
+Antwoord: Dat hoeft niet, maar het zijn wel twee verschillende merken. Een woordmerk beschermt de naam in elke vormgeving, een beeldmerk beschermt het logo zoals je het indient.
+
+Vraag: Controleert BOIP of mijn merk op een ander merk lijkt?
+Antwoord: BOIP toetst onder meer of je merk onderscheidend is. Conflicten met oudere merken komen via oppositie: houders van oudere rechten hebben twee maanden na publicatie om bezwaar te maken.
+
+Vraag: Krijg ik mijn geld terug als mijn merk wordt geweigerd?
+Antwoord: Nee. Volgens BOIP en het Ondernemersplein worden de betaalde kosten bij een weigering niet terugbetaald. Zoek daarom vooraf goed en kies een onderscheidende naam.
+
+
+### Bronnen
+- [BOIP: Tarieven merken](https://www.boip.int/nl/ondernemers/merken/tarieven)
+- [BOIP: Merk registreren](https://www.boip.int/nl/ondernemers/merken/merk-registreren)
+- [BOIP: Trademark, from application to registration](https://www.boip.int/en/entrepreneurs/trademarks/trademark-from-application-to-registration)
+- [BOIP: You don't have a monopoly on your company name](https://www.boip.int/en/entrepreneurs/news/you-dont-have-a-monopoly-on-your-company-name)
+- [BOIP: Toelichting op het depotformulier](https://www.boip.int/uploads/inline/Toelichting%20depotformulier%20merkregistratie_01012020.pdf)
+- [Ondernemersplein (Rijksoverheid): Merkenrecht](https://ondernemersplein.overheid.nl/wetten-en-regels/merkenrecht/)
+- [Ondernemersplein (Rijksoverheid): Bedrijfsnaam (handelsnaam) vastleggen](https://ondernemersplein.overheid.nl/wetten-en-regels/bedrijfsnaam-handelsnaam-vastleggen/)
+- [BOIP: EU trademark registration](https://boip.int/en/node/139)
+
+---
+
+## Kun je een logo met AI laten maken, en is het dan van jou?
+URL: https://nextgrowthdigital.nl/kennisbank-logo-maken-met-ai
+Categorie: Branding
+Bijgewerkt: 2026-12-01
+
+Vraag: Kun je een logo met AI laten maken, en is het dan van jou?
+
+Kort antwoord: Je mag een logo met AI maken, maar je rechten erop zijn onzeker. Auteursrecht ontstaat in de EU alleen bij een eigen intellectuele schepping van een mens, dus een logo dat puur uit een prompt komt is waarschijnlijk niet beschermd. Je kunt het wel als merk registreren bij BOIP, mits het onderscheidend is en niet botst met een ouder merk.
+
+Kernpunten:
+- In de EU ontstaat auteursrecht alleen als een mens de creatieve keuzes maakt. Output die alleen uit een prompt komt, voldoet daar meestal niet aan.
+- Het US Copyright Office stelt dat het alleen geven van prompts je geen maker maakt; creatieve aanpassingen van de output kunnen wel beschermd zijn.
+- Een AI-tool kan in de voorwaarden de output aan jou toekennen, maar waarschuwt soms ook dat anderen vergelijkbare output kunnen krijgen.
+- Een merkregistratie bij BOIP vraagt geen auteursrecht, wel een onderscheidend teken. Gelijkenis met oudere merken komt aan de orde als de houder daarvan oppositie instelt.
+- Voor een tijdelijk logo, een test of een intern project is AI prima. Voor een merk waar je jaren in investeert, is menselijke uitwerking verstandig.
+
+### Heb je auteursrecht op een logo dat AI heeft gemaakt?
+
+Waarschijnlijk niet, als je alleen een prompt hebt ingetypt. De Universiteit Utrecht vat de Europese regel helder samen: auteursrecht ontstaat in de hele Europese Unie alleen wanneer een werk het resultaat is van de eigen intellectuele creatie van de auteur, en dat vereist dat een mens de creatieve keuzes maakt. Volgens die uitleg bestaat er daardoor geen auteursrechtelijke bescherming voor output die zonder menselijke creativiteit door generatieve AI is gemaakt.
+
+Het Amerikaanse Copyright Office komt in zijn rapport over AI en auteursrecht uit 2025 tot een vergelijkbare conclusie. AI-output is alleen beschermd waar een menselijke maker voldoende expressieve elementen heeft bepaald, en het enkel geven van prompts telt daarvoor niet. Het gebruik van AI als hulpmiddel staat bescherming volgens het rapport niet in de weg.
+
+Dat verandert als jij of een ontwerper de AI-output daarna creatief bewerkt. De Universiteit Utrecht noemt dat expliciet: als een mens wijzigingen aanbrengt in AI-output en die wijzigingen zelf een eigen intellectuele creatie zijn, kan er wel auteursrecht ontstaan. Een logo dat als AI-schets begint en daarna door een ontwerper wordt hertekend, aangepast en uitgewerkt, staat juridisch dus sterker dan een logo dat rechtstreeks uit een tool komt. Dit is geen juridisch advies; bij twijfel over een specifieke situatie is een IE-jurist het juiste aanspreekpunt.
+
+### Wat zeggen de voorwaarden van AI-tools over eigendom?
+
+Los van het auteursrecht spelen de gebruiksvoorwaarden van de tool een rol. De voorwaarden van OpenAI, het bedrijf achter ChatGPT, bepalen bijvoorbeeld dat jij voor zover de wet dat toelaat eigenaar bent van de output, en dat OpenAI eventuele eigen rechten op de output aan jou overdraagt. Andere tools hebben eigen voorwaarden, soms afhankelijk van een betaald of gratis abonnement. Lees ze dus na voor de tool die je gebruikt.
+
+Belangrijk zijn de kleine lettertjes. Dezelfde voorwaarden van OpenAI zeggen ook dat output niet uniek hoeft te zijn en dat andere gebruikers vergelijkbare output kunnen krijgen. De overdracht van rechten geldt niet voor de output van andere gebruikers. Voor een logo is dat precies het probleem: een merkteken moet juist onderscheidend zijn.
+
+### Kun je een AI-logo als merk registreren?
+
+Ja. Merkenrecht en auteursrecht zijn verschillende rechten. Voor een merkregistratie bij het Benelux-Bureau voor de Intellectuele Eigendom (BOIP) hoeft je logo geen auteursrechtelijk beschermd werk te zijn. Het moet wel onderscheidend zijn: BOIP weigert merken die beschrijvend of niet onderscheidend zijn, en de betaalde kosten krijg je dan niet terug. Een logo registreer je als beeldmerk.
+
+Een merkregistratie geeft je een exclusief recht in België, Nederland en Luxemburg voor de klassen die je kiest. Dat maakt het voor een AI-logo juist interessant: zonder auteursrecht is een merk vaak de enige stevige manier om te voorkomen dat een ander jouw logo gebruikt. Wat het kost en hoe het werkt, lees je in ons artikel over het registreren van je merknaam of logo.
+
+### Wat is het risico dat je AI-logo op een bestaand logo lijkt?
+
+AI-beeldgeneratoren zijn getraind op enorme hoeveelheden bestaande beelden. Een logo dat eruitziet als iets wat je eerder hebt gezien, is geen toeval. Voor logo's is dat extra riskant, omdat ze vaak simpel zijn: een letter, een cirkel, een berg of een blad. De kans dat je onbewust iets maakt wat dicht bij een bestaand merk ligt, is reëel.
+
+Ga er niet van uit dat BOIP je daarvoor waarschuwt. Volgens BOIP worden conflicten met oudere merken opgelost via oppositie: houders van oudere rechten hebben twee maanden na publicatie van jouw aanvraag om bezwaar te maken. BOIP meldt dat een oppositieprocedure € 1.045 kost en dat de verliezende partij dat bedrag aan de winnaar moet betalen. Zoek dus vooraf zelf in het merkenregister, ook op het beeld, en gebruik een omgekeerde afbeeldingszoekopdracht om te zien of je logo al ergens bestaat.
+
+- Zoek je logo met een omgekeerde afbeeldingszoekopdracht op internet.
+- Zoek in het BOIP-merkenregister op naam en op beeldelementen in je klassen.
+- Vermijd generieke symbolen die in jouw branche al veel voorkomen.
+- Laat de AI-versie hertekenen als vectorbestand, zodat het geen pixelafbeelding met rare details blijft.
+- Bewaar je prompts, tussenversies en bewerkingen: daarmee laat je zien hoe het logo tot stand kwam.
+
+### Wanneer is een AI-logo prima, en wanneer niet?
+
+AI is een goed hulpmiddel om snel richtingen te verkennen. Het probleem zit niet in het gebruik van AI, maar in het idee dat de eerste output meteen je merk is. De tabel hieronder helpt je kiezen.
+
+| Situatie | AI-logo verstandig? | Waarom |
+|---|---|---|
+| Tijdelijk logo voor een test of side project | Ja | Weinig investering, weinig te beschermen. |
+| Intern project, evenement of werktitel | Ja | Geen merkwaarde op lange termijn. |
+| Moodboard of schetsen voor een ontwerper | Ja | AI versnelt de verkenning, een mens maakt het af. |
+| Logo voor een bedrijf waar je jaren in investeert | Alleen met menselijke uitwerking | Je wilt auteursrecht, een registreerbaar merk en een uniek beeld. |
+| Logo dat je als merk wilt registreren | Pas na eigen zoekwerk | Risico op gelijkenis met oudere merken en oppositie. |
+
+### Hoe gebruik je AI verstandig bij je logo?
+
+Gebruik AI aan het begin van het proces, niet aan het eind. Laat een tool tientallen richtingen genereren en kies de ideeën die passen bij je positionering. Laat die daarna door een ontwerper uitwerken: hertekenen als vector, typografie kiezen, varianten maken voor klein en groot formaat, en het logo testen op je website, bedrijfsbus en social media. Leg het resultaat vast in een compact huisstijlblad of brandbook.
+
+Bij Next Growth kun je een logo en huisstijl laten ontwerpen en direct laten vertalen naar je website, met bestanden en accounts op jouw naam. Wil je er meteen een website bij, dan staat een zakelijke website binnen twee weken live, vanaf € 1.500 tegen een vaste prijs. Voor de juridische toets van je merk verwijzen we je naar een merkengemachtigde.
+
+### Veelgestelde vragen
+Vraag: Mag ik een logo uit ChatGPT of een andere AI-tool zakelijk gebruiken?
+Antwoord: Meestal wel, afhankelijk van de voorwaarden van de tool. Let erop dat je logo niet lijkt op een bestaand merk, want dat risico ligt bij jou.
+
+Vraag: Kan iemand anders mijn AI-logo zomaar kopiëren?
+Antwoord: Als er geen auteursrecht op rust, heb je weinig houvast. Een merkregistratie bij BOIP als beeldmerk geeft je wel een exclusief recht in de Benelux.
+
+Vraag: Telt een uitgebreide prompt als creatieve inbreng?
+Antwoord: Volgens het US Copyright Office niet: het enkel geven van prompts maakt je geen maker. Creatieve aanpassingen van de output kunnen wel beschermd zijn.
+
+Vraag: Controleert BOIP of mijn AI-logo op een ander logo lijkt?
+Antwoord: Reken daar niet op. Volgens BOIP moeten houders van oudere merken zelf binnen twee maanden na publicatie oppositie instellen. Zoek daarom vooraf zelf in het register.
+
+Vraag: Is een AI-logo goedkoper dan een ontwerper?
+Antwoord: De generatie zelf wel, maar je hebt vaak alsnog werk nodig om het om te zetten naar een bruikbaar vectorlogo met varianten. Reken dat mee voordat je kiest.
+
+
+### Bronnen
+- [Universiteit Utrecht: Auteursrechten en AI](https://www.uu.nl/organisatie/ai-beleid/docenten/auteursrechten-en-ai)
+- [US Copyright Office: Copyright Office releases Part 2 of AI report](https://www.copyright.gov/newsnet/2025/1060.html)
+- [OpenAI: Terms of Use](https://openai.com/policies/row-terms-of-use/)
+- [BOIP: Someone is registering a trademark that is similar to yours. What now?](https://www.boip.int/en/entrepreneurs/news/someone-is-registering-a-trademark-that-is-similar-to-yours-what-now)
+- [Ondernemersplein (Rijksoverheid): Merkenrecht](https://ondernemersplein.overheid.nl/wetten-en-regels/merkenrecht/)
+
+---
+
 ## Merkpositionering voor een mkb-bedrijf in 5 stappen
 URL: https://nextgrowthdigital.nl/kennisbank-merkpositionering-mkb
 Categorie: Branding
@@ -3793,6 +4545,99 @@ Antwoord: Doorgaans enkele weken, afhankelijk van het aantal feedbackrondes, de 
 ### Bronnen
 - [KVK: Je merk registreren, dit zijn de voordelen](https://kvk.nl/wetten-en-regels/je-merk-registreren-dit-zijn-de-voordelen/)
 - [Auteurswet, artikel 2 (wetten.overheid.nl)](https://wetten.overheid.nl/BWBR0001886/)
+
+---
+
+## Wat staat er in een brandbook en heb je er een nodig?
+URL: https://nextgrowthdigital.nl/kennisbank-brandbook-merkhandboek
+Categorie: Branding
+Bijgewerkt: 2026-12-01
+
+Vraag: Wat staat er in een brandbook en heb je er een nodig?
+
+Kort antwoord: Een brandbook is het document waarin je vastlegt waar je merk voor staat en hoe het eruitziet en klinkt: positionering, kernwaarden, tone of voice, logo, kleuren, lettertypen en beeld, met voorbeelden van goed en fout gebruik. Je hebt er een nodig zodra meerdere mensen of leveranciers namens je merk communiceren. Een zzp'er redt het vaak met één pagina huisstijlafspraken.
+
+Kernpunten:
+- Een brandbook beschrijft het merk zelf (waarom, voor wie, hoe je klinkt) en de visuele regels. Een huisstijlhandboek gaat alleen over de vormgeving.
+- Leg kleuren vast met exacte codes en beschrijf wanneer je ze wel en niet gebruikt, inclusief lichtere en donkere tinten.
+- Houd rekening met toegankelijkheid: volgens WCAG heeft gewone tekst een contrast van minstens 4,5:1 nodig.
+- Een brandbook werkt pas als het bij je leveranciers en webbouwer terechtkomt, samen met de bronbestanden.
+- Voor een zzp'er of starter is een kort document van één tot twee pagina's meestal genoeg.
+
+### Wat is een brandbook precies?
+
+Een brandbook, ook wel merkhandboek of brand guide genoemd, is de vaste referentie voor iedereen die iets maakt namens jouw bedrijf. Het beantwoordt twee vragen. De eerste: wie zijn we als merk, voor wie doen we het en wat beloven we? De tweede: hoe ziet dat eruit en hoe klinkt dat, op een website, een offerte, een bedrijfsbus of een Instagrampost?
+
+Het doel is herkenbaarheid en consistentie. De Rijksoverheid is een bekend voorbeeld van een organisatie met strakke huisstijlregels. Volgens rijksoverheid.nl maken het rijkslogo en de rijkshuisstijl direct duidelijk dat de Rijksoverheid de afzender is, en onderstrepen ze de neutraliteit en continuïteit van de overheid. Dat principe geldt op kleine schaal ook voor een installatiebedrijf of webshop: een klant moet in één oogopslag zien dat iets van jou komt, ongeacht wie het heeft gemaakt.
+
+### Wat staat er in een goed brandbook?
+
+Er is geen wettelijk of vast format. De onderdelen hieronder komen in de meeste brandbooks terug. Hoe groter je organisatie en hoe meer partijen voor je werken, hoe uitgebreider je ze uitwerkt.
+
+| Onderdeel | Wat leg je vast? |
+|---|---|
+| Merkverhaal en positionering | Waarom je bedrijf bestaat, voor wie je werkt, wat je belooft en waarin je verschilt van concurrenten. |
+| Kernwaarden | Drie tot vijf waarden, elk met een korte uitleg van wat ze in de praktijk betekenen. |
+| Tone of voice | Hoe je schrijft en praat: tutoyeren of beleefdheidsvorm, formeel of los, woorden die je wel en niet gebruikt, met voorbeeldzinnen. |
+| Logo | Varianten (liggend, staand, icoon), minimale grootte, vrije ruimte rondom en voorbeelden van fout gebruik. |
+| Kleuren | Hoofd- en accentkleuren met HEX-, RGB-, CMYK- en eventueel Pantone-codes, plus tinten en wanneer je welke kleur gebruikt. |
+| Typografie | Lettertypen voor koppen en lopende tekst, gewichten, groottes en een alternatief voor Word of e-mail. |
+| Beeldstijl | Soort foto's, illustraties en iconen, en wat je juist niet wilt zien. |
+| Toepassingen | Voorbeelden op website, social media, offerte, e-mailhandtekening, kleding en belettering. |
+
+### Wat is het verschil tussen een brandbook en een huisstijlhandboek?
+
+De termen worden vaak door elkaar gebruikt, maar er zit een verschil in reikwijdte. Een huisstijlhandboek beschrijft de visuele identiteit: logo, kleuren, lettertypen, beeld en de manier waarop die op dragers worden toegepast. Een brandbook omvat dat ook, maar begint een laag dieper, bij het merk zelf: positionering, kernwaarden, doelgroep en tone of voice.
+
+In de praktijk betekent dit: een huisstijlhandboek vertelt een drukker welke blauwe kleur hij moet gebruiken. Een brandbook vertelt een tekstschrijver ook waarom je bedrijf bestaat en hoe een klant zich na contact met je moet voelen. Wil je alleen de visuele kant goed regelen, dan is een huisstijlhandboek genoeg. Communiceren meerdere mensen namens je bedrijf, of laat je teksten en campagnes maken door anderen, dan heb je ook het merkdeel nodig. Meer over dat onderscheid lees je in ons artikel over het verschil tussen logo, huisstijl en merk.
+
+### Hoe leg je kleuren en lettertypen vast zodat een webbouwer er iets mee kan?
+
+Een brandbook als mooie pdf is voor een webbouwer pas bruikbaar als de waarden exact zijn. Het handboek van NL Design System, een ontwerpsysteem uit de Nederlandse overheidswereld, raadt aan om de belangrijkste kleuren te documenteren en te beschrijven in welke situatie ze gebruikt moeten worden en wanneer niet. Maak daarnaast een volledig overzicht met lichtere en donkere tinten en grijstinten, zodat niet telkens andere variaties worden gekozen. NL Design System legt zulke keuzes vast als design tokens: een naam met een waarde, zoals een kleur of lettertype, die interne teams en leveranciers helpen altijd de goede kleuren en lettertypen te gebruiken.
+
+Denk ook aan leesbaarheid. De internationale toegankelijkheidsrichtlijn WCAG 2.1 vraagt voor gewone tekst een contrastverhouding van minstens 4,5:1 met de achtergrond, en voor grote tekst minstens 3:1. Tekst die deel uitmaakt van een logo is daarvan uitgezonderd. Een lichtgrijze of pastelkleurige huisstijlkleur kan dus prima zijn voor vlakken of illustraties, maar niet voor lopende tekst op een witte achtergrond. Zet in je brandbook bij elke kleur waarvoor hij wel en niet geschikt is.
+
+- Kleuren met exacte HEX- en RGB-codes voor schermen en CMYK of Pantone voor drukwerk.
+- Per kleur: geschikt voor tekst, knoppen, achtergronden of alleen accenten.
+- Lettertypen met licentie-informatie: mag het lettertype op een website worden gebruikt?
+- Het logo als SVG voor web en als EPS of PDF voor drukwerk, in kleur, zwart en wit.
+- Een fallback-lettertype voor Word, e-mail en presentaties.
+
+### Hoe gebruik je een brandbook bij leveranciers en je webbouwer?
+
+Een brandbook dat in een map blijft zitten, levert niets op. Stuur het mee bij elke briefing: aan je webbouwer, drukker, signbedrijf, fotograaf, tekstschrijver en marketingbureau. Voeg altijd de bronbestanden toe: het logo in vectorformaat, de lettertypebestanden of een link naar het lettertype, en de kleurcodes. Zo hoeft niemand je logo van een oude website te knippen.
+
+Vraag een leverancier om bij oplevering te laten zien hoe het werk aansluit op het brandbook. Bij een website kun je controleren of knoppen, koppen en achtergronden de vastgelegde kleuren gebruiken en of tekst voldoende contrast heeft. Wijs ook één persoon aan die het brandbook beheert en vragen beantwoordt, anders ontstaan er na een jaar alsnog varianten.
+
+Zorg er verder voor dat de bestanden en accounts op jouw naam staan. Bij Next Growth leveren we huisstijl en website zo op dat accounts, code en data op naam van de klant staan, en vertalen we de huisstijl direct naar de website. Een zakelijke website staat bij ons binnen twee weken live, vanaf € 1.500 tegen een vaste prijs. Voor een huisstijl hangt de doorlooptijd af van de aangeleverde informatie en het aantal feedbackrondes.
+
+### Wanneer heb je geen uitgebreid brandbook nodig?
+
+Een zzp'er die zelf alle communicatie doet, heeft weinig aan een brandbook van veertig pagina's. Het grootste risico, dat anderen je merk verkeerd toepassen, speelt dan nauwelijks. Een starter weet bovendien vaak nog niet precies welke positionering werkt; dan legt een dik document keuzes vast die over een jaar weer veranderen.
+
+Wat wel verstandig is: een compact huisstijlblad van één of twee pagina's met je logo-varianten, kleurcodes, lettertypen en drie zinnen over hoe je klinkt. Dat is genoeg om een webbouwer, drukker of social-media-freelancer goed op weg te helpen. Een volledig brandbook wordt de moeite waard als je personeel aanneemt, met meerdere bureaus werkt, gaat franchisen of een rebranding doorvoert.
+
+### Veelgestelde vragen
+Vraag: Is een brandbook hetzelfde als een huisstijlhandboek?
+Antwoord: Niet helemaal. Een huisstijlhandboek gaat over de visuele regels. Een brandbook bevat die ook, maar beschrijft daarnaast positionering, kernwaarden en tone of voice.
+
+Vraag: Hoeveel pagina's moet een brandbook hebben?
+Antwoord: Daar is geen norm voor. Voor een zzp'er volstaan één tot twee pagina's; een bedrijf met personeel en meerdere leveranciers heeft vaak een uitgebreider document nodig.
+
+Vraag: In welk formaat lever je een brandbook aan?
+Antwoord: Meestal als pdf, samen met een map met bronbestanden: het logo als SVG en EPS of PDF, de kleurcodes en de lettertypen. Voor websites zijn exacte kleurwaarden belangrijker dan mooie opmaak.
+
+Vraag: Moeten mijn huisstijlkleuren toegankelijk zijn?
+Antwoord: Voor tekst wel. WCAG 2.1 vraagt een contrast van minstens 4,5:1 voor gewone tekst en 3:1 voor grote tekst. Tekst in een logo is uitgezonderd.
+
+Vraag: Wanneer moet ik mijn brandbook bijwerken?
+Antwoord: Bij een nieuwe positionering, een aangepast logo of nieuwe toepassingen, zoals een webshop of bedrijfsbus. Houd één versie bij en zet de datum erop.
+
+
+### Bronnen
+- [Rijksoverheid: Rijkshuisstijl en rijkswebsites](https://www.rijksoverheid.nl/themas/overheid-en-democratie/overheidscommunicatie/rijkshuisstijl-en-rijkswebsites)
+- [NL Design System: Design tokens, introductie](https://nldesignsystem.nl/handboek/huisstijl/design-tokens/)
+- [W3C: Understanding Success Criterion 1.4.3, Contrast (Minimum)](https://www.w3.org/WAI/WCAG21/Understanding/contrast-minimum.html)
 
 ---
 
@@ -4471,6 +5316,97 @@ Antwoord: Vaak wel, omdat je projecten en ervaring uit een groter gebied kunt bu
 
 ---
 
+## LinkedIn voor B2B-ondernemers: bedrijfspagina of persoonlijk profiel?
+URL: https://nextgrowthdigital.nl/kennisbank-linkedin-b2b-bedrijfspagina-of-profiel
+Categorie: Marketing en SEO
+Bijgewerkt: 2026-12-01
+
+Vraag: Moet ik als B2B-ondernemer posten via mijn LinkedIn-bedrijfspagina of via mijn persoonlijke profiel?
+
+Kort antwoord: Allebei, maar met een andere rol. Je persoonlijke profiel is waar je gesprekken voert, netwerkt en expertise laat zien; mensen volgen mensen. Je bedrijfspagina is de officiële aanwezigheid van je bedrijf, met website, branche en vacatures, en hoort volledig ingevuld en wekelijks bijgehouden te worden. Beide verwijzen naar je website, waar de aanvraag plaatsvindt.
+
+Kernpunten:
+- Een LinkedIn-bedrijfspagina is gratis en is volgens LinkedIn de officiële aanwezigheid van je organisatie.
+- Een persoonlijk profiel dat een bedrijf voorstelt in plaats van een echte persoon kan als spam worden gemarkeerd.
+- LinkedIn meldt dat pagina's met volledige informatie 30% meer weekelijkse weergaven krijgen.
+- Volgens LinkedIn zien bedrijven die wekelijks posten een twee keer zo hoge betrokkenheid.
+- Laat profiel, bedrijfspagina en website dezelfde bedrijfsomschrijving en diensten noemen.
+
+### Wat is het verschil tussen een bedrijfspagina en een persoonlijk profiel?
+
+LinkedIn omschrijft een bedrijfspagina als de officiële aanwezigheid van je organisatie op LinkedIn, los van de persoonlijke profielen die mensen voor zichzelf gebruiken. Je maakt een pagina gratis aan en beheert hem vanuit je eigen profiel. Een pagina laat zien wat je bedrijf doet, welke producten en diensten je hebt en welke vacatures openstaan.
+
+Een persoonlijk profiel is van jou als persoon. LinkedIn waarschuwt in zijn helpartikel over het aanmaken van een pagina dat persoonlijke profielen die een bedrijf of groep voorstellen in plaats van een echte persoon als spam of misbruik kunnen worden gemarkeerd. Maak dus geen profiel op naam van je bedrijf aan, maar gebruik daarvoor een bedrijfspagina.
+
+| Kenmerk | Persoonlijk profiel | Bedrijfspagina |
+|---|---|---|
+| Wie spreekt | Jij als ondernemer of specialist | Het bedrijf |
+| Sterk in | Gesprekken, netwerken, mening en ervaring delen | Officiële informatie, vacatures, projecten, nieuws |
+| Contact | Connecties en berichten met personen | Volgers; berichten als pagina plaatsen en reageren |
+| Link naar je website | Via het gedeelte Uitgelicht en je contactgegevens | Via het websiteveld en een aanpasbare actieknop |
+| Statistieken | Inzicht in je eigen berichten | Bezoekers, volgers, prestaties per bericht en vergelijking met concurrenten |
+
+### Waarvoor werkt je persoonlijke profiel het best?
+
+In B2B koop je vaak bij mensen die je vertrouwt. Een ondernemer die laat zien hoe hij denkt, welke problemen hij oplost en welke fouten hij ziet bij klanten, bouwt dat vertrouwen sneller op dan een bedrijfslogo. Je profiel is daarom de plek voor korte praktijkverhalen, een mening over iets in je vak, een les uit een project of een vraag aan je netwerk.
+
+Richt je profiel in als een ingang naar je bedrijf. Zet in je kopregel wat je doet en voor wie, niet alleen je functietitel. Gebruik het gedeelte Uitgelicht: volgens LinkedIn kun je daar berichten, artikelen, links naar externe websites en media zoals afbeeldingen, documenten en presentaties tonen. Zet daar een link naar je belangrijkste dienstpagina of een case op je website.
+
+### Waarvoor heb je de bedrijfspagina nodig?
+
+De bedrijfspagina is je visitekaartje voor iedereen die je bedrijf opzoekt: prospects die een offerte vergelijken, sollicitanten en partners. Ook als je weinig post, moet die pagina kloppen. LinkedIn schrijft in zijn best practices voor pagina's dat pagina's met volledige informatie 30% meer weekelijkse weergaven krijgen.
+
+Vul daarom alles in wat LinkedIn vraagt:
+
+- Logo en omslagafbeelding in je huisstijl.
+- Een overzichtstekst die begint met de termen waarop mensen je zoeken, zoals je diensten en je doelgroep.
+- Website, locatie, branche en bedrijfsgrootte.
+- Een aangepaste actieknop, bijvoorbeeld naar je contact- of offertepagina. LinkedIn laat je de klikken daarop volgen in de beheeromgeving.
+- Een volgknop voor de pagina op je eigen website, zoals LinkedIn aanbeveelt om volgers te werven.
+
+### Hoe vaak moet je posten?
+
+Voor de bedrijfspagina is LinkedIn concreet: plaats wekelijks. Volgens LinkedIn zien bedrijven die wekelijks posten een twee keer zo hoge betrokkenheid met hun content. Afbeeldingen leveren volgens dezelfde pagina doorgaans een twee keer zo hoog aantal reacties op en video krijgt vijf keer meer betrokkenheid. LinkedIn noemt ook dat een pagina na 150 volgers veel sneller kan groeien. Nodig daarom eerst je eigen connecties uit om de pagina te volgen en vraag medewerkers hetzelfde te doen. Medewerkers attenderen op belangrijke berichten kan volgens LinkedIn maximaal één keer per week.
+
+Voor je persoonlijke profiel noemt LinkedIn geen vast aantal. Praktisch werkt een ritme dat je maanden volhoudt beter dan een sprint van twee weken. Voor de meeste ondernemers is één tot drie berichten per week op het profiel goed te doen, plus regelmatig inhoudelijk reageren bij anderen. Hergebruik werk dat je toch al doet: een afgerond project wordt een bericht op de pagina, en jouw les uit dat project een bericht op je profiel.
+
+### Hoe hangt LinkedIn samen met je website en AI-zichtbaarheid?
+
+LinkedIn is geen vervanging voor je website. Een bericht zakt snel weg in de tijdlijn, terwijl een goede dienstpagina of case jaren vindbaar blijft. Gebruik LinkedIn om aandacht te trekken en verwijs voor de verdieping en de aanvraag naar je website. Zet bij links naar je site UTM-parameters, bijvoorbeeld utm_source=linkedin, zodat je in Google Analytics ziet welke berichten bezoek en aanvragen opleveren.
+
+Voor AI-zoekmachines telt vooral dat je bedrijf overal op dezelfde manier wordt beschreven. Een bedrijfspagina en een persoonlijk profiel zijn openbare plekken waar je naam, je diensten en je werkgebied staan. Laat die omschrijving overeenkomen met je website en je Google Bedrijfsprofiel. Verschillende beschrijvingen op verschillende plekken maken het voor een AI-assistent lastiger om helder te zeggen wat je doet. Hoeveel gewicht een AI-assistent precies aan LinkedIn geeft, maken de aanbieders niet bekend; consistentie is dus vooral een veilige basis, geen garantie.
+
+### Wanneer is LinkedIn niet de beste plek?
+
+Verkoop je vooral aan particulieren, zoals een installateur die badkamers of zonwering plaatst, dan levert LinkedIn meestal weinig aanvragen op. Een goed Google Bedrijfsprofiel en een website die gevonden wordt, zijn dan belangrijker. LinkedIn blijft wel nuttig voor werving van personeel en voor zakelijke opdrachtgevers, zoals aannemers en vastgoedbeheerders.
+
+Wil je LinkedIn inzetten als onderdeel van je marketing, dan helpt Next Growth met de basis daaronder: een website die laat zien wat je doet en aanvragen opvangt, vanaf € 1.500 tegen een vaste prijs en binnen twee weken live.
+
+### Veelgestelde vragen
+Vraag: Kan ik een LinkedIn-profiel aanmaken op naam van mijn bedrijf?
+Antwoord: Dat is niet de bedoeling. LinkedIn meldt dat persoonlijke profielen die een bedrijf voorstellen als spam of misbruik kunnen worden gemarkeerd. Maak een gratis bedrijfspagina aan en beheer die vanuit je eigen profiel.
+
+Vraag: Wat heb ik nodig om een bedrijfspagina aan te maken?
+Antwoord: Volgens LinkedIn moet je account meer dan één connectie hebben en minstens een dag oud zijn. Soms moet je eerst de werkervaring op je profiel verifiëren, en elke pagina heeft een unieke openbare URL nodig.
+
+Vraag: Hoe vaak moet een bedrijfspagina posten?
+Antwoord: LinkedIn adviseert wekelijks. Volgens LinkedIn zien bedrijven die wekelijks posten een twee keer zo hoge betrokkenheid met hun content.
+
+Vraag: Moet ik als eenmanszaak ook een bedrijfspagina hebben?
+Antwoord: Het is aan te raden voor herkenbaarheid en omdat klanten je bedrijf kunnen opzoeken, maar je profiel doet het meeste werk. Een volledig ingevulde pagina die af en toe een project toont, is voldoende.
+
+Vraag: Helpt LinkedIn om genoemd te worden door ChatGPT?
+Antwoord: Er is geen officiële bevestiging hoeveel AI-assistenten LinkedIn gebruiken. Zorg wel dat je LinkedIn, je website en je andere vermeldingen dezelfde omschrijving van je bedrijf geven.
+
+
+### Bronnen
+- [LinkedIn Marketing Solutions: LinkedIn Pages Best Practices](https://business.linkedin.com/marketing-solutions/company-pages/best-practices)
+- [LinkedIn Help: LinkedIn Page types and their functions](https://www.linkedin.com/help/linkedin/answer/a727893)
+- [LinkedIn Help: Troubleshoot creating a LinkedIn Page](https://www.linkedin.com/help/linkedin/answer/a726850)
+- [LinkedIn Help: Manage featured samples of your work on your LinkedIn profile](https://www.linkedin.com/help/linkedin/answer/111587)
+
+---
+
 ## Meta-advertenties (Facebook en Instagram) of Google Ads: wat werkt waarvoor?
 URL: https://nextgrowthdigital.nl/kennisbank-meta-ads-of-google-ads
 Categorie: Marketing en SEO
@@ -5119,6 +6055,204 @@ Antwoord: Nee, het rapport gaat over Copilot, Bing-samenvattingen en een aantal 
 - [Google Search Central: AI features and your website](https://developers.google.com/search/docs/appearance/ai-features)
 - [Practical Ecommerce: Bing's improved AI Performance section (juni 2026)](https://www.practicalecommerce.com/bings-improved-ai-performance-section)
 - [Seer Interactive: Are AI sites like ChatGPT sending your website traffic?](https://www.seerinteractive.com/insights/are-ai-sites-like-chatgpt-sending-your-website-traffic)
+
+---
+
+## Hoe komen je producten in de shoppingresultaten van ChatGPT?
+URL: https://nextgrowthdigital.nl/kennisbank-producten-in-chatgpt-shopping
+Categorie: AI-zoekmachines
+Bijgewerkt: 2026-12-01
+
+Vraag: Hoe krijg ik mijn producten in de shoppingresultaten van ChatGPT?
+
+Kort antwoord: ChatGPT kiest producten op basis van de vraag van de gebruiker en gestructureerde productgegevens zoals prijs en beschrijving, uit eigen en externe bronnen. Je vergroot je kans door OAI-SearchBot toe te laten, kloppende productdata op je site te zetten en via de Business Hub van OpenAI een productfeed aan te leveren. Shopify-winkels zijn al via Shopify Catalog gekoppeld.
+
+Kernpunten:
+- Productresultaten in ChatGPT zijn geen advertenties en worden volgens OpenAI niet beïnvloed door partnerschappen.
+- Winkels worden gerangschikt op onder meer beschikbaarheid, prijs, kwaliteit en of de winkel maker of hoofdverkoper is.
+- Shopify-winkels zijn volgens OpenAI al via Shopify Catalog in ChatGPT geïntegreerd.
+- Een directe productfeed lever je aan via de Business Hub van OpenAI, na verificatie van je identiteit.
+- Een feed of geschiktheid garandeert geen vermelding: niet alle producten worden getoond.
+
+### Hoe kiest ChatGPT welke producten het laat zien?
+
+OpenAI legt in zijn helpartikel Shopping with ChatGPT Search uit dat ChatGPT een of meer producten kan tonen als het denkt dat die passen bij wat de gebruiker zoekt. Daarbij kijkt het naar de vraag zelf, de context van de gebruiker zoals Memory en aangepaste instructies, gestructureerde productgegevens van eigen en externe aanbieders (bijvoorbeeld prijs en productbeschrijving) en andere inhoud van derden, zoals reviews.
+
+Als een product bij meerdere winkels te koop is, rangschikt ChatGPT de winkels op factoren als beschikbaarheid, prijs, kwaliteit en of de winkel de maker of de hoofdverkoper van het product is. OpenAI zegt er uitdrukkelijk bij dat productresultaten geen advertenties zijn en niet worden beïnvloed door partnerschappen van OpenAI. Advertenties staan los daarvan.
+
+Er zijn ook beperkingen die OpenAI zelf noemt: niet alle beschikbare producten worden getoond, en als een winkel prijzen of verzendvoorwaarden aanpast, kan het even duren voordat dat in ChatGPT zichtbaar is. Labels zoals Budget-friendly maakt ChatGPT zelf en reviewsamenvattingen komen van openbare websites; OpenAI controleert die reviews en beoordelingen niet.
+
+### Welke routes zijn er om in de resultaten te komen?
+
+Op basis van wat OpenAI publiceert, zijn er drie routes. Ze sluiten elkaar niet uit; de meeste webshops hebben baat bij alle drie.
+
+| Route | Voor wie | Wat je moet doen |
+|---|---|---|
+| Je eigen website, gevonden via ChatGPT search | Elke webshop | OAI-SearchBot toelaten in robots.txt en productpagina's met duidelijke, kloppende productgegevens |
+| Shopify Catalog | Winkels op Shopify | Volgens OpenAI is je productdata al geïntegreerd; zorg dat titels, prijzen en voorraad in Shopify kloppen |
+| Directe productfeed aan OpenAI | Winkels die hun catalogus rechtstreeks willen aanleveren | Bedrijf claimen in de Business Hub, identiteit verifiëren en een feed volgens de specificatie uploaden |
+
+### Stap 1: laat OAI-SearchBot je webshop bezoeken
+
+OpenAI gebruikt verschillende crawlers. Volgens de documentatie over de bots van OpenAI is OAI-SearchBot de crawler voor zoeken: hij wordt gebruikt om websites te tonen in de zoekfuncties van ChatGPT. GPTBot is een andere crawler, die bedoeld is voor het trainen van modellen. Je kunt GPTBot blokkeren en OAI-SearchBot toelaten; dat zijn aparte keuzes.
+
+Ook het helpartikel over ChatGPT search zegt dat je OAI-SearchBot moet toelaten als je site in zoekresultaten wil verschijnen. Pas je robots.txt aan, dan kan het volgens OpenAI ongeveer 24 uur duren voordat de systemen dat oppikken. Controleer ook of je hosting of firewall de bot niet ongemerkt tegenhoudt.
+
+### Stap 2: maak je productgegevens op de site compleet en eenduidig
+
+ChatGPT gebruikt gestructureerde productgegevens zoals prijs en beschrijving. Dezelfde basis heb je nodig voor Google. Google Search Central raadt aan om zowel gestructureerde gegevens op je productpagina's te zetten als een feed in Merchant Center, omdat de combinatie de kans op uitgebreide weergaven vergroot. Voor pagina's waar klanten direct kunnen kopen, spreekt Google van merchant listings; die ondersteunen ook informatie over verzending en retourbeleid.
+
+Concreet betekent dit voor elke productpagina:
+
+- Een heldere producttitel met merk, type en de belangrijkste variant, zoals maat of kleur.
+- Een beschrijving die vragen beantwoordt die klanten echt stellen, niet alleen een opsomming van specificaties.
+- Een zichtbare prijs, voorraadstatus en levertijd die overeenkomen met je gestructureerde gegevens en je feed.
+- Productcodes zoals GTIN of artikelnummer van de fabrikant, als je die hebt.
+- Duidelijke verzend- en retourinformatie op de pagina zelf of via een vaste link.
+
+### Stap 3: een directe productfeed aanleveren
+
+OpenAI heeft een eigen specificatie voor productfeeds. Volgens de handleiding op developers.openai.com begin je in de Business Hub van ChatGPT. Daar claim je je bedrijf, verifieer je je identiteit (verplicht voordat je producten kunt uploaden), kies je de landen en valuta waarin je verkoopt en lever je de feed aan. Dat kan door handmatig te uploaden, via een HTTPS-adres waar je feed staat of via SFTP. In het helpartikel over shopping verwijst OpenAI ook naar chatgpt.com/merchants om toegang tot directe feeds aan te vragen.
+
+Het productschema kent verplichte velden: item_id, title, description, url, brand, seller_name, image_url, availability en price, plus target_countries en store_country. Optioneel zijn onder meer gtin, mpn, sale_price, shipping_price, review_count en star_rating. Houd item_id stabiel, werk de feed bij als een aanbieding begint of eindigt en pas availability aan zodra een product uitverkocht of weer leverbaar is.
+
+Twee dingen om te weten. De feed regelt geen bestelling: je eigen website controleert het actuele aanbod op het moment dat de klant iets doet. En het veld voor zoekgeschiktheid staat standaard aan, maar geschiktheid garandeert volgens OpenAI niet dat je producten ook getoond worden.
+
+### Wat werkt niet of is niet nodig?
+
+Er is geen betaalde plaatsing in de productresultaten; OpenAI houdt resultaten en advertenties gescheiden. Je kunt een vermelding dus niet kopen. Ook trucs zoals productnamen volproppen met zoekwoorden helpen niet: ChatGPT zoekt producten die passen bij een concrete vraag, en de basis is dezelfde productdata die je ook voor Google nodig hebt. Wie zijn productpagina's en Merchant Center-feed al goed op orde heeft, heeft een groot deel van het werk dus al gedaan.
+
+Voor een kleine webshop met een handvol producten is een directe feed aan OpenAI vaak nog niet de eerste prioriteit. Begin dan met de crawlertoegang, complete productpagina's en kloppende prijzen. Een feed wordt interessanter als je veel producten, varianten of wisselende prijzen hebt.
+
+Bouw je een nieuwe webshop of wil je je bestaande productdata op orde brengen, dan kan Next Growth dat inrichten, met een productstructuur die geschikt is voor zowel Google als ChatGPT. Een webshop vraagt doorgaans enkele weken, afhankelijk van aangeleverde teksten en beeld.
+
+### Veelgestelde vragen
+Vraag: Kan ik betalen om in de shoppingresultaten van ChatGPT te komen?
+Antwoord: Nee. OpenAI schrijft dat productresultaten geen advertenties zijn en niet worden beïnvloed door partnerschappen. Advertenties in ChatGPT staan daar los van.
+
+Vraag: Mijn webshop draait op Shopify. Moet ik nog iets doen?
+Antwoord: Volgens OpenAI is productdata van Shopify-winkels al via Shopify Catalog in ChatGPT geïntegreerd. Zorg wel dat je titels, beschrijvingen, prijzen en voorraad in Shopify kloppen.
+
+Vraag: Moet ik GPTBot toelaten om in ChatGPT Shopping te komen?
+Antwoord: Voor zoekresultaten gaat het om OAI-SearchBot. GPTBot is bedoeld voor het trainen van modellen; die kun je apart blokkeren zonder OAI-SearchBot te blokkeren.
+
+Vraag: Waarom toont ChatGPT een oude prijs van mijn product?
+Antwoord: OpenAI meldt dat het even kan duren voordat aangepaste prijzen of verzendvoorwaarden zichtbaar zijn. Werk je feed direct bij bij prijswijzigingen en zorg dat je productpagina dezelfde prijs toont.
+
+Vraag: Garandeert een productfeed dat mijn producten getoond worden?
+Antwoord: Nee. OpenAI zegt dat niet alle beschikbare producten getoond worden en dat geschiktheid voor zoeken geen garantie op weergave is.
+
+
+### Bronnen
+- [OpenAI Help Center: Shopping with ChatGPT Search](https://help.openai.com/en/articles/11128490)
+- [OpenAI Developers: Product feeds, aan de slag](https://developers.openai.com/commerce/guides/get-started)
+- [OpenAI Developers: Product feed schema](https://developers.openai.com/commerce/specs/file-upload/products)
+- [OpenAI Developers: Overview of OpenAI Crawlers](https://developers.openai.com/api/docs/bots)
+- [Google Search Central: Product structured data](https://developers.google.com/search/docs/appearance/structured-data/product)
+
+---
+
+## Hoe meet je hoeveel bezoekers en aanvragen uit ChatGPT en Perplexity komen?
+URL: https://nextgrowthdigital.nl/kennisbank-ai-verkeer-meten-analytics
+Categorie: AI-zoekmachines
+Bijgewerkt: 2026-12-01
+
+Vraag: Hoe meet ik hoeveel bezoekers en aanvragen uit ChatGPT en Perplexity komen?
+
+Kort antwoord: Kijk in Google Analytics 4 naar het standaardkanaal AI Assistant en naar de sessiebron, zoals chatgpt.com en perplexity.ai. ChatGPT voegt aan links meestal utm_source=chatgpt.com toe. Koppel die bron aan je formulierinzendingen als conversie. Verkeer zonder verwijzer valt onder Direct en Google AI Overviews tellen mee als organisch zoekverkeer, dus je ziet altijd een ondergrens.
+
+Kernpunten:
+- GA4 heeft een standaardkanaal AI Assistant voor bezoekers uit onder meer ChatGPT, Gemini, Copilot en Grok.
+- Google AI Overviews en AI Mode vallen in GA4 niet onder AI Assistant maar onder Organic Search.
+- In Search Console staan klikken uit AI Overviews en AI Mode in het rapport Prestaties onder zoektype Web, zonder apart filter.
+- Met een eigen kanaalgroep en een regex op de bron bundel je AI-verkeer zelf; de volgorde van kanalen bepaalt waar een sessie terechtkomt.
+- Bezoek zonder verwijzer of UTM-tag komt als Direct binnen, dus AI-verkeer is in je cijfers altijd een ondergrens.
+
+### Waarom AI-verkeer apart meten?
+
+Als een AI-assistent jouw bedrijf noemt en een link geeft, klikt een deel van de lezers door naar je website. Dat zijn vaak bezoekers die al een vraag hebben gesteld en een antwoord hebben gelezen, dus ze komen met een duidelijk doel binnen. Wil je weten of je inspanningen voor AI-zichtbaarheid iets opleveren, dan moet je dat verkeer los van gewone zoekresultaten en verwijzingen kunnen zien.
+
+Dit artikel gaat over het meten van bezoek en aanvragen op je eigen website. Wil je weten wat ChatGPT of Perplexity over je bedrijf zegt, lees dan ons artikel over het controleren van je AI-zichtbaarheid. Hoe je in het algemeen meet wat je website oplevert, staat in het artikel over een meetbare website.
+
+### Hoe herkent Google Analytics 4 bezoek uit AI-assistenten?
+
+Google Analytics 4 deelt elke sessie in bij een standaardkanaal. Volgens de helppagina van Google Analytics over standaardkanaalgroepen bestaat er een kanaal AI Assistant: het kanaal waarlangs gebruikers op je site komen vanuit bronnen zoals ChatGPT, Gemini, Deepseek, Copilot of Grok. Een sessie komt in dit kanaal als het medium ai-assistant is, of als de verwijzer voorkomt op een lijst met AI-assistenten die Google bijhoudt.
+
+Belangrijk: Google sluit zijn eigen AI Overviews en AI Mode uitdrukkelijk uit van dit kanaal. Die klikken telt GA4 mee onder Organic Search, net als gewone klikken uit de zoekresultaten. Ook Google Search Central zegt dat verkeer uit AI Overviews en AI Mode in Search Console meetelt in het rapport Prestaties, onder zoektype Web. Je kunt dat verkeer dus niet los zien, alleen per pagina volgen of vertoningen en klikken veranderen.
+
+| Herkomst | Waar je het ziet | Wat je kunt meten |
+|---|---|---|
+| ChatGPT, Gemini, Copilot en andere assistenten met verwijzer | GA4, kanaal AI Assistant en sessiebron | Sessies, betrokkenheid en conversies per bron |
+| Links met utm_source=chatgpt.com | GA4, sessiebron chatgpt.com | Bezoek uit ChatGPT, ook als de verwijzer ontbreekt |
+| Google AI Overviews en AI Mode | GA4 Organic Search en Search Console Prestaties (Web) | Alleen samen met gewone zoekklikken |
+| AI-bezoek zonder verwijzer of tag | GA4, kanaal Direct | Niet te onderscheiden van getypt of opgeslagen bezoek |
+
+### Wat doet utm_source=chatgpt.com?
+
+ChatGPT voegt aan links naar websites een UTM-parameter toe: utm_source=chatgpt.com. Analytics leest die parameter uit en zet het bezoek op bron chatgpt.com, ook als de browser geen verwijzer meestuurt. Dat maakt ChatGPT-verkeer in de praktijk goed herkenbaar.
+
+Helemaal waterdicht is het niet. Search Engine Roundtable meldde in oktober 2026 dat de tags een paar dagen ontbraken op links uit ChatGPT, waardoor die bezoeken onder Direct terechtkwamen. Volgens een update in hetzelfde artikel ging het om een fout en tagt ChatGPT zijn links weer met utm_source=chatgpt.com. Zie je in je cijfers een plotselinge daling van ChatGPT en een gelijktijdige stijging van Direct op dezelfde pagina's, kijk dan eerst of zo'n technische oorzaak meespeelt voordat je conclusies trekt.
+
+Een voorwaarde om überhaupt als link in ChatGPT te verschijnen: de zoekcrawler van OpenAI moet je site mogen bezoeken. OpenAI schrijft in zijn helppagina over ChatGPT search dat je OAI-SearchBot moet toelaten. Blokkeer je die in robots.txt, dan heeft meten weinig zin.
+
+### Zo zet je een eigen kanaal voor AI-verkeer op
+
+Het standaardkanaal AI Assistant is een goed begin, maar je bepaalt niet zelf welke bronnen erin vallen. Wil je dat wel, maak dan een eigen kanaalgroep. Volgens de helppagina van Google Analytics over aangepaste kanaalgroepen gaat dat zo:
+
+- Ga in GA4 naar Beheer, onder Gegevensweergave naar Kanaalgroepen. Je hebt minstens de rol Editor op property-niveau nodig.
+- Maak een nieuwe kanaalgroep; die begint als kopie van de standaardgroep.
+- Voeg een kanaal toe, bijvoorbeeld AI-assistenten, met als voorwaarde: Bron, komt overeen met regex. Een praktisch startpunt is chatgpt\.com|perplexity\.ai|claude\.ai|gemini\.google\.com|copilot\.microsoft\.com. Vul deze lijst aan met bronnen die je in je eigen rapport Verkeersacquisitie tegenkomt.
+- Zet het AI-kanaal boven Referral. GA4 deelt verkeer in bij het eerste kanaal waarvan de definitie overeenkomt, dus staat Referral erboven, dan verdwijnt je AI-verkeer daarin.
+- Sla het kanaal en de groep op. Een aangepaste kanaalgroep werkt volgens Google ook met terugwerkende kracht in je rapporten.
+- Let op de limiet: een standaard GA4-property mag twee aangepaste kanaalgroepen hebben naast de standaardgroep.
+
+### Hoe zie je of AI ook aanvragen oplevert?
+
+Bezoekers tellen is één ding, aanvragen een ander. Stel in GA4 je belangrijkste acties in als belangrijke gebeurtenis: het versturen van je offerteformulier, een klik op je telefoonnummer en een klik op WhatsApp. Daarna zie je in het rapport Verkeersacquisitie per kanaal en per sessiebron hoeveel van die acties uit AI-verkeer komen.
+
+Bij kleine aantallen is dat rapport vooral een indicatie. Twee aanvragen uit ChatGPT in een maand zeggen weinig over een trend. Daarom is een tweede bron handig: vraag in je formulier hoe iemand je gevonden heeft, met ChatGPT of een andere AI-assistent als keuzemogelijkheid. Bezoekers die eerst iets in ChatGPT lazen en later je naam in Google typten, komen in GA4 niet als AI-verkeer binnen, maar zij kunnen het je wel zelf vertellen.
+
+Werk je met een CRM, sla dan de bron en de landingspagina van elke aanvraag mee op. Dan zie je niet alleen hoeveel aanvragen uit AI komen, maar ook welke daarvan opdracht werden.
+
+### Welke beperkingen moet je accepteren?
+
+AI-verkeer meten levert altijd een ondergrens op. Dit zijn de belangrijkste redenen:
+
+- Niet elke app of browser stuurt een verwijzer mee. Zonder verwijzer en zonder UTM-tag telt GA4 het bezoek als Direct.
+- Veel mensen lezen een antwoord, onthouden je naam en zoeken je later op. Dat bezoek telt als organisch of direct.
+- Google AI Overviews en AI Mode zijn in GA4 en Search Console niet los te zien van gewone zoekresultaten.
+- Bezoekers die cookies weigeren, zie je afhankelijk van je instellingen beperkt of niet terug.
+- Een bron die niet op Googles lijst staat, valt in de standaardgroep onder Referral. Een eigen kanaalgroep lost dat deels op.
+
+### Wanneer is dit de moeite waard?
+
+Voor een bedrijf dat net begint met AI-zichtbaarheid is het voldoende om eens per maand naar het kanaal AI Assistant en de sessiebronnen te kijken. Een eigen kanaalgroep is zinvol zodra je wilt rapporteren aan een team of de cijfers wilt vergelijken met SEO en advertenties. Pas als AI-verkeer een merkbaar deel van je aanvragen wordt, loont het om bron en landingspagina in je CRM vast te leggen.
+
+Bij Next Growth richten we de meting in als onderdeel van de website. Een zakelijke website kost vanaf € 1.500 tegen een vaste prijs en staat binnen twee weken live; met een gekoppeld CRM zie je per aanvraag waar die vandaan kwam.
+
+### Veelgestelde vragen
+Vraag: Waar vind ik ChatGPT-verkeer in Google Analytics 4?
+Antwoord: Open Rapporten, Acquisitie, Verkeersacquisitie en kijk naar het kanaal AI Assistant. Kies als dimensie Sessiebron om chatgpt.com, perplexity.ai en andere bronnen apart te zien.
+
+Vraag: Telt Google AI Overviews mee als AI-verkeer in GA4?
+Antwoord: Nee. Google sluit AI Overviews en AI Mode uit van het kanaal AI Assistant en telt die klikken onder Organic Search. In Search Console staan ze in het rapport Prestaties onder zoektype Web.
+
+Vraag: Waarom zie ik zo weinig verkeer uit Perplexity of ChatGPT?
+Antwoord: Een deel van het bezoek komt zonder verwijzer binnen en telt als Direct. Daarnaast zoeken veel mensen je later zelf op. Je cijfers zijn dus een ondergrens, geen totaal.
+
+Vraag: Moet ik zelf een regex maken als GA4 al een AI-kanaal heeft?
+Antwoord: Niet per se. Het standaardkanaal is voor de meeste bedrijven genoeg. Een eigen kanaalgroep is handig als je zelf wilt bepalen welke bronnen meetellen of als je bronnen mist die nu onder Referral vallen.
+
+Vraag: Kan ik zien welke vraag iemand in ChatGPT stelde?
+Antwoord: Nee. Je ziet de bron en de pagina waarop iemand binnenkwam, niet de vraag. Die landingspagina geeft wel een goede aanwijzing over het onderwerp.
+
+
+### Bronnen
+- [Google Analytics Help: Standaardkanaalgroep (Default channel group)](https://support.google.com/analytics/answer/9756891)
+- [Google Analytics Help: Aangepaste kanaalgroepen (Custom channel groups)](https://support.google.com/analytics/answer/13051316)
+- [Google Search Central: AI features and your website](https://developers.google.com/search/docs/appearance/ai-features)
+- [OpenAI Help Center: ChatGPT search](https://help.openai.com/en/articles/9237897-chatgpt-search)
+- [Search Engine Roundtable: OpenAI Drops UTM Parameters From ChatGPT Results (oktober 2026)](https://seroundtable.com/utm-parameters-missing-chatgpt-42299.html)
 
 ---
 
