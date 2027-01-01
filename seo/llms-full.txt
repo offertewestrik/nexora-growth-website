@@ -423,6 +423,118 @@ Antwoord: Begin met de pagina's die klanten nodig hebben om te beslissen: dienst
 
 ---
 
+## Heeft je website een pagina met veelgestelde vragen nodig?
+URL: https://nextgrowthdigital.nl/kennisbank-faq-pagina-website
+Categorie: Websites
+Bijgewerkt: 2027-01-01
+
+Vraag: Heeft je website een pagina met veelgestelde vragen nodig?
+
+Kort antwoord: Ja, als klanten je steeds dezelfde vragen stellen over prijs, levertijd, werkwijze of garantie. Goede vragen en antwoorden nemen twijfel weg en geven zoekmachines en AI-systemen tekst die ze kunnen citeren. Verwacht geen uitklapbare resultaten in Google meer: het FAQ-rich result wordt sinds mei 2026 niet meer getoond. Zet antwoorden bij voorkeur op de pagina waar de vraag opkomt.
+
+Kernpunten:
+- Een FAQ is nuttig als de vragen echt van klanten komen en de antwoorden concreet zijn.
+- Google toont het FAQ-rich result sinds 7 mei 2026 niet meer in de zoekresultaten en heeft de documentatie ervan in juni 2026 verwijderd.
+- Voor AI Overviews en AI Mode is volgens Google geen speciale markup nodig; de tekst op de pagina telt.
+- Vragen bij de juiste dienst of het juiste product werken meestal beter dan één lange verzamelpagina.
+- Een FAQ is geen plek voor informatie die eigenlijk in je hoofdtekst thuishoort, zoals je prijs of werkgebied.
+
+### Wat levert een pagina met veelgestelde vragen op?
+
+Voor klanten haalt een FAQ drempels weg. Wie overweegt een offerte aan te vragen, heeft vaak nog een paar praktische vragen: wat kost het ongeveer, hoe lang duurt het, wat als het tegenvalt. Staat het antwoord op je site, dan hoeft die bezoeker niet te bellen of verder te zoeken bij een concurrent.
+
+Voor jezelf scheelt het tijd. Elke vraag die de website beantwoordt, hoef je niet nog eens per telefoon of mail uit te leggen. En de aanvragen die binnenkomen zijn beter voorbereid.
+
+Voor zoekmachines en AI-systemen is een vraag met een direct antwoord prettig leesbare tekst. Mensen typen hun vragen steeds vaker als hele zin, in Google en in ChatGPT. Een pagina waarop diezelfde vraag letterlijk staat, met een antwoord dat zonder de rest van de pagina te begrijpen is, sluit daar goed op aan. Google noemt in zijn richtlijn voor nuttige content als toets of een lezer na het lezen genoeg weet om zijn doel te bereiken, of dat hij opnieuw moet gaan zoeken.
+
+### Wat zegt Google over FAQPage structured data?
+
+FAQPage is een type uit schema.org waarmee je in de code van een pagina aangeeft dat die uit vragen en antwoorden bestaat. Schema.org omschrijft het als een webpagina die een of meer veelgestelde vragen presenteert. Jarenlang kon die markup in Google een uitklapbaar blokje met vragen onder je zoekresultaat opleveren: het FAQ-rich result.
+
+Dat is voorbij. In augustus 2023 kondigde Google aan dat het FAQ-rich result alleen nog werd getoond voor bekende, gezaghebbende websites van overheden en zorginstellingen. In mei 2026 volgde de volledige afbouw: volgens het overzicht met documentatie-updates van Google Search Central verschijnt de functie vanaf 7 mei 2026 niet meer in Google Zoeken, en op 15 juni 2026 is de documentatie verwijderd.
+
+Moet je bestaande markup dan weghalen? Google schreef in 2023 dat proactief verwijderen niet nodig is: structured data die niet wordt gebruikt veroorzaakt geen problemen in Zoeken, maar heeft daar ook geen zichtbaar effect. Voor de AI-functies van Google geldt hetzelfde nuchtere verhaal. Google stelt dat structured data niet vereist is voor generatieve AI-zoekfuncties en dat er geen speciale schema.org-markup bestaat die je daarvoor moet toevoegen.
+
+De conclusie: FAQPage-markup kan geen kwaad en kan andere systemen helpen je pagina te begrijpen, maar reken er niet op dat het je iets oplevert in Google. Gebruik je het toch, houd je dan aan de algemene regels van Google voor structured data: markeer alleen inhoud die bezoekers op de pagina kunnen zien en zorg dat de markup een eerlijke weergave van de pagina is.
+
+| Moment | Wat Google veranderde |
+|---|---|
+| Augustus 2023 | FAQ-rich result alleen nog voor bekende, gezaghebbende overheids- en gezondheidswebsites |
+| 7 mei 2026 | FAQ-rich result verschijnt niet meer in Google Zoeken |
+| 15 juni 2026 | Documentatie van het FAQ-rich result verwijderd |
+
+### Helpt een FAQ om genoemd te worden in AI-antwoorden?
+
+Een FAQ is geen garantie, maar de vorm past bij hoe AI-systemen werken: ze zoeken passages die een vraag volledig beantwoorden. Een antwoord van twee of drie zinnen waarin het onderwerp bij naam wordt genoemd, is makkelijker over te nemen dan een antwoord dat begint met 'ja, dat klopt'.
+
+Google is duidelijk over zijn eigen AI-functies: er gelden dezelfde basisregels als voor gewone zoekresultaten. Een pagina moet geïndexeerd zijn en in aanmerking komen voor een snippet. Google zegt ook dat je niet op een speciale manier voor AI hoeft te schrijven en je tekst niet in kleine brokjes hoeft op te knippen. Het waarschuwt zelfs voor het tegenovergestelde: aparte pagina's maken voor elke denkbare variant van een zoekvraag kan onder het spambeleid vallen.
+
+Schrijf je FAQ dus voor je klant. Als het antwoord klopt, concreet is en nergens anders zo duidelijk staat, is het vanzelf ook bruikbaar voor een AI-systeem.
+
+### Hoe kies je goede vragen?
+
+De beste vragen verzin je niet, die verzamel je. Gebruik de woorden van je klant, niet je eigen vakjargon.
+
+- Loop je mailbox, WhatsApp en offertegesprekken van de afgelopen maanden na en noteer wat steeds terugkomt.
+- Kijk in Search Console op welke vragen je site al wordt vertoond.
+- Neem de lastige vragen mee: prijs, meerwerk, wachttijd, garantie en wat er gebeurt als iets misgaat.
+- Begin elk antwoord met het antwoord zelf, en geef daarna pas de toelichting.
+- Noem bedragen, termijnen en voorwaarden waar je dat kunt; 'dat hangt ervan af' is alleen een antwoord als je erbij zegt waarvan.
+- Houd het bij vijf tot tien vragen per onderwerp en schrap vragen die niemand stelt.
+
+### Eén FAQ-pagina of vragen per pagina?
+
+Een losse pagina met alle vragen is handig voor algemene zaken als betaling, bereikbaarheid en werkgebied. Voor alles wat over één dienst of product gaat, werkt een kort blok met vragen onderaan die pagina meestal beter. De bezoeker heeft de vraag op het moment dat hij de dienst bekijkt, niet drie klikken verderop.
+
+Combineren kan ook: per dienstpagina drie tot vijf vragen, en een algemene pagina voor de rest. Zet dan niet dezelfde vraag met hetzelfde antwoord op tien plekken. Eén goede plek per vraag is genoeg, met een link ernaartoe waar dat helpt.
+
+| Vorm | Sterk bij | Zwak bij |
+|---|---|---|
+| Eén algemene FAQ-pagina | Algemene vragen over bestellen, betalen, contact en service | Vragen over één specifieke dienst; de pagina wordt snel lang en onoverzichtelijk |
+| Vragen onderaan een dienst- of productpagina | Twijfels wegnemen vlak voor een aanvraag of bestelling | Vragen die voor het hele bedrijf gelden |
+| Eigen artikel per vraag | Grote vragen die meer dan een paar zinnen uitleg nodig hebben | Kleine praktische vragen; die verdienen geen eigen pagina |
+
+### Wanneer heb je geen FAQ nodig?
+
+Een FAQ is niet verplicht en niet altijd een verbetering. Sla hem over of stel hem uit in deze gevallen.
+
+- Je hebt nog geen klantvragen verzameld en zou de vragen moeten verzinnen.
+- De antwoorden horen eigenlijk in de hoofdtekst. Staat je prijs alleen in de FAQ, dan is je dienstpagina niet af.
+- Je site is een onepager met een eenvoudig aanbod dat zichzelf uitlegt.
+- Niemand gaat de pagina bijhouden. Een FAQ met oude prijzen of openingstijden doet meer kwaad dan goed.
+- Je wilt hem alleen voor een uitklapbaar resultaat in Google. Dat bestaat niet meer.
+
+### Hoe pakken wij dit aan?
+
+Bij Next Growth bouwen we vragen en antwoorden in op de pagina's waar ze thuishoren, op basis van wat klanten in de praktijk vragen. Dat hoort bij een zakelijke website vanaf € 1.500 voor een vaste prijs, die binnen twee weken live staat. De vragen lever je zelf aan of halen we samen op in het eerste gesprek; jij kent je klanten het best.
+
+### Veelgestelde vragen
+Vraag: Is een FAQ-pagina goed voor SEO?
+Antwoord: Indirect. Een FAQ levert geen apart resultaat in Google meer op, maar goede antwoorden maken je pagina's vollediger en sluiten aan op zoekvragen in hele zinnen.
+
+Vraag: Moet ik FAQPage structured data nog toevoegen?
+Antwoord: Het hoeft niet. Google toont het FAQ-rich result sinds mei 2026 niet meer en zegt dat structured data niet vereist is voor zijn AI-functies. Toevoegen kan geen kwaad, zolang de vragen zichtbaar op de pagina staan.
+
+Vraag: Moet ik bestaande FAQ-markup van mijn site verwijderen?
+Antwoord: Nee. Google gaf in 2023 aan dat proactief verwijderen niet nodig is, omdat ongebruikte structured data geen problemen geeft in Zoeken.
+
+Vraag: Hoeveel vragen zet je in een FAQ?
+Antwoord: Vijf tot tien per onderwerp is een werkbare richtlijn. Liever een paar vragen die klanten echt stellen dan een lange lijst die niemand leest.
+
+Vraag: Mag ik dezelfde vraag op meerdere pagina's zetten?
+Antwoord: Liever niet met exact hetzelfde antwoord. Kies één plek voor het volledige antwoord en verwijs daar vanaf andere pagina's naar.
+
+
+### Bronnen
+- [Google Search Central: Latest documentation updates (FAQ rich result, mei en juni 2026)](https://developers.google.com/search/updates)
+- [Google Search Central Blog: Changes to HowTo and FAQ rich results (augustus 2023)](https://developers.google.com/search/blog/2023/08/howto-faq-changes)
+- [Google Search Central: AI features and your website](https://developers.google.com/search/docs/appearance/ai-features)
+- [Google Search Central: General structured data guidelines](https://developers.google.com/search/docs/appearance/structured-data/sd-policies)
+- [Google Search Central: Creating helpful, reliable, people-first content](https://developers.google.com/search/docs/fundamentals/creating-helpful-content)
+- [Schema.org: FAQPage](https://schema.org/FAQPage)
+
+---
+
 ## Hoe beveilig je je zakelijke website tegen hacks?
 URL: https://nextgrowthdigital.nl/kennisbank-website-beveiligen-hacks
 Categorie: Websites
@@ -668,6 +780,116 @@ Antwoord: Dat moet expliciet worden ontworpen. Mogelijkheden zijn gecontroleerde
 
 Vraag: Moet marketing dezelfde persoonsgegevens krijgen als verkoop?
 Antwoord: Niet vanzelfsprekend. Gebruik per systeem alleen de gegevens die nodig zijn voor het doel. Zet operationele klantinformatie niet zomaar in analytics-gebeurtenissen of URL’s.
+
+---
+
+## Hoe krijg je een zakelijk e-mailadres met je eigen domeinnaam?
+URL: https://nextgrowthdigital.nl/kennisbank-zakelijk-emailadres-eigen-domein
+Categorie: Websites
+Bijgewerkt: 2027-01-01
+
+Vraag: Hoe krijg je een zakelijk e-mailadres met je eigen domeinnaam?
+
+Kort antwoord: Je hebt een eigen domeinnaam nodig en een maildienst die je daaraan koppelt: Google Workspace, Microsoft 365 of de mailbox van je hostingpartij. In de DNS van je domein zet je een MX-record voor inkomende mail en SPF, DKIM en DMARC voor uitgaande mail. Zonder die laatste drie belanden je berichten en formuliermeldingen sneller in spam.
+
+Kernpunten:
+- Het MX-record bepaalt waar inkomende mail wordt afgeleverd; SPF, DKIM en DMARC bewijzen dat uitgaande mail echt van jou komt.
+- Gmail eist sinds 1 februari 2024 van alle afzenders SPF of DKIM, en van afzenders van meer dan 5.000 berichten per dag alle drie.
+- Een domein hoort één SPF-record te hebben waarin alle diensten staan die namens jou mailen, ook je website.
+- Formuliermail komt in spam als je website verstuurt zonder dat de server in je SPF staat of de mail met DKIM is ondertekend.
+
+### Wat heb je nodig voor een e-mailadres op je eigen domein?
+
+Twee dingen: een domeinnaam die op naam van je bedrijf staat en een maildienst die de postvakken levert. De domeinnaam is het deel na het apenstaartje. De maildienst is de plek waar berichten binnenkomen, worden bewaard en vanwaar je verstuurt.
+
+De koppeling tussen die twee leg je in de DNS, het adresboek van je domein. Daar staat waar je website draait en waar je mail naartoe moet. Je beheert de DNS meestal bij je registrar of hostingpartij.
+
+### Welke opties zijn er: Google Workspace, Microsoft 365 of mail bij je hoster?
+
+Voor de meeste bedrijven komt de keuze neer op drie routes. Ze werken alle drie met je eigen domeinnaam; het verschil zit in wat je er verder bij krijgt en hoeveel je zelf moet beheren.
+
+Prijzen noemen we hier bewust niet: tarieven van deze aanbieders wijzigen regelmatig. Kijk op hun actuele prijspagina.
+
+| Optie | Past bij | Let op |
+|---|---|---|
+| Google Workspace | Teams die werken met Gmail, Agenda, Drive en Meet | Betaald abonnement per gebruiker; DNS-records stel je zelf in bij je domeinbeheerder |
+| Microsoft 365 | Teams die werken met Outlook, Teams en de Office-programma's | Betaald abonnement per gebruiker; maak eerst de gebruikers aan en wijzig dan pas het MX-record |
+| Mailbox bij je hostingpartij | Eenmanszaken en kleine teams die alleen mail nodig hebben | Vaak inbegrepen bij hosting, maar opslag, spamfilter en gedeelde agenda's zijn meestal beperkter |
+
+### Wat doen MX, SPF, DKIM en DMARC in gewone taal?
+
+Het zijn vier soorten DNS-records. Eén regelt inkomende mail, drie regelen het vertrouwen in je uitgaande mail.
+
+MX is het adreslabel voor je post. De mailserver van een afzender zoekt het MX-record van je domein op om te bepalen waar de mail moet worden bezorgd. Bij Google Workspace is de waarde smtp.google.com met prioriteit 1, en Google raadt aan andere MX-records dan te verwijderen. Bij Microsoft 365 kopieer je de waarde uit het beheercentrum.
+
+SPF is een lijst van servers die namens jouw domein mogen mailen. Voor alleen Google Workspace is dat v=spf1 include:_spf.google.com ~all, voor Microsoft 365 v=spf1 include:spf.protection.outlook.com -all. Microsoft benadrukt dat er één SPF-record hoort te zijn: gebruik je meerdere diensten, dan voeg je ze samen in dat ene record.
+
+DKIM is een digitale handtekening. Je maildienst ondertekent elk uitgaand bericht met een geheime sleutel; de bijbehorende openbare sleutel staat in je DNS, zodat de ontvanger kan controleren dat het bericht echt van jouw domein komt en onderweg niet is aangepast.
+
+DMARC is de instructie voor de ontvanger: wat moet er gebeuren met mail die niet door SPF of DKIM komt. Er zijn drie standen: none (gewoon bezorgen en rapporteren), quarantine (in de spammap) en reject (weigeren). Google adviseert te beginnen met none en de rapporten te lezen voordat je strenger wordt.
+
+| Record | Vraag die het beantwoordt | Gevolg als het ontbreekt |
+|---|---|---|
+| MX | Waar moet mail voor dit domein naartoe? | Je ontvangt geen mail |
+| SPF | Welke servers mogen namens dit domein versturen? | Ontvangers kunnen je mail als spam markeren |
+| DKIM | Is dit bericht echt van dit domein en ongewijzigd? | Je mail is niet ondertekend en wordt minder vertrouwd |
+| DMARC | Wat doet de ontvanger met mail die de controle niet haalt? | Anderen kunnen makkelijker mail vervalsen met jouw domeinnaam |
+
+### Hoe stel je het in, stap voor stap?
+
+De volgorde is bij elke aanbieder ongeveer gelijk. Reken op wachttijd: volgens Google kan het tot 72 uur duren voordat nieuwe MX-records overal worden herkend, en tot 48 uur voordat DKIM werkt. Plan de omzetting daarom niet vlak voor een drukke week.
+
+- Controleer dat de domeinnaam op naam van je bedrijf staat en dat je bij de DNS kunt.
+- Kies een maildienst en bewijs dat het domein van jou is met het verificatierecord dat de aanbieder geeft.
+- Maak de gebruikers en postvakken aan voordat je het MX-record wijzigt, zodat er geen mail verloren gaat.
+- Zet het MX-record van de nieuwe dienst erin en haal oude MX-records weg.
+- Voeg één SPF-record toe met alle diensten die namens jou versturen.
+- Zet DKIM aan in het beheerpaneel van je maildienst en plaats de sleutel in de DNS.
+- Voeg een DMARC-record toe met beleid none en een adres voor de rapporten.
+- Stuur testmails naar een Gmail- en een Outlook-adres en kijk of ze in de inbox landen.
+
+### Wat gebeurt er met je oude mail als je overstapt?
+
+Het wijzigen van het MX-record verplaatst alleen nieuwe mail. Volgens Microsoft blijft bestaande e-mail bij de vorige aanbieder tot je die zelf migreert. Spreek dus af wie de oude postvakken overzet en houd het oude abonnement aan tot dat is gecontroleerd.
+
+### Waarom komt mail van je offerteformulier in spam?
+
+Een formulier op je website verstuurt zelf ook mail: de melding naar jou en vaak een bevestiging naar de klant. Die mail vertrekt meestal vanaf de webserver, niet vanaf Google of Microsoft. Staat die server niet in je SPF-record en wordt het bericht niet met DKIM ondertekend, dan ziet de ontvanger mail die zegt van jouw domein te komen maar dat niet kan bewijzen. Google noemt contactformulieren uitdrukkelijk als een afzender die je in je SPF-record moet opnemen.
+
+Een tweede oorzaak is het afzenderadres. Sommige formulieren zetten het adres van de bezoeker als afzender. De mail lijkt dan van bijvoorbeeld een Gmail-adres te komen, maar is verstuurd door jouw server, en precies dat patroon keuren ontvangers af. Gmail eist sinds 1 februari 2024 dat alle afzenders SPF of DKIM gebruiken. Wie meer dan 5.000 berichten per dag naar Gmail stuurt, moet SPF, DKIM en DMARC hebben en een spampercentage onder de 0,3 procent houden.
+
+De oplossing bestaat uit drie delen. Verstuur formuliermail via je eigen maildienst of een aparte verzenddienst, in plaats van rechtstreeks vanaf de webserver. Neem die dienst op in je SPF-record en zet DKIM ervoor aan. En gebruik een afzenderadres op je eigen domein, met het adres van de klant in het antwoordveld, zodat je met één klik kunt reageren.
+
+### Wanneer is een eigen maildomein nog niet nodig?
+
+Wie net start en nog geen domeinnaam heeft, kan even vooruit met een gratis adres. Zodra je offertes stuurt, een website hebt of met meerdere mensen werkt, is een adres op je eigen domein de moeite waard: het oogt betrouwbaarder en je bent niet afhankelijk van een privéaccount.
+
+Laat je een website bouwen bij Next Growth, dan staan accounts, code en data op jouw naam. Dat geldt ook hier: de maildienst blijft een abonnement op jouw naam bij de aanbieder van je keuze.
+
+### Veelgestelde vragen
+Vraag: Kan ik een zakelijk e-mailadres krijgen zonder website?
+Antwoord: Ja. Je hebt alleen een domeinnaam en een maildienst nodig. Een website kun je later aan hetzelfde domein koppelen.
+
+Vraag: Is Google Workspace of Microsoft 365 beter voor een klein bedrijf?
+Antwoord: Voor e-mail zijn ze vergelijkbaar. Kies op basis van de programma's waarmee je team al werkt: Gmail en Drive, of Outlook en de Office-programma's.
+
+Vraag: Is DMARC verplicht?
+Antwoord: Gmail eist DMARC van afzenders die meer dan 5.000 berichten per dag versturen. Voor kleinere afzenders is SPF of DKIM het minimum, maar DMARC instellen is ook dan verstandig omdat het misbruik van je domeinnaam bemoeilijkt.
+
+Vraag: Hoe lang duurt het voordat mijn nieuwe e-mailadres werkt?
+Antwoord: Het aanmaken is snel gedaan, maar DNS-wijzigingen hebben tijd nodig. Volgens Google kan het tot 72 uur duren voordat nieuwe MX-records overal worden herkend.
+
+Vraag: Mag ik twee SPF-records hebben voor twee maildiensten?
+Antwoord: Nee, zet beide diensten in één SPF-record. Microsoft schrijft voor dat je de waarde van de nieuwe dienst toevoegt aan het bestaande record in plaats van een tweede aan te maken.
+
+
+### Bronnen
+- [Google Workspace: MX-records instellen voor Google Workspace](https://knowledge.workspace.google.com/admin/domains/set-up-mx-records-for-google-workspace?hl=nl)
+- [Google Workspace: SPF instellen](https://knowledge.workspace.google.com/admin/security/set-up-spf?hl=nl)
+- [Google Workspace: DKIM instellen](https://knowledge.workspace.google.com/admin/security/set-up-dkim?hl=nl)
+- [Google Workspace: DMARC instellen](https://knowledge.workspace.google.com/admin/security/set-up-dmarc?hl=nl)
+- [Google: Richtlijnen voor e-mailafzenders](https://support.google.com/a/answer/81126?hl=nl)
+- [Microsoft Learn: Connect your domain by adding DNS records](https://learn.microsoft.com/en-us/microsoft-365/domains/create-dns-records-at-any-dns-hosting-provider?view=o365-worldwide)
 
 ---
 
@@ -1002,6 +1224,113 @@ Antwoord: Niet per se. Als de bouwer de teksten schrijft na een intakegesprek, g
 ### Bronnen
 - [Google Search Central: Ask Google to recrawl your URLs](https://developers.google.com/search/docs/crawling-indexing/ask-google-to-recrawl)
 - [Google Search Central: SEO-startersgids](https://developers.google.com/search/docs/fundamentals/seo-starter-guide)
+
+---
+
+## Hoe verhuis je je website naar een ander bureau?
+URL: https://nextgrowthdigital.nl/kennisbank-website-verhuizen-ander-bureau
+Categorie: Websites
+Bijgewerkt: 2027-01-01
+
+Vraag: Hoe verhuis je je website naar een ander bureau?
+
+Kort antwoord: Je verhuist een website door eerst alles op te vragen wat van jou is: de domeinnaam met verhuistoken, toegang tot hosting en DNS, de bestanden, de database en alle logins, inclusief Analytics en Search Console. Daarna zet het nieuwe bureau een kopie klaar, test die, en pas dan wijzigt het de DNS. Veranderen adressen van pagina's, dan horen daar permanente redirects bij.
+
+Kernpunten:
+- Zeg je oude bureau pas op als het nieuwe bureau alle toegang en een werkende kopie heeft.
+- Voor een .nl-domeinnaam moet de huidige registrar het verhuistoken volgens SIDN binnen vijf dagen leveren.
+- E-mail hangt aan dezelfde DNS als je website: neem de mailrecords over voordat je iets omzet.
+- Google adviseert permanente redirects (301 of 308) en raadt aan die minstens een jaar te laten staan.
+- Is de oude site gehuurd, verouderd of gebouwd in een gesloten systeem, dan is opnieuw bouwen vaak slimmer dan verhuizen.
+
+### Wat betekent een website verhuizen eigenlijk?
+
+Een website bestaat uit losse onderdelen die vaak bij verschillende partijen staan. De domeinnaam staat bij een registrar, de bestanden en de database staan bij een hostingpartij, en de DNS-instellingen bepalen waar je website en je e-mail naartoe wijzen. Daar komen accounts bij zoals Google Analytics, Search Console en je Google Bedrijfsprofiel.
+
+Overstappen naar een ander bureau kan dus drie dingen betekenen: alleen het beheer overdragen terwijl alles blijft staan, de hosting verhuizen, of ook de domeinnaam verhuizen. Hoe minder je tegelijk verandert, hoe kleiner de kans op storing. Google geeft in zijn handleiding voor siteverhuizingen hetzelfde advies: verander bij voorkeur één ding tegelijk, dus niet op dezelfde dag van domein, systeem en ontwerp wisselen.
+
+### Wat moet je opvragen bij je huidige bureau?
+
+Vraag alles schriftelijk op, in één overzichtelijke mail, en doe dat voordat je de samenwerking opzegt. Zolang de relatie nog loopt, gaat een overdracht meestal soepeler.
+
+| Onderdeel | Wat je opvraagt | Waar je op let |
+|---|---|---|
+| Domeinnaam | Wie de houder is, bij welke registrar het domein staat en het verhuistoken als het domein mee verhuist | Jouw bedrijf hoort als houder geregistreerd te staan |
+| DNS | Een export of schermafbeelding van alle DNS-records | Vergeet de mailrecords niet (MX, SPF, DKIM, DMARC) |
+| Hosting | Inlog van het hostingpaneel, of FTP- en SSH-gegevens | Vraag ook de einddatum van het hostingcontract |
+| Bestanden | Alle sitebestanden, inclusief afbeeldingen en uploads | Een recente volledige back-up is het handigst |
+| Database | Een export van de database | Zonder database mis je bij de meeste systemen alle inhoud |
+| Logins | Een beheerdersaccount van het beheersysteem op jouw naam | Ook logins van betaalde plug-ins, thema's en licenties |
+| Meten en vindbaarheid | Eigenaarsrechten in Analytics, Search Console, Tag Manager en het Google Bedrijfsprofiel | Jij eigenaar, het bureau hooguit gebruiker |
+| Koppelingen | Gegevens van formulieren, mailverzending, betaalprovider of CRM | Zonder deze gegevens komen aanvragen na de verhuizing niet meer aan |
+
+### In welke volgorde pak je de verhuizing aan?
+
+De veiligste volgorde is: eerst kopiëren en testen, dan pas omschakelen. Google beschrijft die aanpak voor een hostingverhuizing zonder adreswijzigingen. Zet een kopie op de nieuwe hosting, test die in een afgeschermde omgeving en houd de testversie buiten de zoekresultaten met een noindex-regel. Haal die blokkade weg zodra je live gaat.
+
+Daarna volgt de omschakeling via DNS. Google raadt aan de TTL van je DNS-records vooraf te verlagen, zodat de nieuwe instellingen sneller overal doorkomen. Houd de oude hosting aan tot al het verkeer bij de nieuwe omgeving uitkomt. Pas als de oude server geen bezoekers meer krijgt, kun je die opzeggen.
+
+- Kies het nieuwe bureau en spreek af wie wat regelt en op welke dag.
+- Vraag toegang, back-up en DNS-overzicht op bij het oude bureau.
+- Laat het nieuwe bureau een kopie neerzetten en testen, inclusief formulieren.
+- Controleer of de meetcode en de verificatie van Search Console in de kopie zitten.
+- Verlaag de TTL en zet de DNS om op een rustig moment.
+- Controleer website, e-mail en formulieren direct na de omschakeling.
+- Verhuis pas daarna, als dat nodig is, de domeinnaam zelf met het verhuistoken.
+- Zeg de oude hosting op zodra daar geen verkeer meer binnenkomt.
+
+### Hoe werkt het verhuistoken van een .nl-domeinnaam?
+
+SIDN, de beheerder van .nl, beschrijft vier stappen. Je kiest een nieuwe registrar, vraagt het verhuistoken aan bij de huidige registrar, geeft het token aan de nieuwe registrar en die vraagt de verhuizing aan. Komt de aanvraag goed binnen, dan voert SIDN de verhuizing direct door en krijgt de administratieve contactpersoon een bevestiging.
+
+De huidige registrar is volgens SIDN verplicht het token binnen vijf dagen na je aanvraag te leveren. Gebeurt dat niet, dan kan de nieuwe registrar contact opnemen met de oude en, als dat niets oplevert, met SIDN. Let op twee dingen. Je abonnement bij de oude registrar kan na de verhuizing gewoon doorlopen, dus zeg het apart op. En gebruikt je domein DNSSEC, kies dan een registrar die die beveiliging tijdens de verhuizing actief houdt.
+
+### Welke redirects heb je nodig?
+
+Blijven alle adressen van je pagina's gelijk, dan heb je geen redirects nodig. Veranderen ze wel, bijvoorbeeld omdat het nieuwe systeem een andere opbouw gebruikt, dan moet elk oud adres doorverwijzen naar de best passende nieuwe pagina. Google adviseert daarvoor permanente redirects, zoals 301 en 308, en een lijst waarin je elk oud adres aan een nieuw adres koppelt.
+
+Stuur niet alle oude pagina's naar de homepage. Google noemt dat uitdrukkelijk als iets om te vermijden. Verwijs ook rechtstreeks door naar de eindbestemming in plaats van via een keten van doorverwijzingen. Laat de redirects zo lang mogelijk staan, volgens Google in het algemeen minstens een jaar. Reken op een tijdelijke schommeling in je posities: die is volgens Google normaal tijdens een verhuizing.
+
+### Welke valkuilen kom je het vaakst tegen?
+
+De meeste problemen ontstaan niet door techniek, maar door onduidelijk eigendom en door haast.
+
+- E-mail valt uit omdat de mailrecords niet zijn overgenomen in de nieuwe DNS.
+- De site is gehuurd of draait op een eigen systeem van het bureau, zodat er niets is om mee te nemen.
+- Licenties van thema's en plug-ins staan op het account van het bureau en vervallen na de overstap.
+- Analytics en Search Console staan op een account van het bureau, waardoor je meetgeschiedenis achterblijft.
+- De oude hosting wordt opgezegd voordat alles is gecontroleerd, en er is geen back-up meer.
+
+### Wanneer is opnieuw bouwen slimmer dan verhuizen?
+
+Verhuizen loont als de site technisch gezond is, in een gangbaar systeem staat en nog past bij je bedrijf. Dan neem je de site één op één mee en verander je alleen de beheerder.
+
+Opnieuw bouwen is vaak verstandiger in vier situaties. De site is gehuurd en het contract geeft geen recht op de code. De site draait op een gesloten systeem dat alleen het oude bureau kan beheren. De techniek is zo verouderd dat het nieuwe bureau er geen verantwoordelijkheid voor wil nemen. Of de site levert al langer geen aanvragen op, zodat verhuizen alleen het probleem verplaatst.
+
+In die gevallen neem je niet de techniek mee, maar wel wat waarde heeft: teksten, foto's, reviews, de adressen van goed bezochte pagina's en je meetgegevens. Bij Next Growth bouwen we in zo'n situatie een nieuwe zakelijke website vanaf € 1.500 voor een vaste prijs, die binnen twee weken live staat, met accounts, code en data op naam van de klant. De oude adressen verwijzen we door, zodat opgebouwde vindbaarheid niet verloren gaat.
+
+### Veelgestelde vragen
+Vraag: Mag mijn oude bureau weigeren mijn website over te dragen?
+Antwoord: Dat hangt af van het contract. Bij een gekochte website heb je doorgaans recht op de bestanden en de inhoud, bij huur vaak niet. De domeinnaam is een apart verhaal: staat jouw bedrijf als houder geregistreerd, dan kun je die altijd verhuizen.
+
+Vraag: Hoe lang duurt een websiteverhuizing?
+Antwoord: De technische omschakeling zelf is vaak binnen een dag rond, maar DNS-wijzigingen hebben tijd nodig om overal door te komen. De meeste tijd zit in het opvragen van toegang en het testen van de kopie.
+
+Vraag: Verlies ik mijn posities in Google als ik verhuis?
+Antwoord: Niet als de adressen gelijk blijven of netjes permanent worden doorverwezen. Google geeft aan dat een tijdelijke schommeling tijdens een verhuizing normaal is.
+
+Vraag: Moet mijn domeinnaam mee verhuizen naar het nieuwe bureau?
+Antwoord: Nee. Je kunt het domein laten staan waar het staat en alleen de DNS laten wijzen naar de nieuwe hosting. Belangrijker is dat het domein op naam van je eigen bedrijf staat.
+
+Vraag: Valt mijn e-mail uit tijdens de verhuizing?
+Antwoord: Niet als de mailrecords vooraf zijn overgenomen in de nieuwe DNS. Laat het nieuwe bureau de records naast elkaar leggen voordat er iets wordt omgezet.
+
+
+### Bronnen
+- [SIDN: Verhuis je domeinnaam in slechts 4 stappen](https://www.sidn.nl/nl-domeinnaam/domeinnaam-verhuizen)
+- [Google Search Central: Change your hosting (site move without URL changes)](https://developers.google.com/search/docs/crawling-indexing/site-move-no-url-changes)
+- [Google Search Central: Site moves with URL changes](https://developers.google.com/search/docs/crawling-indexing/site-move-with-url-changes)
+- [Google Search Central: Redirects and Google Search](https://developers.google.com/search/docs/crawling-indexing/301-redirects)
 
 ---
 
@@ -2881,6 +3210,121 @@ Antwoord: Ja. Google zegt dat structured data helpt de functie van je pagina's t
 
 ---
 
+## Is dropshipping toegestaan en waar moet je op letten?
+URL: https://nextgrowthdigital.nl/kennisbank-dropshipping-regels
+Categorie: Webshops en e-commerce
+Bijgewerkt: 2027-01-01
+
+Vraag: Is dropshipping toegestaan en waar moet je op letten?
+
+Kort antwoord: Ja, dropshipping is toegestaan in Nederland. Je moet er wel duidelijk over zijn en je houden aan dezelfde regels als elke andere webshop. Jij bent de verkoper, dus jij bent verantwoordelijk voor de levering, de bedenktijd van 14 dagen, de wettelijke garantie en de veiligheid van het product, ook als een leverancier in het buitenland verstuurt.
+
+Kernpunten:
+- Voor de aankoop moet de klant weten dat een andere partij levert, uit welk land het product komt en wat de levertijd is.
+- Jij bent verantwoordelijk voor de bezorging totdat de klant het product ontvangt, ook als je het pakket niet zelf verstuurt.
+- Een webshop die in Nederland is gevestigd, moet een retouradres in Nederland hebben.
+- De wettelijke garantie ligt bij jou als verkoper. Doorverwijzen naar de leverancier of fabrikant is niet genoeg.
+- Volgens de Rijksoverheid kan de ACM een boete opleggen van maximaal € 900.000 per overtreding.
+
+### Wat is dropshipping en wie is de verkoper?
+
+Bij dropshipping verkoop je producten zonder eigen voorraad. De klant bestelt in jouw webshop, jij geeft de order door en de leverancier stuurt het pakket rechtstreeks naar de klant. Die leverancier zit vaak buiten de EU, bijvoorbeeld in China.
+
+Juridisch verandert dat niets aan je rol. De klant sluit de koop met jou, dus jij bent de verkoper. De ACM schrijft in haar checklist dat dropshipping is toegestaan als je er duidelijk over bent en je aan de regels voor online verkoop houdt.
+
+### Waar ben je als dropshipper verantwoordelijk voor?
+| Onderwerp | Wat de regel is | Risico in de praktijk |
+|---|---|---|
+| Informatie vooraf | Melden dat een andere partij levert, uit welk land en met welke levertijd | Boete bij onduidelijke informatie |
+| Levering | Jij bent verantwoordelijk tot de klant het product heeft | Kwijtgeraakte pakketten betaal jij terug |
+| Bedenktijd | 14 dagen na ontvangst, met herroepingsknop | Bij slechte informatie een jaar langer |
+| Retouradres | In Nederland als je bedrijf hier is gevestigd | Doorsturen naar de leverancier kost geld |
+| Garantie | Gratis reparatie of vervanging, soms geld terug | Verhalen op de leverancier lukt niet altijd |
+| Productveiligheid | Product moet aan de EU-regels voldoen | Aansprakelijkheid en een boete van de NVWA |
+
+### Wat moet je vooraf melden aan de klant?
+
+De ACM-checklist voor dropshipping noemt tien punten. De belangrijkste voor dropshippers gaan over eerlijke informatie voordat de klant bestelt.
+
+- Vermeld je bedrijfsgegevens duidelijk en goed vindbaar, ook op mobiel: handelsnaam, KVK-nummer, adres, telefoonnummer en e-mailadres. Het adres moet de plek zijn waar je bedrijf echt zit.
+- Geef vooraf aan vanuit welk land wordt verzonden en dat een andere partij rechtstreeks levert. Zet dit zichtbaar neer, bijvoorbeeld boven de bestelknop.
+- Noem een duidelijke levertijd en lever binnen die tijd.
+- Toon juiste en volledige prijzen. Een van-prijs moet een prijs zijn die je in de 30 dagen ervoor echt hebt gebruikt.
+- Zorg voor een e-mailadres en telefoonnummer waarop je bereikbaar bent. Alleen een contactformulier of chatbot is niet genoeg.
+
+### Hoe zit het met levertijd en kwijtgeraakte pakketten?
+
+Lange levertijden zijn het bekendste probleem van dropshipping vanuit Azië. Volgens de ACM moet je binnen 30 dagen leveren, tenzij je een andere levertijd afspreekt. Noem dus de werkelijke levertijd en geen wensbeeld.
+
+De ACM stelt dat je verantwoordelijk bent voor de bezorging totdat de consument het product ontvangt. Komt een pakket te laat of helemaal niet aan, dan wendt de klant zich tot jou en niet tot de leverancier. Kun je niet leveren, dan betaal je alles terug.
+
+### Welke regels gelden voor retour en terugbetaling?
+
+De klant mag binnen 14 dagen na ontvangst zonder reden herroepen. Informeer je daar niet goed over, dan krijgt de klant volgens de ACM een jaar extra. Na de herroeping betaal je binnen 14 dagen het volledige bedrag terug, inclusief bezorgkosten, via dezelfde betaalmethode. Een tegoedbon of kortingscode telt niet als terugbetaling.
+
+Het retouradres is voor dropshippers het lastigste punt. Is je bedrijf in Nederland gevestigd, dan moet het retouradres in Nederland liggen. Je kunt een klant dus niet verplichten om een pakket naar China te sturen. Vermeld ook wie de retourkosten betaalt en hoe hoog die zijn.
+
+Dat dit geen theorie is, blijkt uit de handhaving. In mei 2025 maakte de ACM een boete van 90.000 euro bekend voor een dropshipper die niet duidelijk vermeldde dat producten rechtstreeks uit China kwamen en daar ook naartoe terug moesten. Meer over retourkosten lees je in ons artikel over het retourbeleid van een webshop.
+
+### Wie geeft garantie als het product kapotgaat?
+
+Jij. Volgens de ACM zit op alle producten die je aan consumenten verkoopt wettelijke garantie. Is een product ondeugdelijk, dan zorg je voor gratis reparatie of vervanging, zonder verzendkosten of andere bijkomende kosten. Lukt dat niet, dan kan de klant de koop ontbinden en betaal je het aankoopbedrag terug.
+
+Er is geen vaste garantietermijn. Wat de klant mag verwachten, hangt af van het product, de prijs en wat jij of de fabrikant hebt beloofd. Bij problemen in het eerste jaar moet jij bewijzen dat de klant het product verkeerd heeft gebruikt. Je handelt het probleem zelf af en kunt de schade daarna proberen te verhalen op je leverancier. Reken die kosten mee in je marge.
+
+### Welke eisen gelden voor productveiligheid?
+
+Producten die je levert of laat leveren, moeten voldoen aan de EU-regels. De Rijksoverheid waarschuwt dat producten van buiten de EU niet altijd veilig zijn en noemt brandgevaarlijke laders en speelgoed met schadelijke stoffen als voorbeelden. Vraag je leverancier om veiligheidsinformatie voordat je een product in je shop zet.
+
+Is een product onveilig, dan kan de klant jou aansprakelijk stellen en kan de NVWA een boete opleggen. Een bedrijfsaansprakelijkheidsverzekering kan dat risico verkleinen. Verkoop ook geen namaak: het merk kan je aansprakelijk stellen.
+
+### Wat betaal je aan btw en invoerrechten bij leveranciers buiten de EU?
+
+Welke btw-regels gelden, hangt volgens Ondernemersplein af van twee dingen: verkoop je aan particulieren of aan ondernemers, en lever je binnen of buiten de EU. Lever je aan consumenten in andere landen, dan kan registratie voor de btw in het land van de consument nodig zijn. Laat dit vooraf doorrekenen door een boekhouder.
+
+Producten uit de EU zijn vrij van invoerrechten. Voor producten van buiten de EU betaal je meestal wel invoerrechten, afhankelijk van het soort product. Ondernemersplein meldt dat de vrijstelling voor zendingen tot € 150 per 1 juli 2026 is vervallen. Sindsdien geldt voor die e-commercezendingen een vast invoerrecht van € 3 per productsoort, en sinds 1 november 2026 komt daar een afhandelingsvergoeding van € 2 per productgroep bij. Vanaf 1 juli 2028 geldt het gewone douanetarief.
+
+Spreek met je leverancier af wie deze kosten voldoet. Een klant die aan de deur onverwacht moet bijbetalen, heeft geen volledige prijs gezien.
+
+### Wat zijn de eerlijke nadelen van dropshipping?
+
+Dropshipping wordt vaak verkocht als ondernemen zonder risico. Dat klopt niet: je hebt geen voorraadrisico, maar wel alle verplichtingen van een verkoper.
+
+- Je ziet het product niet voordat de klant het krijgt, dus kwaliteitsproblemen hoor je via klachten.
+- Levertijden zijn langer en minder voorspelbaar dan bij eigen voorraad.
+- Retouren komen bij jou binnen en zijn vaak niet terug te sturen naar de leverancier.
+- Garantie en aansprakelijkheid liggen bij jou, terwijl verhalen op de leverancier lastig is.
+
+### Wanneer is dropshipping wel een goede keuze?
+
+Dropshipping werkt het best met een leverancier binnen de EU, bijvoorbeeld een Nederlandse groothandel die onder jouw naam verzendt. Dan zijn levertijden kort, gelden er geen invoerrechten en is een retouradres eenvoudig te regelen.
+
+Welk model je ook kiest, de webshop moet de verplichte informatie op de juiste plek tonen. Next Growth bouwt webshops waarin levertijd, herkomst en retourinformatie zichtbaar staan op de productpagina en in de checkout. Dit artikel is algemene informatie en geen juridisch of fiscaal advies.
+
+### Veelgestelde vragen
+Vraag: Moet je vermelden dat je aan dropshipping doet?
+Antwoord: Je moet voor de aankoop melden dat een andere partij rechtstreeks levert, uit welk land het product komt en wat de levertijd is. Zet dit zichtbaar neer, bijvoorbeeld boven de bestelknop.
+
+Vraag: Mag je klanten een retour naar China laten sturen?
+Antwoord: Niet als je bedrijf in Nederland is gevestigd. Dan moet het retouradres in Nederland liggen en moet je vermelden wie de retourkosten betaalt.
+
+Vraag: Wie is aansprakelijk als een dropshipping-product onveilig is?
+Antwoord: Jij als verkoper. De klant kan je aansprakelijk stellen en de NVWA kan een boete opleggen.
+
+Vraag: Hoe hoog kan een boete voor dropshippers zijn?
+Antwoord: Volgens de Rijksoverheid kan de ACM een boete opleggen van maximaal € 900.000 per overtreding. In 2025 kreeg een dropshipper een boete van 90.000 euro wegens onduidelijke informatie over levering en retour.
+
+
+### Bronnen
+- [ACM: Checklist dropshipping](https://www.acm.nl/nl/verkoop-aan-consumenten/online-verkoop/checklist-dropshipping)
+- [Rijksoverheid: Dropshipping voor ondernemers](https://www.rijksoverheid.nl/onderwerpen/bescherming-van-consumenten/vraag-en-antwoord/dropshipping-voor-ondernemers)
+- [Ondernemersplein: Producten dropshippen](https://ondernemersplein.overheid.nl/producten-dropshippen/)
+- [ACM: ACM beboet dropshipper voor onduidelijke informatie over leveren en retourneren bestellingen](https://www.acm.nl/nl/publicaties/acm-beboet-dropshipper-voor-onduidelijke-informatie-over-leveren-en-retourneren-bestellingen)
+- [ACM: Leveren en bezorgen](https://www.acm.nl/nl/verkoop-aan-consumenten/leveren-en-bezorgen)
+- [ACM: Garantie](https://www.acm.nl/nl/verkoop-aan-consumenten/klantenservice/garantie)
+
+---
+
 ## Productfoto's en productvideo's die verkopen
 URL: https://nextgrowthdigital.nl/kennisbank-productfotos-productvideos
 Categorie: Webshops en e-commerce
@@ -3325,6 +3769,129 @@ Antwoord: Zorg dat het platformaccount, het domein en de data op naam van je eig
 
 ---
 
+## Wat moet je regelen om een webshop te starten in Nederland?
+URL: https://nextgrowthdigital.nl/kennisbank-webshop-starten-checklist
+Categorie: Webshops en e-commerce
+Bijgewerkt: 2027-01-01
+
+Vraag: Wat moet je regelen om een webshop te starten in Nederland?
+
+Kort antwoord: Om een webshop te starten schrijf je je in bij KVK, regel je de btw met de Belastingdienst en leg je een domeinnaam vast. Daarna zorg je voor duidelijke bedrijfsgegevens, algemene voorwaarden, informatie over de bedenktijd van 14 dagen, meerdere betaalmethoden, een haalbare levertijd en een privacyverklaring. Pas daarna ga je live.
+
+Kernpunten:
+- Bij de start van je webshop moet je je onderneming inschrijven in het Handelsregister van KVK. De inschrijfvergoeding is € 85,15.
+- KVK geeft je gegevens door aan de Belastingdienst. Je hoeft je daar niet apart aan te melden, maar je doet wel zelf btw-aangifte.
+- Algemene voorwaarden zijn niet verplicht, wel verstandig. De informatie over bedenktijd, levering en betalen is wel verplicht.
+- Geef je geen levertijd op, dan moet je volgens de ACM binnen 30 dagen leveren.
+- Vraag niet meer klantgegevens dan nodig, gebruik HTTPS en publiceer een privacyverklaring.
+
+### De checklist in volgorde
+
+De volgorde doet ertoe. Een betaalprovider vraagt in de regel om je KVK-gegevens, en zonder betaalprovider kun je de checkout niet testen. Werk de lijst daarom van boven naar beneden af.
+
+| Stap | Wat je regelt | Verplicht? |
+|---|---|---|
+| 1 | Bepalen of je webshop een onderneming is | Ja |
+| 2 | Domeinnaam en bedrijfsnaam vastleggen | Ja, en controleer merk- en handelsnaamrechten |
+| 3 | Inschrijven bij KVK | Ja |
+| 4 | Btw en administratie inrichten | Ja |
+| 5 | Algemene voorwaarden opstellen | Nee, wel verstandig |
+| 6 | Bedenktijd, retour en herroepingsknop | Ja, bij verkoop aan consumenten |
+| 7 | Betaalprovider en betaalmethoden | Ja |
+| 8 | Verzending en levertijd | Ja |
+| 9 | Privacyverklaring, cookies en beveiliging | Ja |
+| 10 | Productveiligheid, etiketten en verpakking | Ja |
+
+### Wanneer moet je je webshop inschrijven bij KVK?
+
+Volgens Ondernemersplein, het ondernemersloket van de overheid, moet je bij de start van je webshop je onderneming inschrijven in het Handelsregister van KVK. KVK en de Belastingdienst kijken daarbij naar ondernemerscriteria, zoals winstgevendheid, zelfstandigheid en het aantal klanten. Verkoop je af en toe je eigen tweedehands spullen, dan ben je meestal geen ondernemer. Koop je in om met winst te verkopen, dan vrijwel altijd wel.
+
+Inschrijven kan vanaf een week voor de start tot een week na de start. Je vult eerst het online formulier in en maakt daarna een afspraak bij een KVK-kantoor, want je moet langskomen met een geldig identiteitsbewijs. De inschrijfvergoeding is € 85,15. Je KVK-nummer krijg je direct bij je bezoek. Een bv richt je op via de notaris, die ook de inschrijving regelt.
+
+### Wat moet je regelen voor de btw?
+
+KVK geeft je gegevens na de inschrijving automatisch door aan de Belastingdienst. Je hoeft je onderneming daar dus niet apart aan te melden. Aangifte doen moet je wel zelf. Btw is de belasting over je omzet: je berekent haar in de prijs van je producten en draagt haar af. De btw die je zelf betaalt over zakelijke kosten, zoals inkoop, mag je meestal aftrekken. Aangifte doe je per maand, kwartaal of jaar.
+
+Verwacht je weinig omzet, dan kan de kleineondernemersregeling (KOR) interessant zijn. Volgens de Belastingdienst kun je daaraan meedoen als je in Nederland gevestigd bent en per kalenderjaar maximaal € 20.000 omzet hebt. Je brengt je klanten dan geen btw in rekening. Voor een webshop met veel inkoop is dat niet altijd gunstig, omdat je de btw op die inkoop dan ook niet verrekent. Reken het door of vraag een boekhouder.
+
+Richt meteen je administratie in. Ondernemersplein noemt een bewaartermijn van minimaal 7 jaar. Verkoop je aan klanten in andere landen of koop je in buiten de EU, dan gelden aanvullende btw-regels en invoerrechten.
+
+### Heb je algemene voorwaarden nodig?
+
+Algemene voorwaarden zijn niet wettelijk verplicht. Ondernemersplein noemt ze wel verstandig. Brancheorganisaties en keurmerken bieden modelvoorwaarden aan die je als basis kunt gebruiken.
+
+Belangrijker dan de voorwaarden zelf is de informatie die je klant moet zien voor de bestelling. De ACM noemt in haar checklist voor online verkoop onder meer de kenmerken van het product, de prijs, de betaalmogelijkheden, de levering en de bedenktijd. Verstop die informatie niet in de kleine lettertjes. De bestelknop moet duidelijk maken dat er betaald moet worden. Alleen het woord bestellen is volgens de ACM niet duidelijk genoeg, een tekst als bestel en betaal wel. Na de betaling stuur je zo snel mogelijk een schriftelijke bevestiging.
+
+### Wat moet je weten over bedenktijd en retour?
+
+Verkoop je aan consumenten, dan hebben zij 14 dagen wettelijke bedenktijd. Je moet ze daar voor de aankoop over informeren en een formulier voor ontbinding aanbieden. Ondernemersplein meldt dat een webshop daarnaast een herroepingsknop moet hebben, waarmee de klant de aankoop digitaal ongedaan maakt. Die knop vervangt het modelformulier niet: je biedt beide aan.
+
+Hoe je retourkosten, terugbetaling en uitzonderingen regelt, staat uitgewerkt in ons artikel over het retourbeleid van een webshop. Lees dat voordat je je retourpagina schrijft.
+
+### Welke betaalmethoden moet je aanbieden?
+
+Voor online betalen sluit je een contract met een betaalprovider. Die vraagt in de regel om je bedrijfsgegevens, dus dit regel je na stap 3. Per transactie betaal je kosten.
+
+Let op één regel die veel starters missen. Ondernemersplein stelt dat je wettelijk geen vooruitbetaling mag eisen en dat je daarom niet alleen iDEAL als betaaloptie kunt aanbieden. Bied dus ook een manier aan waarbij de klant later betaalt, zoals achteraf betalen, incasso of creditcard. Welke mix bij je doelgroep past, lees je in ons artikel over betaalmethoden en verzending.
+
+### Wat zijn de regels voor verzending en levertijd?
+
+Volgens de ACM moet je producten binnen 30 dagen leveren, tenzij je een andere levertijd afspreekt. Beloof je snelle levering, zoals vandaag besteld en morgen in huis, dan moet je dat kunnen waarmaken. Anders is het misleiding.
+
+Je bent verantwoordelijk voor de bezorging totdat de consument het product ontvangt. Raakt een pakket onderweg kwijt of beschadigd, dan los jij dat op met de klant. Kies daarom een vervoerder met track-and-trace.
+
+### Wat moet je regelen voor privacy en veiligheid?
+
+Een webshop verwerkt namen, adressen en betaalgegevens en valt daarmee onder de privacyregels. Ondernemersplein noemt de volgende punten.
+
+- Vraag niet meer gegevens dan nodig voor de online verkoop.
+- Gebruik een beveiligde verbinding (HTTPS).
+- Stel standaardinstellingen privacyvriendelijk in, dus geen vooraf aangevinkt vakje voor de nieuwsbrief.
+- Publiceer een privacyverklaring en deel gegevens niet zomaar met anderen.
+- Houd je aan de cookieregels.
+- Neem maatregelen tegen online fraude en cybercrime.
+
+### Welke regels worden vaak vergeten?
+
+Producten die je verkoopt moeten veilig zijn, en etiketten en verpakkingen moeten aan de regels voldoen. Welke verplichtingen je precies hebt, hangt af van je rol in de keten: importeer je zelf van buiten de EU, dan draag je meer verantwoordelijkheid dan wanneer je inkoopt bij een Europese groothandel.
+
+Ondernemersplein noemt nog twee punten. Geef duidelijk aan wanneer je AI gebruikt voor afbeeldingen, teksten of een chatbot. Voor webshops met meer dan 10 mensen in dienst of meer dan € 2 miljoen omzet gelden sinds 28 juni 2025 toegankelijkheidsregels.
+
+Niet alles hoeft op dag één perfect te zijn. Een keurmerk of tien betaalmethoden kun je later toevoegen. De verplichte informatie, een werkende retourroute en een veilige checkout moeten er vanaf de eerste bestelling staan.
+
+### Wat betekent dit voor het bouwen van je webshop?
+
+Veel van deze punten zijn geen papierwerk maar inrichting: waar staat de levertijd, wat staat er op de bestelknop, welke velden vraagt de checkout. Next Growth bouwt webshops waarin die onderdelen vanaf het begin op de juiste plek staan, met accounts, code en data op jouw naam. De doorlooptijd is doorgaans enkele weken, afhankelijk van aangeleverde teksten en beeld.
+
+Dit artikel is algemene informatie en geen juridisch of fiscaal advies. Leg twijfelgevallen voor aan een jurist of boekhouder.
+
+### Veelgestelde vragen
+Vraag: Heb je een KVK-nummer nodig voor een webshop?
+Antwoord: Ja, als je webshop een onderneming is. Volgens Ondernemersplein moet je bij de start van je webshop je onderneming inschrijven in het Handelsregister van KVK.
+
+Vraag: Moet een kleine webshop btw rekenen?
+Antwoord: In principe wel. Heb je per kalenderjaar maximaal € 20.000 omzet en ben je in Nederland gevestigd, dan kun je kiezen voor de kleineondernemersregeling en reken je geen btw.
+
+Vraag: Zijn algemene voorwaarden verplicht voor een webshop?
+Antwoord: Nee. Ze zijn wel verstandig. Verplicht is de informatie die de klant voor de bestelling moet zien, zoals prijs, levering, betaalmogelijkheden en bedenktijd.
+
+Vraag: Mag je alleen iDEAL aanbieden in je webshop?
+Antwoord: Nee. Ondernemersplein stelt dat je wettelijk geen vooruitbetaling mag eisen en daarom niet alleen iDEAL kunt aanbieden. Voeg een optie toe waarbij de klant later betaalt.
+
+Vraag: Binnen hoeveel dagen moet een webshop leveren?
+Antwoord: Binnen 30 dagen, tenzij je een andere levertijd met de klant afspreekt. Vermeld de levertijd daarom altijd voor de bestelling.
+
+
+### Bronnen
+- [Ondernemersplein: Stappenplan webshop beginnen](https://ondernemersplein.overheid.nl/stappenplan-webshop-beginnen/)
+- [Ondernemersplein: Inschrijven bij KVK](https://ondernemersplein.overheid.nl/inschrijven-bij-kvk/)
+- [Belastingdienst: Hoe werkt de btw?](https://www.belastingdienst.nl/wps/wcm/connect/bldcontentnl/belastingdienst/zakelijk/btw/hoe_werkt_de_btw)
+- [Belastingdienst: Voorwaarden voor deelname aan de kleineondernemersregeling (KOR)](https://www.belastingdienst.nl/wps/wcm/connect/nl/btw/content/kor-voorwaarden)
+- [ACM: Checklist online verkoop](https://www.acm.nl/nl/verkoop-aan-consumenten/online-verkoop/checklist-online-verkoop)
+- [ACM: Leveren en bezorgen](https://www.acm.nl/nl/verkoop-aan-consumenten/leveren-en-bezorgen)
+
+---
+
 ## Webshop voor een fashion- of lifestylemerk: wat is anders?
 URL: https://nextgrowthdigital.nl/kennisbank-webshop-fashion-lifestyle
 Categorie: Webshops en e-commerce
@@ -3686,6 +4253,111 @@ Antwoord: Nee, een recente smartphone met goed licht en stabiel beeld is voor de
 
 ### Bronnen
 - [Betaalvereniging Nederland: Thuiswinkel Markt Monitor 2025 (31 maart 2026)](https://www.betaalvereniging.nl/en/news/more-online-product-purchases-less-spending-on-travel-and-events-in-2025/)
+
+---
+
+## Hoe bedenk je een goede slogan of pay-off voor je bedrijf?
+URL: https://nextgrowthdigital.nl/kennisbank-slogan-pay-off-bedenken
+Categorie: Branding
+Bijgewerkt: 2027-01-01
+
+Vraag: Hoe bedenk je een goede slogan of pay-off voor je bedrijf?
+
+Kort antwoord: Een goede pay-off vat in een paar woorden samen wat klanten aan jouw bedrijf hebben en klinkt alsof alleen jij hem kunt zeggen. Begin bij je positionering, schrijf tientallen varianten, schrap alles wat een concurrent ook kan beweren en test de overblijvers hardop en naast je logo. Heb je nog geen scherpe positionering, wacht dan met een slogan.
+
+Kernpunten:
+- Een pay-off is de vaste zin bij je merk, een slogan hoort meestal bij een campagne en tagline is het Engelse woord dat voor beide wordt gebruikt.
+- De beste zinnen zijn kort, concreet en niet uitwisselbaar met die van een concurrent.
+- Algemene aanprijzingen als 'Wij zijn de beste!' werken niet en zijn volgens BOIP ook niet als merk te registreren.
+- Een slogan kan als merk worden ingeschreven als hij onderscheidend is en je product of dienst niet alleen beschrijft.
+- Een slogan is niet verplicht: een duidelijke naam met een heldere omschrijving van wat je doet is voor veel bedrijven genoeg.
+
+### Wat is het verschil tussen een slogan, een pay-off en een tagline?
+
+De drie woorden worden in de praktijk door elkaar gebruikt en er bestaat geen wettelijke of officiële definitie. In het Nederlandse reclamevak is wel een onderscheid gangbaar, en dat helpt om te bepalen wat je eigenlijk zoekt.
+
+Een pay-off is de vaste zin die bij je merknaam of logo hoort en jaren meegaat. Een slogan is een zin voor een campagne, een actie of een seizoen en mag dus wisselen. Tagline is de Engelse term, die in Nederland meestal hetzelfde betekent als pay-off. Daarnaast is er nog de descriptor: een nuchtere omschrijving van wat je doet, zoals 'dakdekkers sinds 1998' of 'administratiekantoor voor zzp'ers'.
+
+| Term | Wat het is | Hoe lang gaat het mee | Waar staat het |
+|---|---|---|---|
+| Pay-off | Vaste merkzin die je belofte of karakter samenvat | Jaren, verandert zelden | Bij het logo, op website, auto en drukwerk |
+| Slogan | Zin voor een campagne of actie | Zolang de campagne loopt | Advertenties, social posts, acties |
+| Tagline | Engelse term, meestal gelijk aan pay-off | Jaren | Bij het logo |
+| Descriptor | Feitelijke omschrijving van wat je doet | Zolang je aanbod gelijk blijft | Onder de naam, in zoekresultaten en profielen |
+
+### Waar moet een goede pay-off aan voldoen?
+
+Een pay-off heeft één taak: in een paar seconden iets laten hangen dat klopt met wat klanten bij je ervaren. Dat lukt alleen als de zin over jou gaat en niet over elk bedrijf in je branche. 'Kwaliteit en service' kan op elke bedrijfsbus staan en zegt daarom niets.
+
+Een bruikbare toets is de omkeerproef: plak de zin onder het logo van je grootste concurrent. Klopt hij daar net zo goed, dan is hij te algemeen. Vraag je daarna af of je de zin kunt waarmaken met iets aantoonbaars, zoals een werkwijze, een garantie of een specialisatie.
+
+- Kort: meestal twee tot zes woorden, zodat hij onder een logo en op een bus past.
+- Specifiek: hij zegt iets dat een concurrent niet zomaar kan overnemen.
+- Waar: je kunt hem onderbouwen met hoe je werkt.
+- Uitspreekbaar: hij klinkt natuurlijk als je hem hardop zegt aan de telefoon.
+- Houdbaar: hij klopt nog als je aanbod over een paar jaar breder wordt.
+- Passend bij je toon: formeel, nuchter of speels, net als de rest van je teksten.
+
+### Hoe bedenk je een slogan in zes stappen?
+
+Een goede zin komt zelden uit een losse brainstorm. Hij volgt uit keuzes die je eerder hebt gemaakt over je doelgroep en je belofte. Werk daarom van inhoud naar formulering en niet andersom.
+
+Reken op veel uitval: het is normaal dat je vijftig varianten schrijft en er twee overhoudt. Vraag bij het testen niet 'vind je hem mooi', maar 'wat denk je dat dit bedrijf doet en voor wie'.
+
+- Stap 1: schrijf in één zin op voor wie je werkt, welk probleem je oplost en waarom klanten voor jou kiezen.
+- Stap 2: verzamel de woorden die klanten zelf gebruiken in reviews, e-mails en gesprekken.
+- Stap 3: schrijf minstens dertig tot vijftig varianten, zonder oordeel, in verschillende vormen: een belofte, een resultaat, een houding, een tegenstelling.
+- Stap 4: schrap alles wat een concurrent ook kan zeggen en alles wat je niet kunt bewijzen.
+- Stap 5: test de laatste drie tot vijf hardop, naast je logo en bij een paar klanten of bekenden uit je doelgroep.
+- Stap 6: controleer of de zin al door een ander wordt gebruikt en of hij te registreren is, en leg hem daarna vast in je huisstijl.
+
+### Welke valkuilen kom je het vaakst tegen?
+
+De meeste zwakke slogans mislukken op dezelfde manier: ze willen iedereen aanspreken en zeggen daardoor niets. Ook woordgrappen zijn riskant. Een woordspeling is leuk bij de eerste keer lezen, maar staat daarna jarenlang op je auto.
+
+- Algemene aanprijzingen: 'de beste', 'jouw partner in', 'kwaliteit voorop'.
+- Een opsomming in plaats van een keuze: 'snel, goed en betaalbaar'.
+- Een belofte die je niet kunt waarmaken of niet kunt meten.
+- Een zin die te veel lijkt op die van een bekend merk of een concurrent.
+- Een zin die alleen intern wordt begrepen, vol vaktaal of afkortingen.
+- Een pay-off kiezen voordat je positionering duidelijk is.
+
+### Kun je een slogan beschermen?
+
+Ja, een slogan kan als merk worden ingeschreven, maar lang niet elke slogan komt erdoor. Voor Nederland, België en Luxemburg registreer je een merk bij het Benelux-Bureau voor de Intellectuele Eigendom (BOIP). BOIP weigert merken die beschrijvend zijn of onderscheidend vermogen missen. Als voorbeeld van een teken zonder onderscheidend vermogen noemt BOIP letterlijk de slogan 'Wij zijn de beste!' voor diensten.
+
+De IP Helpdesk van de Europese Commissie legt uit hoe dat voor EU-merken werkt. Een slogan moet aan dezelfde eisen voldoen als elk ander merk: onderscheidend en niet beschrijvend. Dat een zin een reclameboodschap is, is op zich geen reden voor weigering. Hij wordt wel geweigerd als het publiek hem alleen als aanprijzing ziet en niet als teken van een bepaald bedrijf. Kenmerken die helpen zijn woordspel, meerdere betekenissen, een verrassende gedachte of een ongebruikelijke zinsbouw.
+
+De Helpdesk geeft voorbeelden. Geweigerd zijn onder meer 'Save our earth now' en 'Sustainability through Quality'. Geaccepteerd is 'It's like milk but made for humans', omdat die zin de lezer aan het denken zet. Bekende slogans die als EU-merk zijn geregistreerd zijn 'Just do it' en 'Think different'.
+
+BOIP noemt voor een Benelux-merk een basistarief van € 244 voor tien jaar, inclusief één klasse van producten of diensten. Een tweede klasse kost € 27 en elke volgende klasse € 81. Controleer de actuele tarieven bij BOIP en vraag bij twijfel een merkengemachtigde om advies, want het bedrag krijg je bij een weigering niet zomaar terug. Voor veel kleine bedrijven is het verstandiger eerst de naam of het logo vast te leggen en de slogan pas daarna.
+
+### Wanneer heb je geen slogan nodig?
+
+Een slogan is geen verplicht onderdeel van een huisstijl. Veel goedlopende bedrijven hebben er geen. Als je naam al vertelt wat je doet, of als je klanten vooral via aanbevelingen en zoekmachines binnenkomen, levert een pay-off weinig extra op. Een heldere kopregel op je homepage doet dan meer.
+
+Sla de slogan ook over als je nog zoekt naar je doelgroep of aanbod. Een zin die je over een half jaar moet vervangen, kost geld aan belettering en drukwerk. Begin dan met een descriptor en luister een jaar naar de woorden die klanten over je gebruiken.
+
+Bij Next Growth ontstaat een pay-off als onderdeel van een brandingtraject, na de positionering en samen met naam, logo en tone of voice, zodat de zin aansluit op de rest van je merk.
+
+### Veelgestelde vragen
+Vraag: Wat is het verschil tussen een slogan en een pay-off?
+Antwoord: Een pay-off is de vaste zin die bij je merk en logo hoort en jaren meegaat. Een slogan hoort meestal bij een campagne en kan wisselen. In de praktijk worden de woorden door elkaar gebruikt.
+
+Vraag: Kan ik mijn slogan registreren als merk?
+Antwoord: Dat kan als de slogan onderscheidend is en je product of dienst niet alleen beschrijft of aanprijst. BOIP noemt 'Wij zijn de beste!' als voorbeeld van een slogan zonder onderscheidend vermogen.
+
+Vraag: Moet een slogan in het Nederlands of in het Engels?
+Antwoord: Kies de taal van je klanten. Voor een lokaal of regionaal bedrijf werkt Nederlands bijna altijd beter. Engels past vooral bij een internationaal publiek.
+
+Vraag: Heeft elk bedrijf een slogan nodig?
+Antwoord: Nee. Als je naam en een korte omschrijving al duidelijk maken wat je doet, is een slogan niet nodig. Wacht ermee als je positionering nog niet vaststaat.
+
+
+### Bronnen
+- [BOIP: Weigering van merken](https://www.boip.int/nl/ondernemers/merken/weigering-van-merken)
+- [BOIP: Alles over merken (tarieven en looptijd)](https://www.boip.int/nl/ondernemers/merken)
+- [Europese Commissie, IP Helpdesk: Protecting slogans as EU trade marks](https://intellectual-property-helpdesk.ec.europa.eu/news-events/news/protecting-slogans-eu-trade-marks-2023-09-08_en)
 
 ---
 
@@ -4641,6 +5313,228 @@ Antwoord: Bij een nieuwe positionering, een aangepast logo of nieuwe toepassinge
 
 ---
 
+## Welke huisstijlmiddelen heb je echt nodig als startend bedrijf?
+URL: https://nextgrowthdigital.nl/kennisbank-huisstijldragers-starter
+Categorie: Branding
+Bijgewerkt: 2027-01-01
+
+Vraag: Welke huisstijlmiddelen heb je echt nodig als startend bedrijf?
+
+Kort antwoord: Begin met wat klanten vanaf dag één zien: een logo, een klein kleurenpalet met één of twee lettertypen, een website, een e-mailhandtekening, een offerte- en factuursjabloon en verzorgde social profielen. Drukwerk, bedrijfskleding en autobelettering kunnen wachten tot je weet dat je naam en aanbod blijven. Je factuur moet wel direct aan de eisen van de Belastingdienst voldoen.
+
+Kernpunten:
+- Eerst de middelen die elke klant tegenkomt: logo, kleuren, website, e-mail, offerte en factuur.
+- Drukwerk, bedrijfskleding en autobelettering zijn duur om te vervangen en kunnen wachten tot je merk vaststaat.
+- Op een factuur horen onder meer je btw-identificatienummer, KVK-nummer, factuurnummer, factuurdatum en het btw-bedrag te staan.
+- Op bedrijfscorrespondentie zoals brieven, e-mails en offertes vermeld je altijd je handelsnaam en KVK-nummer.
+- Liever zes middelen die kloppen dan twintig die elk net iets anders zijn.
+
+### Wat zijn huisstijldragers en waarom kies je er maar een paar?
+
+Huisstijldragers zijn alle middelen waarop je huisstijl zichtbaar is: van je website en offerte tot je bedrijfsbus en werkkleding. Een groot bedrijf heeft er tientallen. Als starter heb je er een handvol nodig.
+
+De reden om klein te beginnen is niet alleen geld. In het eerste jaar verandert er vaak nog iets: je aanbod wordt scherper, je doelgroep verschuift of je past je naam aan. Digitale middelen pas je in een middag aan. Een beletterde bus, honderd polo's of duizend folders niet. Investeer daarom eerst in wat goedkoop te wijzigen is en dagelijks wordt gezien.
+
+### Welke huisstijlmiddelen regel je als eerste?
+
+Het logo en de kleuren komen eerst, omdat al het andere daarop leunt. Zorg dat je het logo als vectorbestand hebt en dat de kleurwaarden zijn vastgelegd. Daarna volgt de website: voor de meeste starters de plek waar klanten controleren of je bestaat en wat je doet. Next Growth bouwt een zakelijke website vanaf € 1.500 voor een vaste prijs en zet die binnen twee weken live, met logo en kleuren direct goed doorgevoerd.
+
+De e-mailhandtekening en de sjablonen voor offerte en factuur worden vaak vergeten, terwijl een klant daarop beslist en betaalt. KVK wijst erop dat een factuur er duidelijk uit moet zien, met je logo en bedrijfsnaam direct zichtbaar, het te betalen bedrag, de betaaltermijn en je rekeningnummer of een betaallink.
+
+| Middel | Waarom direct | Waar je op let |
+|---|---|---|
+| Logo | Basis voor alle andere middelen | Vectorbestand, versies in kleur, zwart en wit |
+| Kleuren en lettertypen | Zorgt dat alles bij elkaar hoort | Klein palet, waarden vastgelegd voor scherm en druk |
+| Website | Eerste controle door bijna elke nieuwe klant | Duidelijk aanbod, contactgegevens, verplichte bedrijfsgegevens |
+| E-mailhandtekening | Staat onder elk bericht dat je stuurt | Naam, functie, telefoon, handelsnaam en KVK-nummer |
+| Offerte- en factuursjabloon | Hierop beslist en betaalt de klant | Logo, heldere opbouw, alle verplichte factuurgegevens |
+| Social profielen | Worden gevonden als mensen je naam zoeken | Zelfde logo, naam en omschrijving op elk kanaal |
+
+### Wat kan wachten?
+
+Alles wat fysiek is en in oplage wordt gemaakt, kan meestal een paar maanden wachten. Niet omdat het onbelangrijk is, maar omdat een fout of wijziging daar het meeste kost.
+
+Er zijn uitzonderingen. Sta je als hovenier, monteur of dakdekker elke dag bij klanten voor de deur, dan is je bus je grootste reclamebord en is belettering juist vroeg de moeite waard. Werk je op beurzen of netwerkbijeenkomsten, dan heb je eerder visitekaartjes nodig. Kijk dus naar waar jouw klanten je tegenkomen, niet naar een standaardlijst.
+
+- Visitekaartjes: handig bij netwerken, maar bestel een kleine oplage.
+- Briefpapier en enveloppen: een digitaal sjabloon volstaat voor de meeste bedrijven.
+- Folders en brochures: pas zinvol als je aanbod en prijzen stabiel zijn.
+- Bedrijfskleding: wacht tot je logo en kleuren definitief zijn.
+- Autobelettering: vroeg doen als je dagelijks bij klanten rijdt, anders later.
+- Gevelreclame, vlaggen en beursmateriaal: pas bij een eigen pand of een concrete beurs.
+- Een uitgebreid merkhandboek: begin met één pagina met logo, kleuren en lettertypen.
+
+### Welke gegevens zijn verplicht op je factuur?
+
+Je factuursjabloon is het enige huisstijlmiddel met harde wettelijke eisen. De Belastingdienst schrijft voor welke gegevens erop moeten staan. KVK waarschuwt dat jij en je klant de btw niet kunnen aftrekken als de factuur niet aan de eisen voldoet. Bouw de verplichte velden daarom vast in je sjabloon in, zodat je ze niet kunt vergeten.
+
+Er zijn uitzonderingen. Is het factuurbedrag inclusief btw lager dan € 100, dan mag je volgens KVK een eenvoudige factuur met minder gegevens sturen. Gebruik je de kleineondernemersregeling (KOR), dan hoef je geen factuur op te stellen. Doe je dat toch, dan zet je er geen btw-percentage of btw-bedrag op en vermeld je dat je de KOR gebruikt. Bij internationale handel gelden aanvullende regels.
+
+Let ook op de termijnen. Je verstuurt een factuur uiterlijk vóór de 15e van de maand na de maand waarin je hebt geleverd. Facturen bewaar je minimaal zeven jaar, en tien jaar als het om onroerende zaken gaat. Een digitale factuur, zoals een pdf per e-mail, moet aan dezelfde eisen voldoen als een papieren factuur. Volgens het Ondernemersplein van de overheid wordt e-factureren tussen bedrijven vanaf 1 juli 2030 verplicht.
+
+- Je volledige naam en die van je klant: de juridische naam, of de handelsnaam als die bij KVK is ingeschreven.
+- Je volledige adres en dat van je klant. Alleen een postbus is niet genoeg.
+- Je btw-identificatienummer.
+- Je KVK-nummer, als je bij KVK bent ingeschreven.
+- De factuurdatum.
+- Een uniek, opvolgend factuurnummer.
+- De aard en hoeveelheid van de geleverde goederen, of de aard en omvang van de geleverde diensten.
+- De datum van de levering of van de vooruitbetaling.
+- Het bedrag exclusief btw, per btw-tarief apart, met waar van toepassing de eenheidsprijs.
+- Het toegepaste btw-tarief.
+- Het btw-bedrag.
+
+### Wat moet er op je e-mail, offerte en website staan?
+
+Ook voor je overige communicatie gelden regels. Volgens het Ondernemersplein vermeld je op bedrijfscorrespondentie altijd je handelsnaam en je KVK-nummer. Onder bedrijfscorrespondentie vallen brieven, e-mails, offertes, folders en je website. Zet het KVK-nummer dus standaard in je e-mailhandtekening en in de voettekst van je offertesjabloon.
+
+Heb je een bv of nv, dan komt daar de statutaire zetel bij. Wijkt je handelsnaam af van de statutaire naam, dan vermeld je ook die volledige naam. Op je website horen verder onder meer je naam, bezoekadres, e-mailadres en telefoonnummer te staan. Verkoop je producten of diensten via internet, dan vermeld je daar ook je KVK-nummer en btw-identificatienummer.
+
+### In welke volgorde pak je het aan?
+
+Werk van de kern naar buiten. Elk volgend middel gebruikt wat je in de stap ervoor hebt vastgelegd, waardoor alles bij elkaar past.
+
+- Stap 1: naam controleren en logo laten maken, met alle bestanden in eigen beheer.
+- Stap 2: kleuren en lettertypen vastleggen op één pagina.
+- Stap 3: website laten bouwen of zelf opzetten, met de verplichte bedrijfsgegevens.
+- Stap 4: e-mailhandtekening en sjablonen voor offerte en factuur inrichten.
+- Stap 5: social profielen en je Google Bedrijfsprofiel gelijktrekken met naam, logo en omschrijving.
+- Stap 6: na een paar maanden beslissen over drukwerk, kleding en belettering.
+
+### Veelgestelde vragen
+Vraag: Heb ik als starter een complete huisstijl nodig?
+Antwoord: Nee. Een logo, een klein kleurenpalet, één of twee lettertypen en een paar goed ingerichte middelen zijn genoeg om professioneel te starten. Uitbreiden kan later.
+
+Vraag: Moet mijn KVK-nummer in mijn e-mailhandtekening staan?
+Antwoord: Ja. Volgens het Ondernemersplein van de overheid vermeld je op bedrijfscorrespondentie, waaronder e-mails, altijd je handelsnaam en KVK-nummer.
+
+Vraag: Wat moet er minimaal op een factuur staan?
+Antwoord: Onder meer naam en adres van jou en je klant, je btw-identificatienummer, je KVK-nummer, factuurdatum, opvolgend factuurnummer, omschrijving van de levering, leverdatum, bedrag exclusief btw, btw-tarief en btw-bedrag.
+
+Vraag: Wanneer laat ik mijn bedrijfsauto beletteren?
+Antwoord: Direct als je dagelijks bij klanten of in woonwijken rijdt, want dan is de auto je zichtbaarste reclame. In andere gevallen kun je wachten tot naam, logo en telefoonnummer definitief zijn.
+
+
+### Bronnen
+- [Belastingdienst: Factuureisen](https://www.belastingdienst.nl/wps/wcm/connect/bldcontentnl/belastingdienst/zakelijk/btw/administratie_bijhouden/facturen_maken/factuureisen/factuureisen)
+- [KVK: Een factuur maken in 4 stappen](https://www.kvk.nl/starten/een-factuur-maken-in-4-stappen/)
+- [Ondernemersplein: Regels voor bedrijfscorrespondentie](https://ondernemersplein.overheid.nl/wetten-en-regels/regels-voor-bedrijfscorrespondentie/)
+- [Ondernemersplein: Facturen maken en versturen](https://ondernemersplein.overheid.nl/facturen-maken-en-versturen/)
+
+---
+
+## Welke logobestanden moet je krijgen van je ontwerper?
+URL: https://nextgrowthdigital.nl/kennisbank-logo-bestandsformaten
+Categorie: Branding
+Bijgewerkt: 2027-01-01
+
+Vraag: Welke logobestanden moet je krijgen van je ontwerper?
+
+Kort antwoord: Je hoort je logo in elk geval als vectorbestand te krijgen (SVG voor web, PDF of EPS voor druk en het bewerkbare bronbestand, vaak AI) en daarnaast als PNG met transparante achtergrond en als JPG. Vraag elke versie in kleur, in zwart en in wit, met de kleurwaarden voor scherm (RGB of HEX) en voor druk (CMYK, eventueel Pantone).
+
+Kernpunten:
+- Een vectorbestand is opgebouwd uit lijnen en vormen en blijft scherp op elk formaat, een pixelbestand wordt korrelig als je het vergroot.
+- SVG is gemaakt voor het web, EPS en PDF zijn gangbaar bij drukkers en AI is het bewerkbare bronbestand uit Adobe Illustrator.
+- PNG ondersteunt transparantie en comprimeert zonder kwaliteitsverlies, JPG heeft geen transparantie.
+- RGB is voor schermen, CMYK voor drukwerk. Niet elke schermkleur is in druk haalbaar.
+- Zonder vectorbestand kun je later geen autobelettering, gevelreclame of groot drukwerk laten maken zonder het logo opnieuw te laten tekenen.
+
+### Wat is het verschil tussen een vectorbestand en een pixelbestand?
+
+Dit onderscheid bepaalt of je logo over vijf jaar nog overal bruikbaar is. Adobe omschrijft vectoren als wiskundige beschrijvingen van lijnen, krommen, vormen en kleuren. Een vectorbestand gebruikt geen pixels en verliest daarom geen kwaliteit als je het vergroot. Hetzelfde bestand werkt dus voor een visitekaartje en voor een spandoek.
+
+Een pixelbestand, ook wel rasterbestand of bitmap genoemd, is een raster van vaste puntjes. Vergroot je het te ver, dan zie je blokjes. JPG en PNG zijn pixelbestanden. Ze zijn prima voor een vaste toepassing op een vast formaat, maar je kunt er geen scherp groot logo uit terughalen. Adobe merkt op dat een pixelbeeld omzetten naar een vector veel lastiger is dan andersom.
+
+De praktische conclusie: het vectorbestand is je origineel. Alle andere bestanden zijn afgeleiden die je er opnieuw uit kunt maken.
+
+### Welke bestandsformaten horen in een compleet logopakket?
+
+SVG is volgens Adobe ontworpen voor gebruik op het web. MDN, de documentatie van Mozilla voor webontwikkelaars, noemt SVG ideaal voor interface-elementen, iconen en diagrammen die op verschillende formaten nauwkeurig getekend moeten worden. SVG-bestanden zijn klein omdat ze alleen uit code bestaan, wat helpt bij de laadtijd van je site.
+
+EPS is een ouder vectorformaat dat bij drukkers en belettering nog veel wordt gevraagd. Volgens Adobe is EPS al lang de keuze voor grootschalig drukwerk en werkt het ook met oudere apparatuur, maar is het niet geschikt voor het web. AI is het eigen formaat van Adobe Illustrator: het bewerkbare bronbestand waarin een ontwerper later wijzigingen kan doen. PDF maakt vectorbeelden volgens Adobe klaar om te drukken en te delen, en is handig omdat iedereen het kan openen.
+
+PNG en JPG zijn de pixelbestanden voor dagelijks gebruik. MDN beschrijft PNG als een formaat met compressie zonder kwaliteitsverlies en volledige ondersteuning van transparantie, en raadt voor logo's en lijntekeningen compressie zonder verlies aan. JPG comprimeert met verlies en heeft geen transparantie. Een JPG van je logo heeft dus altijd een gekleurd vlak eromheen, meestal wit.
+
+| Formaat | Soort | Transparant | Waar gebruik je het voor |
+|---|---|---|---|
+| SVG | Vector | Ja | Website, webshop, apps en andere schermtoepassingen |
+| PDF | Vector (mits zo opgeslagen) | Ja | Drukwerk aanleveren, delen met partijen zonder ontwerpsoftware |
+| EPS | Vector | Ja | Drukkers, belettering, borduren en bedrukken van kleding |
+| AI | Vector, bronbestand | Ja | Later aanpassen door een ontwerper |
+| PNG | Pixels | Ja | Word, PowerPoint, e-mailhandtekening, social media, over foto's heen |
+| JPG | Pixels | Nee | Plekken waar alleen JPG wordt geaccepteerd, altijd met achtergrondvlak |
+
+### Welke kleurvarianten en logoversies heb je nodig?
+
+Eén logobestand is niet genoeg, omdat je logo op verschillende achtergronden en in verschillende verhoudingen moet werken. Een logo in kleur valt op een donkere foto of een gekleurde bedrijfsbus vaak weg.
+
+- Volledige kleur, voor een lichte achtergrond.
+- Volledige kleur aangepast voor een donkere achtergrond, als het ontwerp dat vraagt.
+- Volledig zwart, voor stempels, kopieën en goedkope drukvormen.
+- Volledig wit (diapositief), voor gebruik op foto's en gekleurde vlakken.
+- Liggende en gestapelde versie, als het logo die heeft.
+- Los beeldmerk of icoon, voor profielfoto's en de favicon.
+
+### Wat betekenen RGB, CMYK en Pantone?
+
+Dit zijn drie manieren om kleur vast te leggen, elk voor een eigen toepassing. RGB is de kleurinstelling van beeldschermen. Voor je website en social media gebruik je dus RGB, vaak genoteerd als HEX-code. CMYK is het systeem van drukwerk, opgebouwd uit de inkten cyaan, magenta, geel en zwart. Adobe raadt CMYK aan voor gedrukte producten zoals flyers, visitekaartjes en bedrukte shirts.
+
+Het belangrijkste om te weten: volgens Adobe is het RGB-spectrum breder dan dat van CMYK. Er zijn dus kleuren die je op een scherm wel ziet, maar die in druk niet haalbaar zijn. Een fel groen of oranje op je website kan op papier doffer uitvallen. Een ontwerper hoort daar bij de kleurkeuze rekening mee te houden en per kleur een aparte drukwaarde vast te leggen, in plaats van de schermkleur automatisch te laten omrekenen.
+
+Pantone is een systeem van vooraf gemengde inkten met een eigen code per kleur, ook wel PMS-kleur genoemd. Leveranciers gebruiken zo'n code om een kleur steeds hetzelfde te krijgen. Niet elk bedrijf heeft Pantone nodig, maar het is prettig als de codes in je huisstijldocument staan.
+
+| Kleursysteem | Voor | Voorbeeld van gebruik |
+|---|---|---|
+| RGB of HEX | Schermen | Website, social media, presentaties op een beeldscherm |
+| CMYK | Drukwerk in vier inkten | Flyers, visitekaartjes, brochures |
+| Pantone (PMS) | Vooraf gemengde inkt met vaste code | Belettering, verpakkingen, drukwerk met vaste merkkleur |
+
+### Welk bestand gebruik je voor de favicon?
+
+De favicon is het kleine icoon in het browsertabblad en in bladwijzers. Gebruik hiervoor het beeldmerk of een vereenvoudigde versie van je logo, in een vierkante uitsnede. Een volledig logo met tekst is op dat formaat onleesbaar.
+
+Technisch is er de laatste jaren iets veranderd. Het oude ICO-formaat is volgens MDN niet meer bedoeld voor gebruik in webcontent en voor favicons grotendeels vervangen door een PNG-bestand dat met een link-element in de pagina wordt opgenomen. Browsers kiezen bij meerdere iconen zelf de best passende op basis van onder meer formaat en type. Apple gebruikt voor het icoon op het beginscherm van iPhone en iPad een eigen variant, het apple-touch-icon.
+
+Je hoeft dit niet zelf te bouwen: lever je webbouwer het losse beeldmerk als SVG en als grote vierkante PNG aan.
+
+### Wat moet je afspreken met je ontwerper?
+
+De meeste problemen met logobestanden ontstaan bij de oplevering. Leg daarom vooraf vast wat je krijgt, inclusief het bronbestand en de overdracht van de rechten op het logo.
+
+Controleer bij ontvangst of de vectorbestanden echt vector zijn, want een PDF of EPS kan ook een ingepakt pixelbestand bevatten. Zoom ver in: blijven de randen strak, dan zit het goed.
+
+Next Growth levert bij een logo of huisstijl alle bestanden, bronbestanden en kleurwaarden op naam van de klant op, zodat je er bij elke drukker en elke webbouwer mee verder kunt.
+
+- Vectorbestanden: SVG, PDF, EPS en het bronbestand (AI of vergelijkbaar).
+- Pixelbestanden: PNG met transparante achtergrond en JPG, in een groot en een klein formaat.
+- Alle varianten: kleur, zwart, wit, liggend, gestapeld en los beeldmerk.
+- Kleurwaarden per kleur: HEX of RGB, CMYK en eventueel Pantone.
+- De gebruikte lettertypen en waar de licentie is geregeld.
+- Een schriftelijke overdracht van de rechten op het logo.
+
+### Veelgestelde vragen
+Vraag: Welk logobestand is het belangrijkst?
+Antwoord: Het vectorbestand, bij voorkeur het bewerkbare bronbestand plus een SVG en een PDF. Daaruit kun je elk ander formaat opnieuw maken, andersom lukt dat niet zonder kwaliteitsverlies.
+
+Vraag: Ik heb alleen een JPG van mijn logo. Is dat een probleem?
+Antwoord: Voor een website of e-mail red je het even, maar voor belettering en groot drukwerk niet. Vraag je ontwerper om de vectorbestanden of laat het logo opnieuw in vector natekenen.
+
+Vraag: Wat is het verschil tussen PNG en JPG voor een logo?
+Antwoord: PNG comprimeert zonder kwaliteitsverlies en kan een transparante achtergrond hebben. JPG comprimeert met verlies en heeft geen transparantie, waardoor je logo altijd in een gekleurd vlak staat.
+
+Vraag: Heb ik een Pantone-kleur nodig?
+Antwoord: Niet altijd. Voor een website en gewoon digitaal drukwerk volstaan RGB en CMYK. Een Pantone-code is nuttig als leveranciers van belettering, verpakkingen of bedrukte artikelen erom vragen.
+
+
+### Bronnen
+- [Adobe: Vector files (AI, EPS, PDF, SVG)](https://www.adobe.com/creativecloud/file-types/image/vector.html)
+- [Adobe: EPS vs. SVG](https://www.adobe.com/creativecloud/file-types/image/comparison/eps-vs-svg.html)
+- [MDN Web Docs: Image file type and format guide](https://developer.mozilla.org/en-US/docs/Web/Media/Guides/Formats/Image_types)
+- [MDN Web Docs: HTML attribute rel (icon en apple-touch-icon)](https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Attributes/rel)
+- [Adobe Express: What is CMYK and when to use it?](https://www.adobe.com/uk/express/learn/blog/what-is-cmyk)
+
+---
+
 ## Aanvragen meten: van websitebezoek tot gewonnen opdracht
 URL: https://nextgrowthdigital.nl/kennisbank-aanvragen-meten-attributie
 Categorie: Marketing en SEO
@@ -5129,6 +6023,123 @@ Antwoord: Wijzigingen in gegevens zijn vaak binnen dagen zichtbaar. Een betere p
 - [Google Bedrijfsprofiel Help: Richtlijnen voor het weergeven van je bedrijf op Google](https://support.google.com/business/answer/3038177?hl=nl)
 - [Google Maps: beleid voor door gebruikers bijgedragen content (nepbetrokkenheid)](https://support.google.com/contributionpolicy/answer/7400114?hl=en)
 - [Google Bedrijfsprofiel Help: Reviews van klanten krijgen](https://support.google.com/business/answer/3474122?hl=nl)
+
+---
+
+## Hoe reageer je op een negatieve Google-review en kun je die laten verwijderen?
+URL: https://nextgrowthdigital.nl/kennisbank-negatieve-google-review-reageren
+Categorie: Marketing en SEO
+Bijgewerkt: 2027-01-01
+
+Vraag: Hoe reageer je op een negatieve Google-review en kun je die laten verwijderen?
+
+Kort antwoord: Een negatieve Google-review kun je alleen laten verwijderen als die het contentbeleid van Google schendt, bijvoorbeeld omdat het spam is, geen echte ervaring beschrijft of grof taalgebruik bevat. Een eerlijke maar kritische review blijft staan. Reageer dan als eigenaar: kort, rustig, zonder privégegevens en met een uitnodiging om het probleem samen op te lossen.
+
+Kernpunten:
+- Google verwijdert alleen reviews die het beleid schenden en bemiddelt niet in geschillen tussen bedrijven en klanten.
+- Melden doe je via het melding-icoon naast de review in je Bedrijfsprofiel. De beoordeling duurt meestal enkele dagen.
+- Keurt Google je melding af, dan kun je eenmalig bezwaar maken via de tool voor reviewbeheer.
+- De reviewer krijgt een melding van je reactie en kan de review daarna nog aanpassen.
+- Een beloning aanbieden voor het aanpassen of verwijderen van een review is door Google verboden.
+
+### Kun je een negatieve Google-review laten verwijderen?
+
+Alleen als de review in strijd is met het beleid van Google. In de helppagina van het Bedrijfsprofiel staat dat alleen reviews die het beleid schenden in aanmerking komen voor verwijdering. Google zegt daar uitdrukkelijk bij dat je een review niet moet melden omdat je het er niet mee eens bent of omdat die negatief is. Google bemiddelt niet in geschillen tussen bedrijven en klanten.
+
+Zelf een review wissen kan dus niet. Je hebt twee routes: melden als de review een regel overtreedt, en reageren als dat niet zo is.
+
+### Welke reviews zijn volgens Google verboden?
+
+Het beleid van Google Maps voor door gebruikers bijgedragen content beschrijft wat niet mag. De categorieën die voor bedrijven het vaakst spelen, staan in de tabel. Kies bij het melden de reden die het best past.
+
+| Categorie in het beleid | Wat eronder valt | Voorbeeld |
+|---|---|---|
+| Valse betrokkenheid | Content die niet op een echte ervaring berust, betaalde reviews, meerdere accounts van één persoon | Iemand die nooit klant was |
+| Belangenverstrengeling | Reviews van partijen met een belang bij de beoordeling | Iemand met een eigen belang bij de beoordeling |
+| Niet-relevante content | Content die niet over de specifieke locatie gaat, zoals politiek commentaar | Een mening over de branche in het algemeen |
+| Aanstootgevende content | Aanvallen op personen en ongegronde beschuldigingen van strafbare feiten | Je zonder grond oplichter noemen |
+| Obscene content en grof taalgebruik | Content die bedoeld is om te kwetsen | Scheldwoorden |
+| Reclame en werving | Promotie, telefoonnummers, e-mailadressen of links in een review | Reclame voor een ander bedrijf |
+
+### Hoe meld je een review bij Google?
+
+Onderbouw je bezwaar met feiten, zoals geen klant met die naam in je administratie. Word je onder druk gezet met de dreiging van negatieve reviews, dan heeft Google daarvoor een aparte meldroute.
+
+Wees eerlijk over de kans van slagen. Een review die hard is maar een echte ervaring beschrijft, blijft staan. Je reactie is dan je verweer.
+
+- Ga naar je Bedrijfsprofiel en kies Reviews lezen.
+- Klik op het melding-icoon naast de review.
+- Kies de reden die past, bijvoorbeeld spam of grof taalgebruik.
+- Verstuur de melding. Volgens Google duurt de beoordeling meestal enkele dagen.
+- Volg de status in de tool voor reviewbeheer van Google. Daar zie je of de beslissing nog in behandeling is of dat Google geen beleidsschending ziet.
+- Ziet Google geen schending, dan kun je eenmalig bezwaar maken. Je selecteert de review in de tool, er kunnen maximaal 10 reviews tegelijk, en dient het bezwaar in via het formulier. De uitkomst krijg je per e-mail.
+
+### Hoe reageer je als eigenaar op een negatieve review?
+
+Reageren kan alleen als je Bedrijfsprofiel is geverifieerd. Je gaat naar Reviews lezen, klikt op het antwoordicoon naast de review en typt je reactie. Google controleert of de reactie aan het contentbeleid voldoet. Dat duurt volgens Google meestal ongeveer 10 minuten en kan soms tot 30 dagen duren. De reactie verschijnt onder de review met je bedrijfsnaam, niet met je eigen naam.
+
+De reviewer krijgt een melding van je reactie en kan de review daarna nog wijzigen. En je reactie is openbaar: je schrijft haar vooral voor de mensen die later je profiel bekijken.
+
+Google geeft zelf tips voor het reageren op negatieve reviews. Samengevat komen die hierop neer.
+
+- Zoek eerst uit wat er is gebeurd, bijvoorbeeld in je eigen administratie.
+- Wees eerlijk: erken fouten, maar neem geen verantwoordelijkheid voor dingen waar je geen invloed op had.
+- Leg uit wat je wel en niet kunt doen en bied waar nodig excuses aan.
+- Deel nooit privégegevens van de reviewer en val de persoon niet aan.
+- Nodig de klant uit om rechtstreeks contact op te nemen, zodat je het probleem buiten de review oplost.
+- Maak er geen reclame van: geen aanbiedingen of promoties in je reactie.
+- Blijf vriendelijk, houd het kort, reageer snel en onderteken met je naam of initialen.
+
+### Voorbeeldreactie op een negatieve review
+
+Bij een terechte klacht: "Dank voor je bericht, Sanne. Je hebt gelijk dat de monteur later kwam dan afgesproken en dat we je daar niet op tijd over hebben gebeld. Dat had anders gemoeten en daarvoor bieden we onze excuses aan. We hebben onze planning hierop aangepast. Ik hoor graag of alles nu naar wens werkt. Je bereikt mij rechtstreeks via het nummer op onze website. Groet, Mark"
+
+Bij een review die je niet kunt plaatsen: "Dank voor je bericht. We nemen dit serieus, maar vinden in onze administratie geen opdracht of afspraak onder deze naam. Wil je contact met ons opnemen via het nummer op onze website? Dan zoeken we uit wat er is gebeurd en lossen we het op. Groet, Mark"
+
+Let op wat er niet in staat: geen adres, geen factuurbedrag, geen details die de klant zelf niet noemde, en geen verwijt. Meld de tweede review daarnaast bij Google als je vermoedt dat er geen echte ervaring achter zit.
+
+### Wat moet je niet doen?
+- Geen nepreviews plaatsen of kopen om het gemiddelde op te krikken. Volgens de ACM is het laten plaatsen van valse beoordelingen onder alle omstandigheden verboden.
+- Geen korting, cadeau of geld aanbieden in ruil voor het aanpassen of verwijderen van de review. Google ziet dat als valse betrokkenheid en kan je Bedrijfsprofiel beperken.
+- Niet in de aanval gaan. Een lezer onthoudt de toon, niet wie er gelijk had.
+- Geen privégegevens delen om je gelijk te bewijzen. Google raadt dat uitdrukkelijk af.
+- Niet zelf of via mensen met een belang bij je bedrijf positieve tegenreviews laten plaatsen. Dat valt onder belangenverstrengeling.
+
+### Hoe erg is één negatieve review eigenlijk?
+
+Minder erg dan het voelt. Google schrijft dat een mix van positieve en negatieve reviews vaak betrouwbaarder overkomt. Een profiel met alleen vijf sterren en geen enkele kanttekening roept eerder vragen op dan een profiel met één kritische review en een nette reactie eronder.
+
+Onze klant Lucky Zonwering staat op een 5,0 op Google met 124 reviews. In zo'n profiel verandert één lage beoordeling weinig aan het gemiddelde. Heb je er acht, dan zie je het direct. De beste bescherming is dus een vast en eerlijk proces om elke klant om een review te vragen. Hoe je dat binnen de regels doet, staat in ons artikel over reviews verzamelen.
+
+### Wanneer schakel je hulp in?
+
+Bij een enkele review kun je melden en reageren zelf. Gaat het om een reeks valse reviews of om afpersing, leg het dan voor aan een jurist.
+
+Wil je je Bedrijfsprofiel en je vindbaarheid structureel op orde hebben, dan kan Next Growth dat meenemen in de marketing voor je bedrijf, inclusief een werkwijze voor het vragen om en reageren op reviews. Dit artikel is algemene informatie en geen juridisch advies.
+
+### Veelgestelde vragen
+Vraag: Kun je een slechte Google-review zelf verwijderen?
+Antwoord: Nee. Alleen Google of de schrijver kan een review verwijderen. Jij kunt de review melden als die het beleid schendt en er als eigenaar op reageren.
+
+Vraag: Hoe lang duurt het voordat Google een gemelde review beoordeelt?
+Antwoord: Volgens Google duurt de beoordeling meestal enkele dagen. De status volg je in de tool voor reviewbeheer.
+
+Vraag: Wat als Google de review niet verwijdert?
+Antwoord: Dan kun je eenmalig bezwaar maken via de tool voor reviewbeheer. Blijft de review daarna staan, dan is een rustige, feitelijke reactie je beste optie.
+
+Vraag: Ziet de klant dat je hebt gereageerd?
+Antwoord: Ja. De schrijver van de review krijgt een melding van je reactie en kan de review daarna nog wijzigen.
+
+Vraag: Mag je een klant iets aanbieden om de review weg te halen?
+Antwoord: Nee. Google verbiedt het om klanten te belonen voor het wijzigen of verwijderen van een negatieve review. Het probleem oplossen mag natuurlijk wel, zonder voorwaarde over de review.
+
+
+### Bronnen
+- [Google Bedrijfsprofiel Help: reviews melden en laten verwijderen](https://support.google.com/business/answer/4596773?hl=nl)
+- [Google Bedrijfsprofiel Help: Reviews van klanten beheren](https://support.google.com/business/answer/3474050?hl=nl)
+- [Google Bedrijfsprofiel Help: tips voor reviews krijgen en erop reageren](https://support.google.com/business/answer/3474122?hl=nl)
+- [Google Maps: beleid voor door gebruikers bijgedragen content](https://support.google.com/contributionpolicy/answer/7400114?hl=nl)
+- [ACM: Strengere regels voor online verkopers (27 mei 2022)](https://www.acm.nl/nl/publicaties/acm-strengere-regels-voor-online-verkopers)
 
 ---
 
@@ -6443,6 +7454,114 @@ Antwoord: Dat is een aparte keuze. CCBot hoort bij Common Crawl, een open datase
 
 ---
 
+## Moet je je website aanmelden bij Bing om in ChatGPT gevonden te worden?
+URL: https://nextgrowthdigital.nl/kennisbank-bing-webmaster-tools-chatgpt
+Categorie: AI-zoekmachines
+Bijgewerkt: 2027-01-01
+
+Vraag: Moet je je website aanmelden bij Bing om in ChatGPT gevonden te worden?
+
+Kort antwoord: Nee, het is geen vereiste. OpenAI documenteert één voorwaarde om in ChatGPT search te kunnen verschijnen: de crawler OAI-SearchBot moet je site mogen bezoeken. Aanmelden bij Bing Webmaster Tools is wel verstandig. Het is gratis, je dient er je sitemap in en je ziet of Bing je pagina's kent. Een vermelding in ChatGPT garandeert het niet.
+
+Kernpunten:
+- OpenAI: sites die OAI-SearchBot uitsluiten, worden niet getoond in antwoorden van ChatGPT search.
+- OpenAI schrijft dat ChatGPT search soms samenwerkt met andere zoekaanbieders en verwijst daarbij naar de privacyverklaring van Microsoft.
+- Bing Webmaster Tools is gratis; je kunt een site importeren uit Google Search Console of handmatig toevoegen en verifiëren.
+- Met IndexNow meld je nieuwe, gewijzigde en verwijderde pagina's direct bij Bing en andere deelnemende zoekmachines.
+- Aanmelden, een sitemap indienen of IndexNow gebruiken garandeert geen indexering en geen vermelding in AI-antwoorden.
+
+### Wat zegt OpenAI zelf over gevonden worden in ChatGPT?
+
+OpenAI beschrijft in zijn documentatie drie crawlers met elk een eigen doel. Voor zoeken is dat OAI-SearchBot: die wordt gebruikt om websites te tonen in de zoekfuncties van ChatGPT. OpenAI raadt aan om OAI-SearchBot toe te staan in je robots.txt. Sites die deze crawler uitsluiten, worden niet getoond in de antwoorden van ChatGPT search, al kunnen ze nog wel als navigatielink verschijnen.
+
+In het helpartikel over ChatGPT search staat hetzelfde vanuit de andere kant: om een website in aanmerking te laten komen, laat je OAI-SearchBot de site crawlen en controleer je of je hostingpartij of CDN het verkeer vanaf de gepubliceerde IP-adressen van OpenAI doorlaat. Een aanpassing in robots.txt heeft volgens OpenAI ongeveer 24 uur nodig voordat de systemen die overnemen.
+
+Wat OpenAI nergens in deze documentatie noemt: een aanmeldformulier, een eigen webmastertool of de eis dat je site bij Bing is aangemeld.
+
+### Waar komt het advies over Bing dan vandaan?
+
+OpenAI schrijft dat ChatGPT search soms samenwerkt met andere zoekaanbieders. ChatGPT herschrijft je vraag dan naar een of meer gerichte zoekopdrachten en stuurt die naar zo'n aanbieder. Voor meer informatie over hoe die aanbieders zoekopdrachten verwerken, verwijst het artikel naar de privacyverklaring van Microsoft en het privacybeleid van Shopify. Bing wordt in dat artikel niet bij naam genoemd.
+
+De redenering is dus: als een deel van de zoekresultaten via een aanbieder zoals Microsoft loopt, helpt het als de index van Bing jouw pagina's kent. Dat is een logische gedachte, maar geen toezegging van OpenAI. Welke aanbieder bij welke vraag wordt gebruikt, maakt OpenAI niet bekend.
+
+Los van ChatGPT is er een tweede reden om Bing serieus te nemen. Bing is de zoekmachine achter Microsoft Copilot, en Bing Webmaster Tools bevat een rapport AI Performance. Dat laat volgens Microsoft zien welke pagina's van je site geciteerd worden in Microsoft Copilot, in AI-samenvattingen in Bing en bij een selectie partners.
+
+### Wat doet elk onderdeel precies?
+
+De begrippen lopen vaak door elkaar. Dit is wat elk onderdeel wel en niet doet.
+
+| Onderdeel | Van wie | Wat het doet | Wat het niet doet |
+|---|---|---|---|
+| OAI-SearchBot toestaan | OpenAI | Maakt je site geschikt voor opname in ChatGPT search | Geen garantie op een vermelding of citaat |
+| Bing Webmaster Tools | Microsoft | Site verifiëren, sitemap indienen, indexering en AI-citaties in Copilot bekijken | Geen rapport over ChatGPT, geen garantie op indexering |
+| Sitemap | Jijzelf | Vertelt zoekmachines welke pagina's er zijn en wanneer ze zijn gewijzigd | Dwingt geen indexering af |
+| IndexNow | Open protocol | Meldt direct dat een pagina nieuw, gewijzigd of verwijderd is | Garandeert volgens indexnow.org geen directe indexering |
+
+### Hoe meld je je website aan bij Bing Webmaster Tools?
+
+De stappen hieronder volgen de helpdocumentatie van Bing Webmaster Tools.
+
+- Maak een gratis account aan op Bing Webmaster Tools. Inloggen kan volgens Bing met een Microsoft-, Google- of Facebook-account.
+- Voeg je site toe. De snelste route is importeren uit Google Search Console: de gekozen sites worden dan toegevoegd en automatisch geverifieerd, en sitemaps komen mee.
+- Heb je geen Search Console, voeg de site dan handmatig toe en bewijs dat je eigenaar bent. Bing noemt vier methoden: automatische DNS-verificatie, een XML-bestand in de root van je site, een metatag op de startpagina of een CNAME-record in je DNS.
+- Dien je sitemap in via het onderdeel Sitemaps. Bing accepteert onder meer XML-sitemaps, RSS 2.0, Atom en tekstbestanden met één URL per regel.
+- Zet ook een verwijzing naar je sitemap in robots.txt, met een regel die begint met Sitemap: gevolgd door het volledige adres.
+- Heb even geduld: na het toevoegen duurt het volgens Bing doorgaans 48 uur voordat er gegevens in je account staan.
+
+### Wat is IndexNow en heb je het nodig?
+
+IndexNow is een open protocol waarmee je zoekmachines direct laat weten dat een pagina is toegevoegd, gewijzigd of verwijderd. Je hoeft dan niet te wachten tot een crawler toevallig langskomt. Volgens de veelgestelde vragen op indexnow.org nemen onder meer Bing, Naver, Seznam.cz, Yandex en Yep deel, en wordt een melding bij één van hen gedeeld met de andere deelnemers. Google staat niet in die lijst.
+
+Zelf bouwen hoeft meestal niet. Bing noemt in zijn documentatie kant-en-klare koppelingen voor onder meer WordPress, Shopify, Cloudflare, Joomla en Drupal.
+
+Heb je het nodig? Voor een site met twintig pagina's die zelden veranderen, is een goede sitemap genoeg. IndexNow wordt nuttig als je vaak publiceert of als prijzen en voorraad regelmatig wijzigen. Bing raadt IndexNow inmiddels aan boven het handmatig indienen van losse URL's en adviseert om het te combineren met een sitemap: de sitemap als volledig overzicht, IndexNow voor actuele wijzigingen.
+
+Een detail dat vaak misgaat: het veld lastmod in je sitemap. Bing schrijft dat dit de datum moet zijn waarop de inhoud van de pagina echt is gewijzigd, niet het moment waarop de sitemap is aangemaakt. De velden changefreq en priority negeert Bing.
+
+### Wat garandeert aanmelden bij Bing niet?
+
+Aanmelden is een uitnodiging, geen toelating. Bing schrijft dat een pagina ook na het indienen van een sitemap of URL nog gecrawld en beoordeeld moet worden voordat die in de index komt. Redenen waarom dat niet lukt zijn volgens Bing onder meer: een nieuwe site die nog niet ontdekt is, geen enkele link vanaf een andere website, een blokkade in robots.txt, een noindex-tag of inhoud die de kwaliteitsdrempel niet haalt.
+
+Voor AI-antwoorden geldt hetzelfde. In de blog van Bing over sitemaps staat dat geen enkele tool kan garanderen wanneer of hoe je inhoud in AI-antwoorden verschijnt. OpenAI schrijft over ChatGPT search dat een plek niet gegarandeerd is en dat onder meer wordt gekeken naar hoe goed een pagina bij de vraag past en hoe recent de informatie is.
+
+Ook goed om te weten: het AI-rapport in Bing Webmaster Tools gaat over Copilot, Bing en een selectie partners die Microsoft niet bij naam noemt. Je kunt er dus niet uit afleiden hoe vaak ChatGPT je citeert.
+
+### Wat is een verstandige volgorde?
+
+Begin bij wat OpenAI zelf vraagt: open jouwdomein.nl/robots.txt en controleer of OAI-SearchBot niet wordt geblokkeerd, ook niet via een algemene regel of een instelling van je hostingpartij of CDN. Meld je site daarna aan bij Google Search Console en Bing Webmaster Tools, dien in beide je sitemap in en kijk na een paar dagen of er fouten worden gemeld.
+
+Dit is het technische deel en het is in een uur geregeld. Het echte werk blijft de inhoud: pagina's die een klantvraag direct beantwoorden, met actuele feiten. Bij Next Growth leveren we zakelijke websites op vanaf € 1.500 voor een vaste prijs, binnen twee weken live, waarbij accounts, code en data op jouw naam staan, zodat je de gegevens altijd zelf kunt inzien.
+
+### Veelgestelde vragen
+Vraag: Gebruikt ChatGPT de index van Bing?
+Antwoord: OpenAI schrijft dat ChatGPT search soms samenwerkt met andere zoekaanbieders en verwijst daarbij naar de privacyverklaring van Microsoft. Bing wordt in dat helpartikel niet bij naam genoemd, en OpenAI heeft daarnaast een eigen zoekcrawler: OAI-SearchBot.
+
+Vraag: Kan ik mijn website rechtstreeks bij ChatGPT aanmelden?
+Antwoord: De documentatie van OpenAI noemt geen aanmeldformulier. Wat je kunt doen: OAI-SearchBot toestaan in robots.txt en controleren of je hosting of CDN het verkeer van OpenAI niet blokkeert.
+
+Vraag: Werkt IndexNow ook voor Google?
+Antwoord: Google staat niet in de lijst met deelnemers op indexnow.org. Voor Google gebruik je een sitemap in Google Search Console.
+
+Vraag: Ik sta goed in Google. Is Bing dan nog nodig?
+Antwoord: Nodig niet, nuttig wel. Importeren vanuit Google Search Console kost weinig tijd, en je krijgt inzicht in Bing en in citaties in Microsoft Copilot, die je in Google Search Console niet ziet.
+
+
+### Bronnen
+- [OpenAI: Overview of OpenAI Crawlers](https://developers.openai.com/api/docs/bots)
+- [OpenAI Help Center: ChatGPT search](https://help.openai.com/en/articles/9237897-chatgpt-search)
+- [Bing Webmaster Tools Help: Getting Started Checklist](https://www.bing.com/webmasters/help/getting-started-checklist-66a806de)
+- [Bing Webmaster Tools Help: Add and Verify site](https://www.bing.com/webmasters/help/add-and-verify-site-12184f8b)
+- [Bing Webmaster Tools Help: Sitemaps](https://www.bing.com/webmasters/help/sitemaps-3b5cf6ed)
+- [Bing Webmaster Tools Help: URL Submission](https://www.bing.com/webmasters/help/url-submission-62f2860b)
+- [Bing Webmaster Tools Help: IndexNow](https://www.bing.com/webmasters/help/indexnow-0z209wby)
+- [Bing Webmaster Tools Help: AI Performance](https://www.bing.com/webmasters/help/ai-performance-9f8e7d6c)
+- [Bing Webmaster Tools Help: Why is My Site Not in the Index?](https://www.bing.com/webmasters/help/why-is-my-site-not-in-the-index-2141dfab)
+- [Bing Webmaster Blog: Keeping Content Discoverable with Sitemaps in AI Powered Search](https://blogs.bing.com/webmaster/July-2025/Keeping-Content-Discoverable-with-Sitemaps-in-AI-Powered-Search)
+- [IndexNow: Documentation](https://www.indexnow.org/documentation)
+- [IndexNow: FAQ](https://www.indexnow.org/faq)
+
+---
+
 ## Vindbaar worden in AI-zoekmachines: wat je bedrijf kan verbeteren
 URL: https://nextgrowthdigital.nl/kennisbank-vindbaarheid-ai-zoekmachines
 Categorie: AI-zoekmachines
@@ -6600,6 +7719,109 @@ Antwoord: Nee. Google schrijft dat Google Zoeken zulke AI-tekstbestanden negeert
 - [Google Search Central: optimaliseren voor generatieve AI-functies](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide)
 - [Google Search Central: Creating helpful, reliable, people-first content](https://developers.google.com/search/docs/fundamentals/creating-helpful-content)
 - [Google Search Central: Google's common crawlers (Google-Extended)](https://developers.google.com/search/docs/crawling-indexing/google-common-crawlers)
+
+---
+
+## Wat is het verschil tussen SEO, GEO en AEO?
+URL: https://nextgrowthdigital.nl/kennisbank-seo-geo-aeo-verschil
+Categorie: AI-zoekmachines
+Bijgewerkt: 2027-01-01
+
+Vraag: Wat is het verschil tussen SEO, GEO en AEO?
+
+Kort antwoord: SEO is je website vindbaar maken in zoekmachines. GEO (Generative Engine Optimization) en AEO (Answer Engine Optimization) zijn nieuwere namen voor zichtbaar worden in AI-antwoorden van bijvoorbeeld ChatGPT, Perplexity en Google. De overlap is groot: Google noemt optimaliseren voor generatieve AI-zoekfuncties nog steeds SEO. Je hebt dus geen drie losse trajecten nodig.
+
+Kernpunten:
+- SEO richt zich op een plek in de zoekresultaten, GEO en AEO op een vermelding of citaat in een AI-antwoord.
+- De term GEO komt uit een onderzoekspaper dat in november 2023 op arXiv is geplaatst.
+- Google schrijft dat optimaliseren voor generatieve AI-zoekfuncties optimaliseren voor de zoekervaring is, en dus nog steeds SEO.
+- Voor Google zijn geen llms.txt, speciale markup of in stukjes geknipte teksten nodig.
+- Wat je wel apart regelt: toegang voor AI-zoekcrawlers, kloppende bedrijfsgegevens buiten je site en zelf testen wat AI-assistenten over je zeggen.
+
+### Wat betekenen SEO, GEO en AEO?
+
+SEO staat voor Search Engine Optimization: alles wat je doet om met je pagina's gevonden te worden in zoekmachines zoals Google en Bing. Denk aan techniek, inhoud die een zoekvraag beantwoordt en een goede reputatie op andere websites.
+
+GEO staat voor Generative Engine Optimization. De term komt uit het onderzoekspaper 'GEO: Generative Engine Optimization' van Aggarwal en collega's, dat op 16 november 2023 op arXiv is geplaatst. De onderzoekers beschrijven generatieve zoekmachines als systemen die met een taalmodel informatie uit meerdere bronnen verzamelen en samenvatten. GEO is in dat paper een aanpak om de zichtbaarheid van je inhoud in zulke antwoorden te vergroten.
+
+AEO staat voor Answer Engine Optimization. Marketeers gebruiken het voor hetzelfde doel: het antwoord zijn, of in het antwoord genoemd worden, in plaats van alleen een link in een lijst. In de praktijk worden GEO en AEO door elkaar gebruikt. Een vaste, officiële afbakening bestaat niet.
+
+| Begrip | Staat voor | Doel | Waar zie je het resultaat? |
+|---|---|---|---|
+| SEO | Search Engine Optimization | Hoog en goed zichtbaar in de zoekresultaten | Google en Bing: posities, vertoningen en klikken |
+| AEO | Answer Engine Optimization | Het directe antwoord op een vraag leveren of daarin genoemd worden | AI-antwoorden, spraakassistenten en antwoordblokken in zoekmachines |
+| GEO | Generative Engine Optimization | Als bron gebruikt en geciteerd worden door generatieve AI | ChatGPT, Perplexity, Gemini, Copilot, Google AI Overviews en AI Mode |
+
+### Wat zegt Google zelf over GEO en AEO?
+
+Google heeft een eigen handleiding over optimaliseren voor generatieve AI-functies in Google Zoeken. Daarin stelt Google de vraag of SEO nog relevant is en beantwoordt die met ja. De reden: AI Overviews en AI Mode zijn geworteld in dezelfde ranking- en kwaliteitssystemen als de gewone zoekresultaten.
+
+Over de termen zelf is Google opvallend direct. Optimaliseren voor generatieve AI-zoekfuncties is volgens de handleiding optimaliseren voor de zoekervaring, en dus nog steeds SEO. Google raadt aan om de basis van SEO voorrang te geven boven trucjes die als AEO of GEO worden verkocht, en om adviezen van derden daarover kritisch te toetsen.
+
+De eisen om in die AI-functies te verschijnen zijn volgens Google dezelfde als voor gewone zoekresultaten: je pagina moet geïndexeerd zijn en in aanmerking komen voor een snippet. Google zegt er eerlijk bij dat indexering en vertoning nooit gegarandeerd zijn.
+
+### Wat hoef je volgens Google niet te doen?
+
+De handleiding bevat een lijst met dingen die je kunt laten. Dat scheelt tijd en voorkomt dat je betaalt voor werk dat voor Google niets oplevert.
+
+- Geen llms.txt, AI-tekstbestanden, speciale markup of markdownversies maken om in Google Zoeken te verschijnen. Andere diensten kunnen ze gebruiken, Google Zoeken negeert ze.
+- Je teksten niet in kleine blokjes knippen. Er is volgens Google ook geen ideale paginalengte.
+- Niet anders schrijven voor AI dan voor mensen en geen extra zoekwoordvarianten toevoegen. De systemen begrijpen synoniemen en de strekking van een tekst.
+- Geen aparte pagina's maken voor elke variant van een vraag. Doe je dat vooral om rankings of AI-antwoorden te beïnvloeden, dan valt het volgens Google onder het spambeleid voor misbruik van content op schaal.
+- Geen onechte vermeldingen van je merk regelen. Volgens Google helpt dat minder dan het lijkt.
+- Geen speciale structured data toevoegen voor AI-functies. Structured data blijft wel nuttig voor rich results.
+
+### Waar zit dan wel het verschil?
+
+Het doel verschuift. Bij klassieke SEO wil je dat iemand jouw link kiest uit een lijst. Bij GEO en AEO wil je dat een AI-systeem jouw pagina als bron gebruikt en je bedrijf noemt. Google beschrijft dat een AI-functie bij één vraag meerdere verwante zoekopdrachten tegelijk kan uitvoeren, de zogeheten query fan-out. Een pagina die een onderwerp volledig en helder behandelt, heeft daar baat bij.
+
+Het tweede verschil is dat er meer spelers zijn dan Google. ChatGPT heeft een eigen zoekcrawler, OAI-SearchBot. OpenAI schrijft dat sites die deze crawler uitsluiten niet in de antwoorden van ChatGPT search worden getoond. OpenAI noemt als factoren bij het kiezen van bronnen hoe goed een pagina bij de vraag past en hoe recent de informatie is, en zegt erbij dat een plek niet gegarandeerd is.
+
+Het derde verschil is meten. Een positie in Google kun je volgen. Een AI-antwoord verschilt per keer en per gebruiker. Je meet daarom eerder of je genoemd wordt en of de informatie klopt, dan op welke plek je staat.
+
+Dan het onderzoek achter de term GEO. In de samenvatting van het paper staat dat de geteste aanpassingen de zichtbaarheid in antwoorden van generatieve zoekmachines met maximaal 40 procent kunnen verhogen, en dat het effect per vakgebied verschilt. Dat is een uitkomst op een eigen testset van de onderzoekers, geen belofte voor jouw website.
+
+### Wat doe je als ondernemer wel en niet apart?
+
+Voor een mkb-bedrijf is het handig om het werk in twee stapels te verdelen: wat gewoon goede SEO is, en wat je er voor AI-zoekmachines bij doet.
+
+| Actie | Hoort bij SEO | Extra voor AI-zichtbaarheid |
+|---|---|---|
+| Pagina's die crawlbaar en geïndexeerd zijn | Ja | Nee, dezelfde basis |
+| Direct antwoord bovenaan, met echte prijzen en voorbeelden | Ja | Nee, maar het weegt zwaarder |
+| Eigen kennis en ervaring in plaats van herhaling van anderen | Ja, Google vraagt om een uniek perspectief | Nee, dezelfde basis |
+| Controleren of robots.txt OAI-SearchBot en andere AI-zoekcrawlers toelaat | Nee | Ja |
+| Maandelijks testen wat ChatGPT, Perplexity en Gemini over je bedrijf zeggen | Nee | Ja |
+| Bedrijfsgegevens gelijk houden op je site, je Google Bedrijfsprofiel en andere vermeldingen | Deels, voor lokale vindbaarheid | Ja, AI-systemen putten ook uit bronnen buiten je site |
+
+### Heb je een apart GEO-traject of GEO-bureau nodig?
+
+Meestal niet. Als je website technisch in orde is, heldere antwoorden geeft en je bedrijf op andere plekken correct vermeld staat, heb je het grootste deel van GEO al gedaan. Een apart traject is vooral zinvol als je veel kennisartikelen publiceert, in een markt zit waar klanten zich uitgebreid oriënteren via AI-assistenten, of structureel wilt meten hoe vaak je genoemd wordt.
+
+Wees kritisch op aanbiedingen die een vermelding in ChatGPT of een plek in AI Overviews garanderen. Google en OpenAI zeggen allebei dat vertoning niet gegarandeerd is. Vraag een bureau wat het concreet gaat doen en leg dat naast de lijst van Google hierboven.
+
+Bij Next Growth zien we SEO, GEO en AEO als één klus: een website die een mens en een AI-systeem in één keer begrijpen. Een zakelijke website bouwen we vanaf € 1.500 voor een vaste prijs en die staat binnen twee weken live, met dienstpagina's die de vraag van je klant direct beantwoorden.
+
+### Veelgestelde vragen
+Vraag: Is GEO hetzelfde als AEO?
+Antwoord: In de praktijk wel. Beide termen gaan over zichtbaar zijn in AI-antwoorden in plaats van alleen in een lijst met links. GEO komt uit een onderzoekspaper uit 2023, AEO is een marketingterm; een officieel onderscheid bestaat niet.
+
+Vraag: Vervangt GEO de klassieke SEO?
+Antwoord: Nee. Google schrijft dat optimaliseren voor generatieve AI-zoekfuncties nog steeds SEO is en dat de AI-functies op dezelfde ranking- en kwaliteitssystemen draaien. Zonder vindbare, geïndexeerde pagina's is er ook voor AI weinig te citeren.
+
+Vraag: Hoe weet ik of mijn bedrijf in AI-antwoorden genoemd wordt?
+Antwoord: Test een vaste lijst klantvragen in ChatGPT, Perplexity, Gemini en Google en noteer of je genoemd wordt en of de informatie klopt. Herhaal dat maandelijks, want antwoorden verschillen per keer.
+
+Vraag: Kan een bureau een vermelding in ChatGPT garanderen?
+Antwoord: Nee. OpenAI schrijft dat een plek in ChatGPT search niet gegarandeerd is, en Google zegt hetzelfde over indexering en vertoning. Een bureau kan de voorwaarden verbeteren, niet de uitkomst beloven.
+
+
+### Bronnen
+- [Google Search Central: optimaliseren voor generatieve AI-functies in Google Zoeken](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide)
+- [Google Search Central: AI features and your website](https://developers.google.com/search/docs/appearance/ai-features)
+- [Aggarwal e.a.: GEO: Generative Engine Optimization (arXiv 2311.09735)](https://arxiv.org/abs/2311.09735)
+- [OpenAI: Overview of OpenAI Crawlers](https://developers.openai.com/api/docs/bots)
+- [OpenAI Help Center: ChatGPT search](https://help.openai.com/en/articles/9237897-chatgpt-search)
 
 ---
 
@@ -8945,6 +10167,115 @@ Antwoord: Dat is mogelijk als wijzigingen tijdens de overgang apart worden vastg
 
 Vraag: Hoe weet ik dat de migratie goed is?
 Antwoord: Controleer aantallen én inhoudelijke steekproeven, inclusief uitzonderingen. Laat gebruikers echte taken uitvoeren en leg resterende verschillen vast. Een geslaagde importmelding alleen is onvoldoende.
+
+---
+
+## Wanneer stap je over van Excel naar een CRM?
+URL: https://nextgrowthdigital.nl/kennisbank-excel-of-crm
+Categorie: CRM en automatisering
+Bijgewerkt: 2027-01-01
+
+Vraag: Wanneer stap je over van Excel naar een CRM?
+
+Kort antwoord: Stap over zodra Excel geen lijst meer is maar een proces moet dragen: meerdere mensen werken met dezelfde klantgegevens, opvolging hangt af van iemands geheugen, er bestaan meerdere versies van het bestand of je kunt niet zien wie wat heeft gewijzigd. Werk je alleen en heb je een handvol aanvragen per maand, dan is Excel nog prima.
+
+Kernpunten:
+- Excel is een rekenblad: sterk in lijsten, berekeningen en analyses, zwak in taken, herinneringen en samenwerken.
+- De duidelijkste signalen: vergeten opvolging, meerdere versies van het bestand en klantinformatie die in mailboxen en hoofden zit.
+- Een CRM legt per klant vast wat er is afgesproken, wie de eigenaar is en wat de volgende actie is.
+- De Autoriteit Persoonsgegevens waarschuwt dat spreadsheets een groot risico geven op het per ongeluk delen van verborgen persoonsgegevens.
+- Begin de overstap met je proces en een opgeschoonde lijst, niet met het kiezen van software.
+
+### Wat kan Excel prima?
+
+Excel krijgt vaak onterecht de schuld. Voor een startende ondernemer of een klein bedrijf met een overzichtelijk aantal klanten is een spreadsheet een goed begin.
+
+Excel is sterk in alles wat op een lijst of berekening lijkt: een klantenlijst die één persoon bijhoudt, een eenmalige telling van aanvragen per maand, een calculatie, een export uit je boekhouding die je wilt analyseren. Ook na een overstap blijft Excel daarvoor handig.
+
+Het gaat pas wringen als je van een lijst een werkproces probeert te maken. Een rekenblad weet niet dat een offerte over drie dagen moet worden nagebeld, en het stuurt niemand een seintje.
+
+### Aan welke signalen merk je dat Excel niet meer past?
+
+Eén signaal is nog geen reden om over te stappen. Herken je er drie of meer, dan kost het bestand je waarschijnlijk meer dan het oplevert.
+
+- Aanvragen of offertes worden niet of te laat opgevolgd, omdat niemand een herinnering krijgt.
+- Er bestaan meerdere versies van het bestand en niemand weet zeker welke de juiste is.
+- Twee collega's benaderen dezelfde klant, of juist niemand, omdat niet vastligt wie de eigenaar is.
+- De echte informatie staat niet in het bestand maar in mailboxen, WhatsApp-gesprekken en notitieblokken.
+- Je kunt niet in een minuut antwoord geven op vragen als: hoeveel offertes staan er open en voor welk bedrag?
+- Het bestand wordt gemaild of op privélaptops bewaard, en je weet niet meer wie er allemaal een kopie van heeft.
+- Gegevens worden overgetypt van het websiteformulier naar het bestand en later nog eens naar een offerte of factuur.
+
+### Wat lost een CRM op dat Excel niet kan?
+
+Een CRM is gebouwd rond klanten en acties, niet rond cellen. Het verschil zit in vijf dingen die je in een spreadsheet alleen met veel discipline kunt nabootsen.
+
+| Onderwerp | Excel | CRM |
+|---|---|---|
+| Opvolging | Kolom met een datum die iemand zelf in de gaten moet houden | Taken en herinneringen per aanvraag, met een eigenaar |
+| Klantgeschiedenis | Eén regel per klant, opmerkingen in een cel | Tijdlijn met contactmomenten, offertes en afspraken |
+| Samenwerken | Risico op meerdere versies en overschreven gegevens | Eén bron waarin iedereen tegelijk werkt |
+| Toegang | Wie het bestand heeft, ziet alles | Rechten per gebruiker en een eigen account per persoon |
+| Invoer | Overtypen vanuit mail of formulier | Aanvragen komen via een koppeling direct binnen |
+| Vrijheid en kosten | Alles kan, geen extra licentie | Vaste structuur, kosten voor licentie of bouw en tijd om te leren |
+
+### Wanneer is een CRM nog niet nodig?
+
+Een CRM is geen doel op zich. Het kost geld, inrichtingstijd en vooral gewenning. Een systeem dat niemand bijhoudt, is slechter dan een spreadsheet die wel klopt.
+
+Wacht gerust als je alleen werkt, als je klanten vooral terugkerende opdrachtgevers zijn die je persoonlijk kent, of als je per maand zo weinig aanvragen krijgt dat je ze uit je hoofd kunt opnoemen. Ook als je proces nog elke maand verandert, is het slim om eerst in een spreadsheet te ontdekken welke stappen en velden je echt nodig hebt.
+
+### Waar moet je bij de AVG op letten?
+
+Een klantenlijst bevat persoonsgegevens, dus de AVG geldt, of die lijst nu in Excel staat of in een CRM. Excel is niet verboden en een CRM is niet vanzelf in orde. De Autoriteit Persoonsgegevens (AP) schrijft dat elke organisatie zelf moet bepalen welke beveiligingsmaatregelen nodig zijn op basis van de risico's, en moet kunnen aantonen dat persoonsgegevens goed beveiligd zijn.
+
+Juist op dat aantonen is een los bestand zwak. De AP noemt als voorbeelden van maatregelen onder meer: accounts aan één persoon koppelen, minder mensen toegang geven, back-ups maken, gegevens versleutelen en verouderde gegevens automatisch verwijderen. Volgens de AP moet je al bij een vrij laag risiconiveau vastleggen wie toegang heeft tot welke systemen, en raadt de AP meerfactorauthenticatie aan. Vastleggen wie gegevens heeft bekeken of aangepast is volgens de AP niet letterlijk verplicht in de AVG, maar in de meeste gevallen wel een noodzakelijke maatregel.
+
+Over spreadsheets is de AP specifiek. Medewerkers moeten weten dat er bij spreadsheets in het algemeen een groot risico bestaat op het per ongeluk delen van verborgen persoonsgegevens. Rijen, kolommen of werkbladen verbergen beschermt niets, en een wachtwoord dat alleen bewerken tegenhoudt is iets anders dan een sterk wachtwoord dat het hele bestand afsluit. De AP raadt aan om systemen voor datamanagement te overwegen, zodat je zeer grote spreadsheets vermijdt.
+
+Denk ook aan wat er misgaat als het bestand zoekraakt. De AP noemt als voorbeelden van een datalek persoonsgegevens die naar een verkeerde geadresseerde zijn verstuurd en het verlies van een usb-stick of apparaat met niet-versleutelde persoonsgegevens. Een klantenbestand als bijlage in een mail naar het verkeerde adres valt daar dus onder. Of je zo'n datalek moet melden, hangt volgens de AP af van het risico voor de betrokkenen. Bij twijfel adviseert de AP om wel te melden.
+
+### Hoe pak je de overstap aan?
+
+De meeste mislukte overstappen beginnen met software kiezen. Draai het om: eerst je werkwijze, dan het systeem. Welke pakketten er zijn en hoe je gegevens technisch overzet, lees je in de gerelateerde artikelen.
+
+- Schrijf je proces op één A4: hoe komt een aanvraag binnen, welke stappen volgen en wanneer is iets gewonnen of verloren.
+- Bepaal welke gegevens je echt gebruikt. Kolommen die niemand invult, neem je niet mee.
+- Schoon het bestand op: dubbele regels samenvoegen, oude contacten verwijderen en vaste schrijfwijzen kiezen voor bijvoorbeeld status en plaats.
+- Leg vast wie welke gegevens mag zien en wijzigen. Dat is meteen je autorisatieoverzicht voor de AVG.
+- Kies daarna pas een systeem dat bij dat proces past, standaard of op maat, en test het met echte aanvragen van de afgelopen maand.
+- Spreek een datum af waarop het oude bestand alleen-lezen wordt. Twee systemen naast elkaar houden is de snelste manier om terug te vallen.
+
+### Standaardpakket of een eigen systeem?
+
+Voor de meeste kleine teams is een standaardpakket de logische eerste stap na Excel. Een eigen systeem wordt interessant als je verkoop niet in standaardvelden past, bijvoorbeeld omdat offertes worden berekend uit maten en opties of omdat aanvragen uit je website direct in je offerteproces moeten landen.
+
+Next Growth bouwt CRM als eigen systeem, gekoppeld aan je website, zodat een aanvraag zonder overtypen bij de juiste persoon terechtkomt. Een website met CRM is er vanaf € 6.995. Past een standaardpakket beter bij je situatie, dan hoor je dat ook.
+
+### Veelgestelde vragen
+Vraag: Hoeveel klanten moet je hebben voordat een CRM zin heeft?
+Antwoord: Er is geen vast aantal. Het omslagpunt ligt bij samenwerking en opvolging: zodra meer dan één persoon met de gegevens werkt of aanvragen blijven liggen, loont een CRM, ook bij een kleine klantenlijst.
+
+Vraag: Mag je klantgegevens in Excel bewaren volgens de AVG?
+Antwoord: Ja, de AVG verbiedt Excel niet. Je moet wel passende beveiligingsmaatregelen nemen en kunnen aantonen dat de gegevens goed beveiligd zijn, en dat is met een los bestand lastiger dan met een systeem met accounts en rechten.
+
+Vraag: Is een gedeeld bestand in de cloud een goed alternatief?
+Antwoord: Het lost het probleem van meerdere versies op en is een prima tussenstap. Herinneringen, een klantgeschiedenis en rechten per gebruiker krijg je er niet vanzelf bij.
+
+Vraag: Kun je Excel blijven gebruiken naast een CRM?
+Antwoord: Ja, voor analyses en berekeningen op basis van een export. Houd de klantgegevens zelf op één plek bij, anders ontstaan er opnieuw twee versies van de waarheid.
+
+Vraag: Wat is de grootste valkuil bij overstappen?
+Antwoord: Het oude bestand naast het nieuwe systeem blijven bijhouden. Spreek één datum af waarna alleen het CRM nog geldt en zet het bestand op alleen-lezen.
+
+
+### Bronnen
+- [Autoriteit Persoonsgegevens: Beveiliging van persoonsgegevens](https://www.autoriteitpersoonsgegevens.nl/themas/beveiliging/beveiliging-van-persoonsgegevens)
+- [Autoriteit Persoonsgegevens: Voorbeelden van beveiligingsmaatregelen](https://www.autoriteitpersoonsgegevens.nl/themas/beveiliging/beveiliging-van-persoonsgegevens/voorbeelden-van-beveiligingsmaatregelen)
+- [Autoriteit Persoonsgegevens: Toegang tot persoonsgegevens](https://www.autoriteitpersoonsgegevens.nl/themas/beveiliging/beveiliging-van-persoonsgegevens/toegang-tot-persoonsgegevens)
+- [Autoriteit Persoonsgegevens: Datalek voorkomen bij documenten publiceren of delen](https://www.autoriteitpersoonsgegevens.nl/themas/beveiliging/datalekken/datalek-voorkomen-bij-documenten-publiceren-of-delen)
+- [Autoriteit Persoonsgegevens: Wat is een datalek?](https://www.autoriteitpersoonsgegevens.nl/themas/beveiliging/datalekken/wat-is-een-datalek)
+- [Autoriteit Persoonsgegevens: Datalek: wel of niet melden](https://www.autoriteitpersoonsgegevens.nl/themas/beveiliging/datalekken/datalek-wel-of-niet-melden)
 
 ---
 
